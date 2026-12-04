@@ -1,0 +1,4 @@
+feature,value,n,positives,rate,ci_low,ci_high
+Subscription Type,Basic,21451,10356,0.482775,0.476091,0.489464
+Subscription Type,Premium,21421,9960,0.464964,0.458292,0.471649
+Subscription Type,Standard,21502,10177,0.473305,0.466637,0.479983

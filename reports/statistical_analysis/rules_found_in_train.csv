@@ -1,0 +1,6 @@
+feature,operator,value
+Age,>,50
+Support Calls,>,5
+Payment Delay,>,20
+Total Spend,<,500.0
+Contract Length,==,Monthly

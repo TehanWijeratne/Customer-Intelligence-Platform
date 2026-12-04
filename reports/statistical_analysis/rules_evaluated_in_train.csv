@@ -1,0 +1,7 @@
+rule,rows_flagged,coverage,unique_rows,churn_rate_flagged,ci_low,ci_high,churn_rate_not_flagged,phi,label_agreement,majority_share
+Age > 50,81654,0.185227,11080,1,0.999953,1,0.468695,0.416573,,
+Support Calls > 5,118513,0.268839,20416,1,0.999968,1,0.407937,0.529783,,
+Payment Delay > 20,84030,0.190617,11723,1,0.999954,1,0.465157,0.423995,,
+Total Spend < 500.0,115796,0.262676,19746,1,0.999967,1,0.412887,0.521481,,
+Contract Length == Monthly,87104,0.19759,12266,1,0.999956,1,0.460509,0.433553,,
+ANY rule (union),236320,0.536077,,1,0.999984,1,0.0668861,0.939179,0.96897,0.567107

@@ -1,0 +1,4 @@
+feature,value,n,positives,rate,ci_low,ci_high
+Contract Length,Annual,21410,9895,0.462167,0.455496,0.468852
+Contract Length,Monthly,22130,11421,0.516087,0.5095,0.522668
+Contract Length,Quarterly,20834,9177,0.440482,0.433752,0.447233

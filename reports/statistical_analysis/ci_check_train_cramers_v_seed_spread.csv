@@ -1,0 +1,4 @@
+feature,seeds,low_min,low_max,high_min,high_max,max_bound_spread
+Gender,5,0.172307,0.172806,0.177749,0.177889,0.000499235
+Subscription Type,5,0.0173614,0.0182683,0.0229797,0.0237814,0.000906889
+Contract Length,5,0.431857,0.4323,0.435018,0.435233,0.000443299

@@ -1,0 +1,193 @@
+{
+  "rows_after_cleaning": {
+    "train": 440832,
+    "test": 64374
+  },
+  "churn_prevalence": {
+    "train": {
+      "n": 440832,
+      "churners": 249999,
+      "rate": 0.5671071972996515,
+      "ci_low": 0.5656439893873044,
+      "ci_high": 0.5685692356631065
+    },
+    "test": {
+      "n": 64374,
+      "churners": 30493,
+      "rate": 0.47368502811694163,
+      "ci_low": 0.4698296163388892,
+      "ci_high": 0.47754358035073363
+    },
+    "difference_test_minus_train": {
+      "p1": 0.47368502811694163,
+      "p2": 0.5671071972996515,
+      "difference": -0.0934221691827099,
+      "ci_low": -0.09754548776784971,
+      "ci_high": -0.08929549949206875
+    }
+  },
+  "train_id": {
+    "id_vs_churn": {
+      "test": "Mann-Whitney U",
+      "statistic": 498802308.0,
+      "dof": NaN,
+      "p_value": 0.0,
+      "effect_size_name": "rank-biserial r",
+      "effect_size": -0.9790893900649379,
+      "ci_low": -0.9797381743726242,
+      "ci_high": -0.9784406057572516,
+      "median_pos": 130408.0,
+      "median_neg": 352531.0,
+      "n": 440832
+    },
+    "runs_test": {
+      "runs": 7070,
+      "expected_runs": 216446.53556456883,
+      "z": -642.268235796666,
+      "p_value": 0.0,
+      "runs_ratio": 0.03266395547315622
+    },
+    "max_abs_within_class_spearman": 0.005930161473704722
+  },
+  "train_spend_precision": {
+    "decimals_vs_churn": {
+      "test": "chi-square",
+      "statistic": 249223.65467731009,
+      "dof": 1,
+      "p_value": 0.0,
+      "effect_size_name": "Cramer's V",
+      "effect_size": 0.7518965185534513,
+      "ci_low": 0.7501522489215424,
+      "ci_high": 0.7534219329848008,
+      "min_expected_count": 87326.5993031359,
+      "n": 440832
+    },
+    "first_id_with_decimals": 204107
+  },
+  "test_id": {
+    "id_vs_churn": {
+      "test": "Mann-Whitney U",
+      "statistic": 833039094.0,
+      "dof": NaN,
+      "p_value": 0.0,
+      "effect_size_name": "rank-biserial r",
+      "effect_size": 0.6126458558471466,
+      "ci_low": 0.6058179180628367,
+      "ci_high": 0.6194737936314565,
+      "median_pos": 49128.0,
+      "median_neg": 22866.0,
+      "n": 64374
+    },
+    "runs_test": {
+      "runs": 17415,
+      "expected_runs": 32098.844875260198,
+      "z": -116.07068671048442,
+      "p_value": 0.0,
+      "runs_ratio": 0.5425428879972688
+    },
+    "max_abs_within_class_spearman": 0.018138128954292336
+  },
+  "test_spend_precision": {
+    "note": "no non-integer values in this file"
+  },
+  "train_total_spend_rounding_check": {
+    "rows_changed": 239104,
+    "max_absolute_change": 0.5,
+    "rank_biserial_before": -0.4644646507298569,
+    "rank_biserial_after": -0.46446665502434437,
+    "rows_crossing_threshold": 26
+  },
+  "rules": {
+    "rules_found_in_train": [
+      {
+        "feature": "Age",
+        "operator": ">",
+        "value": "50"
+      },
+      {
+        "feature": "Support Calls",
+        "operator": ">",
+        "value": "5"
+      },
+      {
+        "feature": "Payment Delay",
+        "operator": ">",
+        "value": "20"
+      },
+      {
+        "feature": "Total Spend",
+        "operator": "<",
+        "value": "500.0"
+      },
+      {
+        "feature": "Contract Length",
+        "operator": "==",
+        "value": "Monthly"
+      }
+    ],
+    "five_single_feature_rules": {
+      "train": {
+        "rows_flagged": 236320.0,
+        "coverage": 0.5360772357723578,
+        "unique_rows": NaN,
+        "churn_rate_flagged": 1.0,
+        "ci_low": 0.999983744937468,
+        "ci_high": 1.0,
+        "churn_rate_not_flagged": 0.06688605069629167,
+        "phi": 0.9391791534248076,
+        "label_agreement": 0.9689700384727061,
+        "majority_share": 0.5671071972996515
+      },
+      "test": {
+        "rows_flagged": 59851.0,
+        "coverage": 0.9297387143877963,
+        "unique_rows": NaN,
+        "churn_rate_flagged": 0.5034836510668159,
+        "ci_low": 0.4994779166388554,
+        "ci_high": 0.5074889383362245,
+        "churn_rate_not_flagged": 0.07937209816493478,
+        "phi": 0.21709554698345282,
+        "label_agreement": 0.5327927424115326,
+        "majority_share": 0.5263149718830584
+      }
+    },
+    "residual_rows": 204512,
+    "residual_churn_rate": 0.06688605069629167,
+    "all_nine_rules": {
+      "train": {
+        "rows_flagged": 249985.0,
+        "coverage": 0.5670754391695703,
+        "unique_rows": NaN,
+        "churn_rate_flagged": 1.0,
+        "ci_low": 0.9999846334788455,
+        "ci_high": 1.0,
+        "churn_rate_not_flagged": 7.335719188669457e-05,
+        "phi": 0.9999353212543958,
+        "label_agreement": 0.9999682418699187,
+        "majority_share": 0.5671071972996515
+      },
+      "test": {
+        "rows_flagged": 62389.0,
+        "coverage": 0.9691645695467114,
+        "unique_rows": NaN,
+        "churn_rate_flagged": 0.48811489204827774,
+        "ci_low": 0.48419343953877214,
+        "ci_high": 0.49203780806390707,
+        "churn_rate_not_flagged": 0.020151133501259445,
+        "phi": 0.16201987820884736,
+        "label_agreement": 0.5032777208189642,
+        "majority_share": 0.5263149718830584
+      }
+    },
+    "remaining_rows_after_nine_rules": 190847,
+    "remaining_churn_rate": 7.335719188669457e-05
+  },
+  "ci_checks": {
+    "test_rank_biserial_max_bound_difference": 0.0016335469277928838,
+    "test_rank_biserial_width_ratio_range": [
+      0.9622446702106153,
+      1.079299410271431
+    ],
+    "cramers_v_max_bound_spread_across_seeds": 0.002407396028834413
+  }
+}

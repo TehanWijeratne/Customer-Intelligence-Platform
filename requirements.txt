@@ -1,6 +1,16 @@
 # Packages used so far (Python 3.12). Pinned to the versions I tested with.
-# More packages (scipy, statsmodels, scikit-learn, xgboost, shap, matplotlib,
-# seaborn, plotly, streamlit) will be added in the phase that first needs them.
+# More packages (scikit-learn, xgboost, shap, plotly, streamlit) will be
+# added in the phase that first needs them.
+
+# Data handling (Phase 1)
 pandas==3.1.2
 numpy==2.5.5
+
+# Statistics and charts (Phase 2)
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Testing
 pytest==9.2.0

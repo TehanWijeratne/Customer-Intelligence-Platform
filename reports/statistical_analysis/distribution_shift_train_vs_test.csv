@@ -1,0 +1,11 @@
+feature,test,p_value,effect_size_name,effect_size,rank_biserial_a_vs_b,median_a,median_b,magnitude,ci_low,ci_high,p_holm
+Age,Kolmogorov-Smirnov,0,KS D,0.146553,-0.109318,39,42,small,,,0
+Tenure,Kolmogorov-Smirnov,2.7402e-33,KS D,0.0259484,-0.0243582,32,33,negligible,,,5.4804e-33
+Usage Frequency,Kolmogorov-Smirnov,8.59427e-87,KS D,0.0420625,0.0481175,16,15,negligible,,,2.57828e-86
+Support Calls,Kolmogorov-Smirnov,0,KS D,0.29282,-0.321563,3,6,medium,,,0
+Payment Delay,Kolmogorov-Smirnov,0,KS D,0.239355,-0.275082,12,19,medium,,,0
+Total Spend,Kolmogorov-Smirnov,0,KS D,0.201936,0.200617,661,534,medium,,,0
+Last Interaction,Kolmogorov-Smirnov,7.63733e-224,KS D,0.0676327,-0.0680579,14,15,negligible,,,3.05493e-223
+Gender,chi-square,0,Cramer's V,0.0679837,,,,negligible,0.0654974,0.0708123,0
+Subscription Type,chi-square,5.21788e-05,Cramer's V,0.00624795,,,,negligible,0.0039638,0.00948338,5.21788e-05
+Contract Length,chi-square,0,Cramer's V,0.118444,,,,small,0.115197,0.121384,0

@@ -1,0 +1,15 @@
+churn_class,feature,spearman_with_id
+1,Age,0.00182909
+1,Tenure,0.000609201
+1,Usage Frequency,-0.00204768
+1,Support Calls,-0.00142041
+1,Payment Delay,-0.000332589
+1,Total Spend,-0.00271464
+1,Last Interaction,0.00116996
+0,Age,0.00331601
+0,Tenure,0.00142507
+0,Usage Frequency,0.00204075
+0,Support Calls,-0.00593016
+0,Payment Delay,0.000136751
+0,Total Spend,-0.00133851
+0,Last Interaction,-0.000889681

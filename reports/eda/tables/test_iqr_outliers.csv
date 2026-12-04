@@ -1,0 +1,8 @@
+feature,q1,q3,lower_fence,upper_fence,outliers,min,max
+Age,30,54,-6,90,0,18,65
+Tenure,18,47,-25.5,90.5,0,1,60
+Usage Frequency,7,23,-17,47,0,1,30
+Support Calls,3,8,-4.5,15.5,0,0,10
+Payment Delay,10,25,-12.5,47.5,0,0,30
+Total Spend,313,768,-369.5,1450.5,0,100,1000
+Last Interaction,8,23,-14.5,45.5,0,1,30

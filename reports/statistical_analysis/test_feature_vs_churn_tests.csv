@@ -1,0 +1,11 @@
+feature,test,statistic,dof,p_value,effect_size_name,effect_size,ci_low,ci_high,median_pos,median_neg,n,magnitude,min_expected_count,p_holm
+Age,Mann-Whitney U,5.54672e+08,,5.98334e-59,rank-biserial r,0.0737662,0.064852,0.0826804,44,41,64374,negligible,,2.39334e-58
+Tenure,Mann-Whitney U,6.3161e+08,,0,rank-biserial r,0.222707,0.214013,0.231401,37,27,64374,small,,0
+Usage Frequency,Mann-Whitney U,4.46628e+08,,3.66935e-194,rank-biserial r,-0.135392,-0.144203,-0.126581,14,16,64374,small,,2.20161e-193
+Support Calls,Mann-Whitney U,6.94459e+08,,0,rank-biserial r,0.344375,0.33605,0.3527,7,4,64374,medium,,0
+Payment Delay,Mann-Whitney U,8.47095e+08,,0,rank-biserial r,0.639857,0.633243,0.64647,23,12,64374,large,,0
+Total Spend,Mann-Whitney U,4.69429e+08,,3.50882e-89,rank-biserial r,-0.0912509,-0.100124,-0.0823783,491,568,64374,negligible,,1.75441e-88
+Last Interaction,Mann-Whitney U,5.14878e+08,,0.472985,rank-biserial r,-0.00326873,-0.0122006,0.0056631,15,16,64374,negligible,,0.472985
+Gender,chi-square,1743.01,1,0,Cramer's V,0.164549,0.156414,0.171116,,,64374,small,14220.5,0
+Subscription Type,chi-square,13.6559,2,0.00108305,Cramer's V,0.0145648,0.00769065,0.0221415,,,64374,negligible,10146.8,0.0021661
+Contract Length,chi-square,263.114,2,7.33672e-58,Cramer's V,0.0639318,0.0548701,0.0735241,,,64374,negligible,9868.75,2.20102e-57

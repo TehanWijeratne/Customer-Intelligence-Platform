@@ -1,0 +1,46 @@
+feature_a,feature_b,pure_cells,churners_in_pure_cells,share_of_churners
+Age,Tenure,0,0,0
+Age,Usage Frequency,0,0,0
+Age,Support Calls,0,0,0
+Age,Payment Delay,0,0,0
+Age,Total Spend,0,0,0
+Age,Last Interaction,0,0,0
+Age,Gender,0,0,0
+Age,Subscription Type,0,0,0
+Age,Contract Length,0,0,0
+Tenure,Usage Frequency,0,0,0
+Tenure,Support Calls,0,0,0
+Tenure,Payment Delay,0,0,0
+Tenure,Total Spend,0,0,0
+Tenure,Last Interaction,0,0,0
+Tenure,Gender,0,0,0
+Tenure,Subscription Type,0,0,0
+Tenure,Contract Length,0,0,0
+Usage Frequency,Support Calls,0,0,0
+Usage Frequency,Payment Delay,0,0,0
+Usage Frequency,Total Spend,0,0,0
+Usage Frequency,Last Interaction,0,0,0
+Usage Frequency,Gender,0,0,0
+Usage Frequency,Subscription Type,0,0,0
+Usage Frequency,Contract Length,0,0,0
+Support Calls,Payment Delay,0,0,0
+Support Calls,Total Spend,0,0,0
+Support Calls,Last Interaction,0,0,0
+Support Calls,Gender,0,0,0
+Support Calls,Subscription Type,0,0,0
+Support Calls,Contract Length,0,0,0
+Payment Delay,Total Spend,0,0,0
+Payment Delay,Last Interaction,0,0,0
+Payment Delay,Gender,0,0,0
+Payment Delay,Subscription Type,0,0,0
+Payment Delay,Contract Length,0,0,0
+Total Spend,Last Interaction,0,0,0
+Total Spend,Gender,0,0,0
+Total Spend,Subscription Type,0,0,0
+Total Spend,Contract Length,0,0,0
+Last Interaction,Gender,0,0,0
+Last Interaction,Subscription Type,0,0,0
+Last Interaction,Contract Length,0,0,0
+Gender,Subscription Type,0,0,0
+Gender,Contract Length,0,0,0
+Subscription Type,Contract Length,0,0,0
