@@ -1,0 +1,13 @@
+column,dtype,missing,missing_pct,n_unique
+CustomerID,int64,0,0.0,64374
+Age,int64,0,0.0,48
+Gender,str,0,0.0,2
+Tenure,int64,0,0.0,60
+Usage Frequency,int64,0,0.0,30
+Support Calls,int64,0,0.0,11
+Payment Delay,int64,0,0.0,31
+Subscription Type,str,0,0.0,3
+Contract Length,str,0,0.0,3
+Total Spend,int64,0,0.0,901
+Last Interaction,int64,0,0.0,30
+Churn,int64,0,0.0,2

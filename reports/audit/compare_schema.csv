@@ -1,0 +1,13 @@
+column,in_train,in_test,train_dtype,test_dtype,dtype_match
+CustomerID,True,True,float64,int64,False
+Age,True,True,float64,int64,False
+Gender,True,True,str,str,True
+Tenure,True,True,float64,int64,False
+Usage Frequency,True,True,float64,int64,False
+Support Calls,True,True,float64,int64,False
+Payment Delay,True,True,float64,int64,False
+Subscription Type,True,True,str,str,True
+Contract Length,True,True,str,str,True
+Total Spend,True,True,float64,int64,False
+Last Interaction,True,True,float64,int64,False
+Churn,True,True,float64,int64,False

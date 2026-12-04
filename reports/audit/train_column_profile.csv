@@ -1,0 +1,13 @@
+column,dtype,missing,missing_pct,n_unique
+CustomerID,float64,1,0.0002,440832
+Age,float64,1,0.0002,48
+Gender,str,1,0.0002,2
+Tenure,float64,1,0.0002,60
+Usage Frequency,float64,1,0.0002,30
+Support Calls,float64,1,0.0002,11
+Payment Delay,float64,1,0.0002,31
+Subscription Type,str,1,0.0002,3
+Contract Length,str,1,0.0002,3
+Total Spend,float64,1,0.0002,68363
+Last Interaction,float64,1,0.0002,30
+Churn,float64,1,0.0002,2

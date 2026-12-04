@@ -1,0 +1,120 @@
+feature,value,n,target_rate
+Age,"(17.953, 22.7]",45058,0.5788
+Age,"(22.7, 27.4]",47789,0.5393
+Age,"(27.4, 32.1]",52063,0.4917
+Age,"(32.1, 36.8]",43912,0.4644
+Age,"(36.8, 41.5]",57897,0.4392
+Age,"(41.5, 46.2]",61853,0.407
+Age,"(46.2, 50.9]",50606,0.3932
+Age,"(50.9, 55.6]",27229,1.0
+Age,"(55.6, 60.3]",27214,1.0
+Age,"(60.3, 65.0]",27211,1.0
+Gender,Female,190580,0.6667
+Gender,Male,250252,0.4913
+Tenure,"(0.941, 6.9]",40378,0.6235
+Tenure,"(6.9, 12.8]",44751,0.5547
+Tenure,"(12.8, 18.7]",40035,0.6345
+Tenure,"(18.7, 24.6]",39932,0.631
+Tenure,"(24.6, 30.5]",45548,0.5425
+Tenure,"(30.5, 36.4]",45925,0.54
+Tenure,"(36.4, 42.3]",45734,0.5423
+Tenure,"(42.3, 48.2]",46198,0.5402
+Tenure,"(48.2, 54.1]",46083,0.5417
+Tenure,"(54.1, 60.0]",46248,0.5443
+Usage Frequency,1.0,13797,0.6172
+Usage Frequency,2.0,13633,0.6218
+Usage Frequency,3.0,13843,0.6077
+Usage Frequency,4.0,13549,0.6145
+Usage Frequency,5.0,13716,0.614
+Usage Frequency,6.0,13746,0.6196
+Usage Frequency,7.0,13555,0.5984
+Usage Frequency,8.0,13725,0.6176
+Usage Frequency,9.0,13770,0.6123
+Usage Frequency,10.0,15090,0.5468
+Usage Frequency,11.0,15311,0.5516
+Usage Frequency,12.0,15179,0.5497
+Usage Frequency,13.0,15015,0.5475
+Usage Frequency,14.0,15094,0.553
+Usage Frequency,15.0,15129,0.5456
+Usage Frequency,16.0,14949,0.5495
+Usage Frequency,17.0,15058,0.5464
+Usage Frequency,18.0,14871,0.5458
+Usage Frequency,19.0,15204,0.5503
+Usage Frequency,20.0,15258,0.5439
+Usage Frequency,21.0,15205,0.5511
+Usage Frequency,22.0,15005,0.5525
+Usage Frequency,23.0,15072,0.5541
+Usage Frequency,24.0,15038,0.5491
+Usage Frequency,25.0,15237,0.5426
+Usage Frequency,26.0,15134,0.5513
+Usage Frequency,27.0,15121,0.5503
+Usage Frequency,28.0,15012,0.5559
+Usage Frequency,29.0,15284,0.5452
+Usage Frequency,30.0,15232,0.5471
+Support Calls,0.0,69875,0.3028
+Support Calls,1.0,69476,0.3036
+Support Calls,2.0,66571,0.3155
+Support Calls,3.0,52729,0.4164
+Support Calls,4.0,38750,0.585
+Support Calls,5.0,24918,0.9471
+Support Calls,6.0,23554,1.0
+Support Calls,7.0,23870,1.0
+Support Calls,8.0,23559,1.0
+Support Calls,9.0,23630,1.0
+Support Calls,10.0,23900,1.0
+Payment Delay,"(-0.03, 3.0]",67772,0.4643
+Payment Delay,"(3.0, 6.0]",50636,0.4655
+Payment Delay,"(6.0, 9.0]",50788,0.467
+Payment Delay,"(9.0, 12.0]",51434,0.4642
+Payment Delay,"(12.0, 15.0]",51188,0.466
+Payment Delay,"(15.0, 18.0]",50917,0.4655
+Payment Delay,"(18.0, 21.0]",42737,0.5721
+Payment Delay,"(21.0, 24.0]",25102,1.0
+Payment Delay,"(24.0, 27.0]",24923,1.0
+Payment Delay,"(27.0, 30.0]",25335,1.0
+Subscription Type,Basic,143026,0.5818
+Subscription Type,Premium,148678,0.5594
+Subscription Type,Standard,149128,0.5607
+Contract Length,Annual,177198,0.4608
+Contract Length,Monthly,87104,1.0
+Contract Length,Quarterly,176530,0.4603
+Total Spend,"(99.1, 190.0]",26026,1.0
+Total Spend,"(190.0, 280.0]",26199,1.0
+Total Spend,"(280.0, 370.0]",25897,1.0
+Total Spend,"(370.0, 460.0]",26406,1.0
+Total Spend,"(460.0, 550.0]",44148,0.5689
+Total Spend,"(550.0, 640.0]",58354,0.4114
+Total Spend,"(640.0, 730.0]",58527,0.4112
+Total Spend,"(730.0, 820.0]",58691,0.4165
+Total Spend,"(820.0, 910.0]",58351,0.4084
+Total Spend,"(910.0, 1000.0]",58233,0.4124
+Last Interaction,1.0,16727,0.4881
+Last Interaction,2.0,16663,0.4946
+Last Interaction,3.0,16711,0.4955
+Last Interaction,4.0,16570,0.4905
+Last Interaction,5.0,16710,0.4914
+Last Interaction,6.0,16746,0.492
+Last Interaction,7.0,16914,0.494
+Last Interaction,8.0,16762,0.4899
+Last Interaction,9.0,16532,0.4948
+Last Interaction,10.0,16685,0.4911
+Last Interaction,11.0,16508,0.4949
+Last Interaction,12.0,16722,0.4925
+Last Interaction,13.0,16624,0.494
+Last Interaction,14.0,16771,0.4906
+Last Interaction,15.0,16750,0.4964
+Last Interaction,16.0,12789,0.6651
+Last Interaction,17.0,12534,0.6615
+Last Interaction,18.0,12635,0.6625
+Last Interaction,19.0,12780,0.6651
+Last Interaction,20.0,12639,0.6628
+Last Interaction,21.0,12645,0.666
+Last Interaction,22.0,12690,0.6678
+Last Interaction,23.0,12644,0.6693
+Last Interaction,24.0,12893,0.6617
+Last Interaction,25.0,12603,0.6684
+Last Interaction,26.0,12823,0.6658
+Last Interaction,27.0,12787,0.6613
+Last Interaction,28.0,12754,0.6623
+Last Interaction,29.0,12567,0.6691
+Last Interaction,30.0,12654,0.6661

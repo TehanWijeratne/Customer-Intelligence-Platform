@@ -1,0 +1,9 @@
+column,value,count,case_or_space_variant
+Gender,Female,34353,False
+Gender,Male,30021,False
+Subscription Type,Standard,21502,False
+Subscription Type,Basic,21451,False
+Subscription Type,Premium,21421,False
+Contract Length,Monthly,22130,False
+Contract Length,Annual,21410,False
+Contract Length,Quarterly,20834,False

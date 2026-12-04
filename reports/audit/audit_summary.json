@@ -1,0 +1,86 @@
+{
+  "train": {
+    "rows": 440833,
+    "columns": 12,
+    "memory_mb": 104.9,
+    "fully_empty_rows": 1,
+    "rows_with_any_missing": 1,
+    "exact_duplicate_rows": 0,
+    "duplicate_rows_ignoring_id": 0,
+    "repeated_ids": 0,
+    "missing_ids": 1,
+    "share_of_rows_where_feature_value_has_pure_target": {
+      "Age": 0.1852,
+      "Gender": 0.0,
+      "Tenure": 0.0,
+      "Usage Frequency": 0.0,
+      "Support Calls": 0.2688,
+      "Payment Delay": 0.1906,
+      "Subscription Type": 0.0,
+      "Contract Length": 0.1976,
+      "Last Interaction": 0.0
+    },
+    "total_spend_non_integer_share_by_target": {
+      "0.0": 0.9711,
+      "1.0": 0.2151
+    },
+    "simple_rule_check": {
+      "rows_flagged": 236320,
+      "target_rate_flagged": 1.0,
+      "target_rate_not_flagged": 0.0669,
+      "accuracy_if_flagged_means_churn": 0.969
+    }
+  },
+  "test": {
+    "rows": 64374,
+    "columns": 12,
+    "memory_mb": 15.32,
+    "fully_empty_rows": 0,
+    "rows_with_any_missing": 0,
+    "exact_duplicate_rows": 0,
+    "duplicate_rows_ignoring_id": 0,
+    "repeated_ids": 0,
+    "missing_ids": 0,
+    "share_of_rows_where_feature_value_has_pure_target": {
+      "Age": 0.0,
+      "Gender": 0.0,
+      "Tenure": 0.0,
+      "Usage Frequency": 0.0,
+      "Support Calls": 0.0,
+      "Payment Delay": 0.0,
+      "Subscription Type": 0.0,
+      "Contract Length": 0.0,
+      "Last Interaction": 0.0
+    },
+    "total_spend_non_integer_share_by_target": {
+      "0": 0.0,
+      "1": 0.0
+    },
+    "simple_rule_check": {
+      "rows_flagged": 59851,
+      "target_rate_flagged": 0.5035,
+      "target_rate_not_flagged": 0.0794,
+      "accuracy_if_flagged_means_churn": 0.5328
+    }
+  },
+  "train_vs_test": {
+    "shared_ids": 62995,
+    "train_id_range": [
+      2.0,
+      449999.0
+    ],
+    "test_id_range": [
+      1.0,
+      64374.0
+    ],
+    "test_rows_matching_a_train_row_ignoring_id": 0,
+    "shared_id_agreement": {
+      "Age": 0.021,
+      "Gender": 0.5002,
+      "Tenure": 0.0164,
+      "Contract Length": 0.3346,
+      "Churn": 0.4797
+    },
+    "train_missing_id_numbers_between_min_and_max": 9166
+  }
+}

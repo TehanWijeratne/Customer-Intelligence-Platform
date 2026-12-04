@@ -1,0 +1,15 @@
+Churn,min,max,size,feature
+0,18,65,33881,Age
+1,18,65,30493,Age
+0,1,60,33881,Tenure
+1,1,60,30493,Tenure
+0,1,30,33881,Usage Frequency
+1,1,30,30493,Usage Frequency
+0,0,10,33881,Support Calls
+1,0,10,30493,Support Calls
+0,0,30,33881,Payment Delay
+1,0,30,30493,Payment Delay
+0,100,1000,33881,Total Spend
+1,100,1000,30493,Total Spend
+0,1,30,33881,Last Interaction
+1,1,30,30493,Last Interaction
