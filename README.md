@@ -1,8 +1,8 @@
-# Customer Intelligence Platform – Customer Churn Prediction & Retention Analytics
+# Customer Intelligence Platform – Customer Churn Prediction & Explainability
 
 I'm building this project to learn how a churn project works from start to finish: checking the data, exploring it, testing patterns statistically, building and comparing models, explaining their predictions, and showing the results in a dashboard.
 
-**Current status: Phase 3 (model development and evaluation) is done.** Next is explainability.
+**Current status: Phases 1–4 are done.** Phase 4 (explainability) includes the A vs B comparison as its Stage 5. Phase 5 (risk scoring and retention) hasn't been started. I'm now building the Streamlit app (Phase 6): all seven pages are built (steps 6.1 to 6.8), and the quality pass and deployment are still to do.
 
 ## Objectives
 
@@ -10,7 +10,7 @@ I'm building this project to learn how a churn project works from start to finis
 - Predict each customer's probability of churning.
 - Compare several machine learning models fairly on the same validation setup.
 - Explain individual predictions with SHAP.
-- Group customers into risk bands to support retention planning.
+- Later, if Phase 5 goes ahead: group customers into risk bands. This isn't done, and the app doesn't do retention analysis.
 - Present the results in an interactive Streamlit dashboard.
 
 ## Data
@@ -28,7 +28,7 @@ The data is very clean: one empty row, no duplicates, no outliers, no multicolli
 
 Because of this, I treat the two files as two separate experiments: A is the training file and B is the testing file. I don't use the testing file as a check on models from A.
 
-Reports: [docs/01_data_quality_report.md](docs/01_data_quality_report.md) (data audit), [docs/02_exploratory_data_analysis.md](docs/02_exploratory_data_analysis.md) (EDA and statistical tests, with effect sizes and confidence intervals) and [docs/03_model_development.md](docs/03_model_development.md) (models and evaluation).
+Reports: [docs/01_data_quality_report.md](docs/01_data_quality_report.md) (data audit), [docs/02_exploratory_data_analysis.md](docs/02_exploratory_data_analysis.md) (EDA and statistical tests, with effect sizes and confidence intervals), [docs/03_model_development.md](docs/03_model_development.md) (models and evaluation), and for Phase 4 [reports/explainability/stage4_methods_and_results.md](reports/explainability/stage4_methods_and_results.md) (SHAP, PDP/ICE, interactions, threshold sensitivity) and [reports/explainability/stage5_comparative_report.md](reports/explainability/stage5_comparative_report.md) (A vs B comparison). The app plan is [docs/06_application_architecture.md](docs/06_application_architecture.md).
 
 ## Model results so far (Phase 3)
 
@@ -59,20 +59,25 @@ The dataset belongs to its Kaggle author and is shared under the licence shown o
 1. **Data audit**: structure, quality, leakage checks, train/test comparison (done).
 2. **Exploratory and statistical analysis**: churn rates by feature, chi-square and Mann–Whitney tests with effect sizes, confidence intervals and Holm correction, plus an investigation of the suspicious patterns (done).
 3. **Model development and evaluation**: preprocessing inside scikit-learn pipelines, so nothing is fitted on validation or holdout data. Dummy and logistic regression baselines, then a decision tree, random forest, HistGradientBoosting and XGBoost, compared with stratified 5-fold cross-validation and a fixed seed, then light tuning. Evaluated with PR-AUC, ROC-AUC, precision, recall, F1 and calibration, each experiment on its own holdout (done).
-4. **Explainability**: SHAP values and partial dependence, including a check of whether the models simply learned each file's cut-offs.
-5. **Risk scoring and retention analysis**: risk bands and their profiles.
-6. **Dashboard**: Streamlit app.
+4. **Explainability**: SHAP values and partial dependence, including a check of whether the models simply learned each file's cut-offs. Stage 5 compares Experiments A and B (done).
+5. **Risk scoring and retention analysis**: risk bands and their profiles (not started).
+6. **Dashboard**: Streamlit app that reads the saved outputs (in progress).
 
 The full plan, with what each phase needs before it counts as done, is in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Technology
 
-In use now: Python 3.12, pandas, NumPy, SciPy, statsmodels, Matplotlib, Seaborn, scikit-learn, XGBoost, joblib and pytest. I'll add SHAP, Plotly and Streamlit when a phase needs them. SQL Server is optional, and I'll only use it if the final design has a real need for a database.
+In use now: Python 3.12, pandas, NumPy, SciPy, statsmodels, Matplotlib, Seaborn, scikit-learn, XGBoost, joblib, SHAP, Streamlit, Plotly and pytest. SQL Server is optional, and I'll only use it if the final design has a real need for a database.
 
 ## Project structure
 
 ```
 customer-intelligence-platform/
+├── app/              # Streamlit app (Phase 6): reads reports/, never writes
+│   ├── streamlit_app.py  # entry point and navigation
+│   ├── core/         # saved-output registry and checks (no Streamlit code)
+│   ├── ui/           # theme and page components
+│   └── views/        # one module per page
 ├── data/
 │   ├── raw/          # original Kaggle CSVs (not committed)
 │   ├── interim/      # cleaned but not model-ready data
@@ -84,16 +89,17 @@ customer-intelligence-platform/
 │   ├── audit/                 # Phase 1 tables
 │   ├── statistical_analysis/  # Phase 2 test results and summary.json
 │   ├── eda/                   # Phase 2 figures and tables
-│   └── models/                # Phase 3: experiment_a/, experiment_b/, comparison/
+│   ├── models/                # Phase 3: experiment_a/, experiment_b/, comparison/
+│   └── explainability/        # Phase 4: experiment_a/, experiment_b/, comparison/
 ├── scripts/          # run_audit.py, run_statistical_analysis.py, run_eda.py,
-│                     # run_experiment_a.py, run_experiment_b.py, run_model_comparison.py
+│                     # run_experiment_a.py, run_experiment_b.py, run_model_comparison.py,
+│                     # run_explainability.py, run_explainability_comparison.py
 ├── src/churn/        # data.py, audit.py, statistical_analysis.py, eda.py,
 │                     # preprocessing.py, model_training.py, model_evaluation.py,
-│                     # experiment.py, model_comparison.py
-└── tests/            # pytest unit tests
+│                     # experiment.py, model_comparison.py, explainability*.py
+└── tests/            # pytest unit tests; tests/app/ for the app
 ```
 
-I'll add a folder for the dashboard in the phase that needs it.
 
 ## How to run
 
@@ -108,7 +114,19 @@ python -m venv .venv
 .\.venv\Scripts\python.exe scripts\run_experiment_a.py
 .\.venv\Scripts\python.exe scripts\run_experiment_b.py
 .\.venv\Scripts\python.exe scripts\run_model_comparison.py
+.\.venv\Scripts\python.exe scripts\run_explainability.py
+.\.venv\Scripts\python.exe scripts\run_explainability_comparison.py
 .\.venv\Scripts\python.exe -m pytest
 ```
 
 All scripts only read `data/raw/` and write to `reports/`, plus `models/` for the fitted pipelines. Running them again gives byte-identical reports. The statistics and EDA scripts take about 75 seconds each. Experiment A takes about an hour on a 4-core laptop, mostly the random forest tuning, and Experiment B about 8 minutes.
+
+### Running the app
+
+The app only reads the saved outputs in `reports/`, so it doesn't need the raw data. From the project folder:
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app\streamlit_app.py
+```
+
+It's a research demo built on a synthetic-looking Kaggle dataset, not a tool for decisions about real customers.

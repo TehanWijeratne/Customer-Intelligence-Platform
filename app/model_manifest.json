@@ -1,0 +1,244 @@
+{
+  "manifest_version": 1,
+  "written": "2026-12-05",
+  "purpose": "Expected state of the two final models. Read by app/core/models.py; never updated by the app.",
+  "environment": {
+    "python": "3.12.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0"
+  },
+  "saved_with": {
+    "a": {
+      "python": "3.12.0",
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2"
+    },
+    "b": {
+      "python": "3.12.0",
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2"
+    }
+  },
+  "tolerance": {
+    "probability": 1e-06,
+    "source": "docs/06_application_architecture.md, section 6.3"
+  },
+  "models": {
+    "a": {
+      "file": "models/experiment_a/random_forest_tuned.joblib",
+      "size_bytes": 9723067,
+      "sha256": "3fa4e324cb8e5d04bf06b4e65e0ed21c069c330e1a56c33825c66e78a9d077f5",
+      "final_model": "random_forest_tuned",
+      "final_model_source": "reports/models/experiment_a/selection.json",
+      "tuned_params": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "threshold": 0.18,
+      "threshold_source": "reports/models/experiment_a/metrics.json",
+      "pipeline": {
+        "steps": [
+          "preprocess",
+          "model"
+        ],
+        "preprocess_steps": [
+          "spend_precision",
+          "columns"
+        ],
+        "spend_mode": "original",
+        "spend_step_class": "churn.preprocessing.SpendPrecision",
+        "categories": {
+          "Gender": [
+            "Female",
+            "Male"
+          ],
+          "Subscription Type": [
+            "Basic",
+            "Premium",
+            "Standard"
+          ],
+          "Contract Length": [
+            "Annual",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        "model_class": "sklearn.ensemble._forest.RandomForestClassifier",
+        "model_params": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 20,
+          "max_features": 0.5,
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 200,
+          "n_jobs": -1,
+          "oob_score": false,
+          "random_state": 42,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "feature_names_in": [
+          "Age",
+          "Tenure",
+          "Usage Frequency",
+          "Support Calls",
+          "Payment Delay",
+          "Total Spend",
+          "Last Interaction",
+          "Gender",
+          "Subscription Type",
+          "Contract Length"
+        ],
+        "classes": [
+          0,
+          1
+        ],
+        "n_estimators_fitted": 200
+      },
+      "custom_transformers": [
+        "churn.preprocessing.SpendPrecision"
+      ],
+      "reference_cases": {
+        "file": "reports/explainability/experiment_a/tables/local_cases.csv",
+        "sha256": "f9628d3124814a722ba217cce2a6760a5d4e502c7c31e6782f6965a05315fb8e",
+        "case_ids": [
+          "FN-1",
+          "FN-2",
+          "FN-3",
+          "FN-4",
+          "FN-5",
+          "FP-1",
+          "FP-2",
+          "FP-3",
+          "CC-1",
+          "CC-2",
+          "CN-1",
+          "CN-2",
+          "NT-1",
+          "NT-2"
+        ],
+        "count": 14,
+        "note": "Internal reference values; never displayed."
+      }
+    },
+    "b": {
+      "file": "models/experiment_b/random_forest_tuned.joblib",
+      "size_bytes": 7739867,
+      "sha256": "c71b34e10509803cc28be04782ceb00ee63abc4d7351cd316019d096e3cd2833",
+      "final_model": "random_forest_tuned",
+      "final_model_source": "reports/models/experiment_b/selection.json",
+      "tuned_params": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "threshold": 0.47,
+      "threshold_source": "reports/models/experiment_b/metrics.json",
+      "pipeline": {
+        "steps": [
+          "preprocess",
+          "model"
+        ],
+        "preprocess_steps": [
+          "spend_precision",
+          "columns"
+        ],
+        "spend_mode": "original",
+        "spend_step_class": "churn.preprocessing.SpendPrecision",
+        "categories": {
+          "Gender": [
+            "Female",
+            "Male"
+          ],
+          "Subscription Type": [
+            "Basic",
+            "Premium",
+            "Standard"
+          ],
+          "Contract Length": [
+            "Annual",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        "model_class": "sklearn.ensemble._forest.RandomForestClassifier",
+        "model_params": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 20,
+          "max_features": 0.5,
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 2,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 200,
+          "n_jobs": -1,
+          "oob_score": false,
+          "random_state": 42,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "feature_names_in": [
+          "Age",
+          "Tenure",
+          "Usage Frequency",
+          "Support Calls",
+          "Payment Delay",
+          "Total Spend",
+          "Last Interaction",
+          "Gender",
+          "Subscription Type",
+          "Contract Length"
+        ],
+        "classes": [
+          0,
+          1
+        ],
+        "n_estimators_fitted": 200
+      },
+      "custom_transformers": [
+        "churn.preprocessing.SpendPrecision"
+      ],
+      "reference_cases": {
+        "file": "reports/explainability/experiment_b/tables/local_cases.csv",
+        "sha256": "8fc0d52aa605701ca217faa88de606ce851d5c3fe662ea8cd23141eacdc75112",
+        "case_ids": [
+          "FN-1",
+          "FN-2",
+          "FP-1",
+          "FP-2",
+          "ET-1",
+          "CC-1",
+          "CC-2",
+          "CN-1",
+          "CN-2",
+          "NT-1",
+          "NT-2"
+        ],
+        "count": 11,
+        "note": "Internal reference values; never displayed."
+      }
+    }
+  },
+  "history": []
+}

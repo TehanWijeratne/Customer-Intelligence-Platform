@@ -1,0 +1,27 @@
+# Streamlit settings for the Customer Intelligence Platform app.
+# Theme only, plus privacy and error settings. No secrets are stored here or needed.
+
+[theme]
+# Light only: the saved Phase 2-4 PNGs have white backgrounds.
+base = "light"
+primaryColor = "#1F4E79"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7FA"
+textColor = "#1F2933"
+linkColor = "#1F4E79"
+borderColor = "#E3E8EF"
+dataframeBorderColor = "#E3E8EF"
+baseRadius = "small"
+showSidebarBorder = true
+
+[client]
+# Show a short message instead of a stack trace when something fails.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+runOnSave = false
