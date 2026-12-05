@@ -1,0 +1,16 @@
+feature,coefficient_a,coefficient_b,sign_flip,change,difference_b_minus_a
+Contract Length_Monthly,6.801727,0.281616,False,same sign,-6.520112
+Contract Length_Annual,-3.395115,-0.056287,False,same sign,3.338827
+Contract Length_Quarterly,-3.406613,-0.225328,False,same sign,3.181284
+Support Calls,2.299895,1.035705,False,same sign,-1.264190
+Total Spend,-1.455885,-0.258662,False,same sign,1.197223
+Payment Delay,0.923679,1.893247,False,same sign,0.969568
+Tenure,-0.135643,0.598092,True,sign flips,0.733735
+Last Interaction,0.524637,-0.005296,False,near zero in one file,-0.529933
+Usage Frequency,-0.128624,-0.523725,False,same sign,-0.395101
+Age,0.444628,0.271749,False,same sign,-0.172879
+Subscription Type_Standard,-0.039454,-0.008454,False,near zero in both,0.031000
+Subscription Type_Basic,0.079445,0.055428,False,same sign,-0.024017
+Subscription Type_Premium,-0.039990,-0.046973,False,near zero in both,-0.006983
+Gender_Female,0.574357,0.571321,False,same sign,-0.003036
+Gender_Male,-0.574357,-0.571321,False,same sign,0.003036

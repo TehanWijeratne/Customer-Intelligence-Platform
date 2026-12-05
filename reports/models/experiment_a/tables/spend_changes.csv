@@ -1,0 +1,4 @@
+mode,rows_changed,max_abs_change,rows_crossing_threshold
+original,0,0.000000,0
+truncate,191402,0.990000,0
+round,191402,0.500000,19

@@ -2,7 +2,7 @@
 
 I'm building this project to learn how a churn project works from start to finish: checking the data, exploring it, testing patterns statistically, building and comparing models, explaining their predictions, and showing the results in a dashboard.
 
-**Current status: Phase 2 (exploratory and statistical analysis) is done.** I haven't trained or evaluated any models yet.
+**Current status: Phase 3 (model development and evaluation) is done.** Next is explainability.
 
 ## Objectives
 
@@ -28,7 +28,29 @@ The data is very clean: one empty row, no duplicates, no outliers, no multicolli
 
 Because of this, I treat the two files as two separate experiments: A is the training file and B is the testing file. I don't use the testing file as a check on models from A.
 
-Reports: [docs/01_data_quality_report.md](docs/01_data_quality_report.md) (data audit) and [docs/02_exploratory_data_analysis.md](docs/02_exploratory_data_analysis.md) (EDA and statistical tests, with effect sizes and confidence intervals).
+Reports: [docs/01_data_quality_report.md](docs/01_data_quality_report.md) (data audit), [docs/02_exploratory_data_analysis.md](docs/02_exploratory_data_analysis.md) (EDA and statistical tests, with effect sizes and confidence intervals) and [docs/03_model_development.md](docs/03_model_development.md) (models and evaluation).
+
+## Model results so far (Phase 3)
+
+Each experiment has its own 80/20 split, 5-fold cross-validation on the 80%, and a holdout scored once at the end. Holdout scores:
+
+| | Experiment A (training file) | Experiment B (testing file) |
+|---|---|---|
+| Majority-class dummy, PR-AUC | 0.567 | 0.474 |
+| Logistic regression, PR-AUC / F1 | 0.974 / 0.904 | 0.893 / 0.819 |
+| Final model (tuned random forest), PR-AUC / F1 | 1.000 / 0.9999 | 1.000 / 0.9997 |
+| Final model, wrong predictions | 8 of 88,167 | 4 of 12,875 |
+
+These near-perfect scores describe the data, not a model that's good at predicting churn. Both files' labels are almost fully determined by simple thresholds on the features, which tree models pick up exactly. Real churn data doesn't look like this.
+
+I checked for leakage directly. Refitting the final model on shuffled labels drops its validation ROC-AUC to 0.50 in both experiments, and no holdout row duplicates a training row. CV and holdout scores agree to within 0.003.
+
+The two files lead the models in different directions:
+- Contract Length dominates logistic regression in A, and Payment Delay is the most important feature in B for both models.
+- Tenure's effect changes sign between the files.
+- Gender is the only relationship that stays the same.
+
+Truncating or rounding `Total Spend` made no difference, so I kept the original values. Details, limitations and next steps are in the Phase 3 report.
 
 The dataset belongs to its Kaggle author and is shared under the licence shown on its Kaggle page. This repository only contains code and summary tables, not the data itself.
 
@@ -36,18 +58,16 @@ The dataset belongs to its Kaggle author and is shared under the licence shown o
 
 1. **Data audit**: structure, quality, leakage checks, train/test comparison (done).
 2. **Exploratory and statistical analysis**: churn rates by feature, chi-square and Mann–Whitney tests with effect sizes, confidence intervals and Holm correction, plus an investigation of the suspicious patterns (done).
-3. **Preprocessing and feature engineering** inside scikit-learn pipelines, so nothing is fitted on validation or test data.
-4. **Modelling**: a baseline first, then logistic regression, tree-based models and XGBoost, compared with stratified cross-validation and a fixed random seed. Run separately for Experiment A and Experiment B.
-5. **Evaluation**: ROC-AUC, PR-AUC, precision, recall, F1 and calibration, each experiment on its own held-out data.
-6. **Explainability**: SHAP values for global and individual explanations.
-7. **Risk scoring and retention analysis**: risk bands and their profiles.
-8. **Dashboard**: Streamlit app.
+3. **Model development and evaluation**: preprocessing inside scikit-learn pipelines, so nothing is fitted on validation or holdout data. Dummy and logistic regression baselines, then a decision tree, random forest, HistGradientBoosting and XGBoost, compared with stratified 5-fold cross-validation and a fixed seed, then light tuning. Evaluated with PR-AUC, ROC-AUC, precision, recall, F1 and calibration, each experiment on its own holdout (done).
+4. **Explainability**: SHAP values and partial dependence, including a check of whether the models simply learned each file's cut-offs.
+5. **Risk scoring and retention analysis**: risk bands and their profiles.
+6. **Dashboard**: Streamlit app.
 
 The full plan, with what each phase needs before it counts as done, is in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Technology
 
-In use now: Python 3.12, pandas, NumPy, SciPy, statsmodels, Matplotlib, Seaborn and pytest. I'll add scikit-learn, XGBoost, SHAP, Plotly and Streamlit when a phase needs them. SQL Server is optional, and I'll only use it if the final design has a real need for a database.
+In use now: Python 3.12, pandas, NumPy, SciPy, statsmodels, Matplotlib, Seaborn, scikit-learn, XGBoost, joblib and pytest. I'll add SHAP, Plotly and Streamlit when a phase needs them. SQL Server is optional, and I'll only use it if the final design has a real need for a database.
 
 ## Project structure
 
@@ -59,16 +79,21 @@ customer-intelligence-platform/
 │   └── processed/    # model-ready data
 ├── docs/             # data quality report, EDA report, roadmap, decision log
 ├── notebooks/        # exploration notebooks
+├── models/           # fitted pipelines, *.joblib (not committed; rebuilt by the scripts)
 ├── reports/
 │   ├── audit/                 # Phase 1 tables
 │   ├── statistical_analysis/  # Phase 2 test results and summary.json
-│   └── eda/                   # Phase 2 figures and tables
-├── scripts/          # run_audit.py, run_statistical_analysis.py, run_eda.py
-├── src/churn/        # data.py, audit.py, statistical_analysis.py, eda.py
+│   ├── eda/                   # Phase 2 figures and tables
+│   └── models/                # Phase 3: experiment_a/, experiment_b/, comparison/
+├── scripts/          # run_audit.py, run_statistical_analysis.py, run_eda.py,
+│                     # run_experiment_a.py, run_experiment_b.py, run_model_comparison.py
+├── src/churn/        # data.py, audit.py, statistical_analysis.py, eda.py,
+│                     # preprocessing.py, model_training.py, model_evaluation.py,
+│                     # experiment.py, model_comparison.py
 └── tests/            # pytest unit tests
 ```
 
-I'll add folders for models and the dashboard in the phases that need them.
+I'll add a folder for the dashboard in the phase that needs it.
 
 ## How to run
 
@@ -80,7 +105,10 @@ python -m venv .venv
 .\.venv\Scripts\python.exe scripts\run_audit.py
 .\.venv\Scripts\python.exe scripts\run_statistical_analysis.py
 .\.venv\Scripts\python.exe scripts\run_eda.py
+.\.venv\Scripts\python.exe scripts\run_experiment_a.py
+.\.venv\Scripts\python.exe scripts\run_experiment_b.py
+.\.venv\Scripts\python.exe scripts\run_model_comparison.py
 .\.venv\Scripts\python.exe -m pytest
 ```
 
-All scripts only read `data/raw/`, and write to `reports/`. Running them again gives byte-identical outputs. The statistics script and the EDA script each take about 75 seconds.
+All scripts only read `data/raw/` and write to `reports/`, plus `models/` for the fitted pipelines. Running them again gives byte-identical reports. The statistics and EDA scripts take about 75 seconds each. Experiment A takes about an hour on a 4-core laptop, mostly the random forest tuning, and Experiment B about 8 minutes.

@@ -1,0 +1,11 @@
+feature,importance_mean,importance_sd
+Contract Length,0.170565,0.001914
+Support Calls,0.096270,0.001223
+Total Spend,0.036974,0.000524
+Payment Delay,0.013221,0.000213
+Gender,0.005579,0.000188
+Last Interaction,0.004593,0.000306
+Age,0.002545,0.000055
+Tenure,0.000326,0.000038
+Usage Frequency,0.000190,0.000030
+Subscription Type,0.000038,0.000021

@@ -1,0 +1,18 @@
+{
+  "rule": "keep \"original\" unless another mode raises mean validation PR-AUC by more than the fold SD of the original for at least 3 of the 4 models. If both alternatives qualify, prefer \"truncate\" (it keeps every \"< 500\"-style comparison exact).",
+  "truncate_minus_original_pr_auc": {
+    "logistic_regression": 0.0,
+    "decision_tree": 0.0,
+    "hist_gradient_boosting": 0.0,
+    "xgboost": 0.0
+  },
+  "truncate_models_better_by_more_than_1sd": 0,
+  "round_minus_original_pr_auc": {
+    "logistic_regression": 0.0,
+    "decision_tree": 0.0,
+    "hist_gradient_boosting": 0.0,
+    "xgboost": 0.0
+  },
+  "round_models_better_by_more_than_1sd": 0,
+  "chosen_mode": "original"
+}

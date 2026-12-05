@@ -1,0 +1,3 @@
+part,rows,churners,churn_rate,min_customer_id,max_customer_id
+training_portion,51499,24394,0.473679,2,64374
+holdout,12875,6099,0.473709,1,64371

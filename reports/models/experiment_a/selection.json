@@ -1,0 +1,21 @@
+{
+  "rule": "Take the best mean PR-AUC; every candidate within one standard error (fold SD / sqrt(k)) of it counts as equally good, and the simplest of those is chosen (order in COMPLEXITY_ORDER; an untuned model counts as simpler than its tuned version).",
+  "best_mean_model": "hist_gradient_boosting_tuned",
+  "best_mean_pr_auc": 1.0,
+  "one_se": 0.0,
+  "cutoff": 1.0,
+  "candidates_within_1se": [
+    "hist_gradient_boosting",
+    "hist_gradient_boosting_tuned",
+    "random_forest_tuned"
+  ],
+  "chosen_model": "random_forest_tuned",
+  "chosen_cv_pr_auc": 1.0,
+  "spend_mode": "original",
+  "tuned_params": {
+    "max_depth": 20,
+    "max_features": 0.5,
+    "min_samples_leaf": 2,
+    "n_estimators": 200
+  }
+}

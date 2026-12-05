@@ -1,0 +1,16 @@
+feature,coefficient,odds_ratio,abs_coefficient
+Payment Delay,1.893247,6.640896,1.893247
+Support Calls,1.035705,2.817092,1.035705
+Gender_Male,-0.658893,0.517424,0.658893
+Tenure,0.598092,1.818646,0.598092
+Usage Frequency,-0.523725,0.592310,0.523725
+Gender_Female,0.483749,1.622145,0.483749
+Contract Length_Quarterly,-0.283710,0.752985,0.283710
+Age,0.271749,1.312257,0.271749
+Total Spend,-0.258662,0.772084,0.258662
+Contract Length_Monthly,0.223234,1.250114,0.223234
+Contract Length_Annual,-0.114669,0.891661,0.114669
+Subscription Type_Premium,-0.105355,0.900005,0.105355
+Subscription Type_Standard,-0.066836,0.935349,0.066836
+Last Interaction,-0.005296,0.994718,0.005296
+Subscription Type_Basic,-0.002954,0.997051,0.002954

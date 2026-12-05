@@ -1,0 +1,4 @@
+mode,spearman_rho_with_churn,rows_below_threshold,churn_rate_below_threshold,churn_rate_at_or_above,distinct_values
+original,-0.397571,92522,1.000000,0.413146,64593
+truncate,-0.396875,92522,1.000000,0.413146,901
+round,-0.397573,92503,1.000000,0.413189,901

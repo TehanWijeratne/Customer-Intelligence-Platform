@@ -1,0 +1,62 @@
+{
+  "final_models": {
+    "A": "random_forest_tuned",
+    "B": "random_forest_tuned"
+  },
+  "spend_mode": {
+    "A": "original",
+    "B": "original"
+  },
+  "thresholds": {
+    "A": 0.18,
+    "B": 0.47
+  },
+  "lr_sign_flips": [
+    "Tenure"
+  ],
+  "lr_near_zero_in_one_file": [
+    "Last Interaction"
+  ],
+  "rank_agreement_lr": {
+    "spearman_rho": 0.309090909090909,
+    "top3_a": [
+      "Contract Length",
+      "Support Calls",
+      "Total Spend"
+    ],
+    "top3_b": [
+      "Payment Delay",
+      "Support Calls",
+      "Tenure"
+    ],
+    "top3_overlap": 1
+  },
+  "rank_agreement_final": {
+    "spearman_rho": 0.2727272727272727,
+    "top3_a": [
+      "Contract Length",
+      "Support Calls",
+      "Total Spend"
+    ],
+    "top3_b": [
+      "Payment Delay",
+      "Support Calls",
+      "Tenure"
+    ],
+    "top3_overlap": 1
+  },
+  "label_permutation": {
+    "A": {
+      "val_roc_auc_mean": 0.497297,
+      "val_average_precision_mean": 0.564753,
+      "train_roc_auc_mean": 0.999825,
+      "churn_rate": 0.567108
+    },
+    "B": {
+      "val_roc_auc_mean": 0.499272,
+      "val_average_precision_mean": 0.472621,
+      "train_roc_auc_mean": 1.0,
+      "churn_rate": 0.473679
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "customer_id_not_in_features": true,
+  "feature_columns": [
+    "Age",
+    "Tenure",
+    "Usage Frequency",
+    "Support Calls",
+    "Payment Delay",
+    "Total Spend",
+    "Last Interaction",
+    "Gender",
+    "Subscription Type",
+    "Contract Length"
+  ],
+  "train_holdout_ids_disjoint": true,
+  "train_holdout_index_disjoint": true,
+  "rows_accounted_for": true,
+  "holdout_id_md5": "f9c29b2fa3d39a4cd7e0180b03056d83",
+  "holdout_rows_with_identical_feature_row_in_training_portion": 0,
+  "churn_rate_gap_train_vs_holdout": 3e-05,
+  "label_permutation": {
+    "val_roc_auc_mean": 0.499272,
+    "val_average_precision_mean": 0.472621,
+    "train_roc_auc_mean": 1.0,
+    "churn_rate": 0.473679
+  }
+}
