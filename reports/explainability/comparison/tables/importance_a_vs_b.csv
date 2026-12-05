@@ -1,0 +1,21 @@
+experiment,feature,phase2_effect_measure,phase2_abs_effect,phase2_rank,phase3_rf_permutation_share,phase3_rf_permutation_rank,phase4_mean_abs_shap,phase4_shap_ci_low,phase4_shap_ci_high,phase4_shap_share,phase4_shap_rank,phase4_shap_rank_ci
+A,Age,rank-biserial r,0.228510,5,0.138973,4,0.075014,0.070496,0.079735,0.117333,4,3-5
+A,Tenure,rank-biserial r,0.060173,8,0.001304,8,0.014550,0.013499,0.015821,0.022758,8,8-8
+A,Usage Frequency,rank-biserial r,0.053199,9,0.000906,9,0.010432,0.009450,0.011385,0.016318,9,9-9
+A,Support Calls,rank-biserial r,0.645839,1,0.221961,1,0.179313,0.174801,0.183741,0.280471,1,1-1
+A,Payment Delay,rank-biserial r,0.336138,4,0.127172,5,0.068868,0.065188,0.072633,0.107720,5,4-5
+A,Total Spend,rank-biserial r,0.464465,2,0.179859,2,0.121696,0.118160,0.125426,0.190349,2,2-2
+A,Last Interaction,rank-biserial r,0.173026,7,0.093821,7,0.043371,0.041587,0.044971,0.067838,6,6-6
+A,Gender,Cramer's V,0.175395,6,0.094679,6,0.042215,0.040417,0.043935,0.066030,7,7-7
+A,Subscription Type,Cramer's V,0.020553,10,0.000183,10,0.004003,0.003497,0.004584,0.006261,10,10-10
+A,Contract Length,Cramer's V,0.433553,3,0.141144,3,0.079866,0.075964,0.083733,0.124922,3,3-4
+B,Age,rank-biserial r,0.073766,7,0.019436,8,0.035215,0.033111,0.037300,0.045304,7,7-7
+B,Tenure,rank-biserial r,0.222707,3,0.145342,3,0.098586,0.094698,0.102428,0.126830,3,3-3
+B,Usage Frequency,rank-biserial r,0.135392,5,0.057415,5,0.069306,0.065513,0.073229,0.089162,5,5-5
+B,Support Calls,rank-biserial r,0.344375,2,0.198373,2,0.143370,0.139265,0.147744,0.184445,2,2-2
+B,Payment Delay,rank-biserial r,0.639857,1,0.405607,1,0.275682,0.270430,0.281256,0.354663,1,1-1
+B,Total Spend,rank-biserial r,0.091251,6,0.038786,6,0.042411,0.040368,0.044620,0.054561,6,6-6
+B,Last Interaction,rank-biserial r,0.003269,10,-0.000000,10,0.000371,0.000341,0.000405,0.000478,10,10-10
+B,Gender,Cramer's V,0.164549,4,0.101918,4,0.079117,0.076117,0.082283,0.101784,4,4-4
+B,Subscription Type,Cramer's V,0.014565,9,0.000087,9,0.002216,0.001941,0.002530,0.002850,9,9-9
+B,Contract Length,Cramer's V,0.063932,8,0.033037,7,0.031033,0.029148,0.033198,0.039924,8,8-8

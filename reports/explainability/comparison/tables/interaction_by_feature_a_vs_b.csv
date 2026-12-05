@@ -1,0 +1,21 @@
+experiment,feature,mean_abs_shap,mean_abs_main_effect,interaction_share,strongest_partner,strongest_partner_mean_abs,mean_abs_within_feature_onehot_terms
+A,Age,0.075014,0.103978,0.504663,Support Calls,0.091487,0.000000
+A,Tenure,0.014550,0.021887,0.582451,Usage Frequency,0.020469,0.000000
+A,Usage Frequency,0.010432,0.009360,0.690250,Tenure,0.020469,0.000000
+A,Support Calls,0.179313,0.209073,0.439203,Age,0.091487,0.000000
+A,Payment Delay,0.068868,0.102110,0.428759,Support Calls,0.045794,0.000000
+A,Total Spend,0.121696,0.165571,0.403969,Support Calls,0.073016,0.000000
+A,Last Interaction,0.043371,0.056922,0.574062,Gender,0.069356,0.000000
+A,Gender,0.042215,0.041415,0.636314,Last Interaction,0.069356,0.000000
+A,Subscription Type,0.004003,0.004735,0.642880,Tenure,0.008451,0.001034
+A,Contract Length,0.079866,0.113025,0.423367,Support Calls,0.051287,0.004004
+B,Age,0.035215,0.039658,0.596379,Usage Frequency,0.053143,0.000000
+B,Tenure,0.098586,0.097637,0.578808,Payment Delay,0.081227,0.000000
+B,Usage Frequency,0.069306,0.073058,0.553581,Age,0.053143,0.000000
+B,Support Calls,0.143370,0.150687,0.504134,Payment Delay,0.093040,0.000000
+B,Payment Delay,0.275682,0.272834,0.425591,Support Calls,0.093040,0.000000
+B,Total Spend,0.042411,0.045403,0.645494,Payment Delay,0.041219,0.000000
+B,Last Interaction,0.000371,0.000474,0.740386,Usage Frequency,0.000426,0.000000
+B,Gender,0.079117,0.082232,0.601236,Payment Delay,0.088052,0.000000
+B,Subscription Type,0.002216,0.003008,0.640719,Usage Frequency,0.003252,0.000079
+B,Contract Length,0.031033,0.032382,0.700235,Total Spend,0.035546,0.001693

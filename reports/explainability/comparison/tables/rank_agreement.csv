@@ -1,0 +1,10 @@
+comparison,rho,features
+within A: Phase 2 |effect| vs Phase 4 mean |SHAP|,0.975758,10
+within A: Phase 3 permutation vs Phase 4 mean |SHAP|,0.987879,10
+within A: Phase 2 |effect| vs Phase 3 permutation,0.987879,10
+within B: Phase 2 |effect| vs Phase 4 mean |SHAP|,1.000000,10
+within B: Phase 3 permutation vs Phase 4 mean |SHAP|,0.987879,10
+within B: Phase 2 |effect| vs Phase 3 permutation,0.987879,10
+"across files: Phase 2 |effect|, A vs B",0.333333,10
+"across files: Phase 3 permutation, A vs B",0.272727,10
+"across files: Phase 4 mean |SHAP|, A vs B",0.187879,10

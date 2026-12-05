@@ -1,0 +1,85 @@
+{
+  "experiment": "experiment_b",
+  "label": "Experiment B (testing file)",
+  "model": "random_forest_tuned",
+  "model_checks": {
+    "model": "random_forest_tuned",
+    "model_class": "RandomForestClassifier",
+    "tuned_params": {
+      "max_depth": 20,
+      "max_features": 0.5,
+      "min_samples_leaf": 2,
+      "n_estimators": 200
+    },
+    "spend_mode": "original",
+    "features": [
+      "Age",
+      "Tenure",
+      "Usage Frequency",
+      "Support Calls",
+      "Payment Delay",
+      "Total Spend",
+      "Last Interaction",
+      "Gender",
+      "Subscription Type",
+      "Contract Length"
+    ],
+    "customer_id_excluded": true,
+    "holdout_id_md5": "f9c29b2fa3d39a4cd7e0180b03056d83",
+    "holdout_rows": 12875,
+    "holdout_fp_fn_at_0.5": [
+      2,
+      2
+    ],
+    "holdout_reproduces_phase3": true
+  },
+  "output_scale": "probability (TreeSHAP raw output of a random forest = mean of the trees' leaf class fractions = predict_proba)",
+  "settings": {
+    "seed": 42,
+    "n_explain": 2000,
+    "n_robustness": 500,
+    "n_background": 500,
+    "n_bootstrap": 1000,
+    "sample_from": "holdout (stratified by churn)",
+    "background_from": "training portion (stratified by churn)"
+  },
+  "sample_churn_rate": 0.4735,
+  "holdout_churn_rate": 0.473709,
+  "base_value_path_dependent": 0.473395,
+  "base_value_interventional": 0.475131,
+  "max_additivity_error": {
+    "path_dependent_onehot": "7.8e-15",
+    "path_dependent_grouped": "7.8e-15",
+    "interventional_onehot": "1.4e-08",
+    "tolerance": "1e-06"
+  },
+  "repeat_identical": true,
+  "ranking": [
+    "Payment Delay",
+    "Support Calls",
+    "Tenure",
+    "Gender",
+    "Usage Frequency",
+    "Total Spend",
+    "Age",
+    "Contract Length",
+    "Subscription Type",
+    "Last Interaction"
+  ],
+  "method_agreement": {
+    "rows": 500,
+    "spearman_rank_correlation": 1.0,
+    "kendall_tau": 1.0,
+    "same_top3": true,
+    "share_rows_same_top_feature": 0.96,
+    "features_with_substantial_disagreement": [],
+    "criteria": {
+      "rank_shift_at_least": 2,
+      "relative_difference_above": 0.25,
+      "row_correlation_below": 0.9
+    }
+  },
+  "shap_vs_permutation": {
+    "spearman_rank_correlation": 0.987879
+  }
+}

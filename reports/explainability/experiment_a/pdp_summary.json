@@ -1,0 +1,37 @@
+{
+  "experiment": "experiment_a",
+  "label": "Experiment A (training file)",
+  "model": "random_forest_tuned",
+  "rows": 2000,
+  "threshold": 0.18,
+  "features": [
+    "Age",
+    "Tenure",
+    "Usage Frequency",
+    "Support Calls",
+    "Payment Delay",
+    "Total Spend",
+    "Last Interaction",
+    "Gender",
+    "Subscription Type",
+    "Contract Length"
+  ],
+  "ice_at_own_value_max_gap": "0.0e+00",
+  "criteria": {
+    "features": "Stage 2 mean |SHAP| >= 0.01, plus (A) features in a Phase 2 pair rule",
+    "unaffected_row": "|ICE change at the PDP's largest jump| < 0.01",
+    "pdp_conceals_variation": "sd of row-level changes at the largest jump > the PDP jump"
+  },
+  "pdp_conceals_variation": [
+    "Age",
+    "Tenure",
+    "Usage Frequency",
+    "Support Calls",
+    "Payment Delay",
+    "Total Spend",
+    "Last Interaction",
+    "Gender",
+    "Subscription Type",
+    "Contract Length"
+  ]
+}

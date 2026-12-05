@@ -1,0 +1,3 @@
+experiment,threshold,holdout_rows,holdout_fp_at_0.5,holdout_fn_at_0.5,holdout_errors_at_threshold,stage3_cases,cases_no_single_feature_crosses,sample_rows,"rows: churner, predicted churn","no single feature crosses: churner, predicted churn","share no single feature crosses: churner, predicted churn","rows: non-churner, predicted stay","no single feature crosses: non-churner, predicted stay","share no single feature crosses: non-churner, predicted stay","rows: churner, predicted stay (FN)","no single feature crosses: churner, predicted stay (FN)","share no single feature crosses: churner, predicted stay (FN)"
+A,0.180000,88167,3,5,4,14,2,2000,1134,886,0.781305,866,0,0.000000,,,
+B,0.470000,12875,2,2,5,11,0,2000,946,7,0.007400,1053,255,0.242165,1.000000,0.000000,0.000000

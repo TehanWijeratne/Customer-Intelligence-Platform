@@ -1,0 +1,98 @@
+{
+  "experiment": "experiment_b",
+  "label": "Experiment B (testing file)",
+  "model": "random_forest_tuned",
+  "threshold": 0.47,
+  "sample_rows": 2000,
+  "stage2_values_reproduced_max_gap": "5.0e-07",
+  "dependence_colour_rule": "colour feature = the one explaining most of the within-value spread of the SHAP values (heuristic)",
+  "min_rows_per_value_for_steps": 10,
+  "total_spend_bins": 40,
+  "case_selection": {
+    "errors": "all at 0.5 plus any further error at the threshold",
+    "confident": ">= 0.99 (churners) / <= 0.01 (non-churners), 2 each, random with the seed",
+    "near_threshold": "2 rows closest to the threshold"
+  },
+  "case_counts": {
+    "false negative": 2,
+    "false positive": 2,
+    "confident churner": 2,
+    "confident non-churner": 2,
+    "near threshold": 2,
+    "error at threshold only": 1
+  },
+  "near_threshold_distance": [
+    0.020214,
+    0.023417
+  ],
+  "phase3_checks": {
+    "fn_fp_at_0.5": [
+      2,
+      2
+    ],
+    "phase3_fn_fp_at_0.5": [
+      2,
+      2
+    ],
+    "errors_at_threshold": 5,
+    "phase3_errors_at_threshold": 5,
+    "every_error_selected": true
+  },
+  "max_additivity_error_cases": "1e-14",
+  "max_gap_to_saved_predictions": "4.8e-13",
+  "total_spend_near_500": {
+    "trees": 200,
+    "splits_between": [
+      495,
+      506
+    ],
+    "most_common_split_thresholds": [
+      {
+        "threshold": 501.5,
+        "splits": 129
+      },
+      {
+        "threshold": 500.5,
+        "splits": 127
+      },
+      {
+        "threshold": 499.5,
+        "splits": 115
+      }
+    ],
+    "training_portion": {
+      "499_to_below_500": {
+        "rows": 62,
+        "churners": 35,
+        "churn_rate": 0.5645
+      },
+      "exactly_500": {
+        "rows": 53,
+        "churners": 28,
+        "churn_rate": 0.5283
+      },
+      "above_500_to_501": {
+        "rows": 70,
+        "churners": 30,
+        "churn_rate": 0.4286
+      }
+    },
+    "holdout": {
+      "499_to_below_500": {
+        "rows": 14,
+        "churners": 10,
+        "churn_rate": 0.7143
+      },
+      "exactly_500": {
+        "rows": 15,
+        "churners": 9,
+        "churn_rate": 0.6
+      },
+      "above_500_to_501": {
+        "rows": 9,
+        "churners": 4,
+        "churn_rate": 0.4444
+      }
+    }
+  }
+}

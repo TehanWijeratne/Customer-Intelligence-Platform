@@ -1,0 +1,11 @@
+feature,shift_measure,shift_size,shift_magnitude,median_a,median_b,churn_effect_measure,effect_size_a,ci_low_a,ci_high_a,effect_size_b,ci_low_b,ci_high_b,direction_reversed,churn_rate_step_a,churn_rate_jump_a,churn_rate_step_b,churn_rate_jump_b
+Age,KS D,0.146553,small,39.000000,42.000000,rank-biserial r,0.228510,0.225216,0.231804,0.073766,0.064852,0.082680,False,50 -> 51,0.642419,50 -> 51,0.073912
+Tenure,KS D,0.025948,negligible,32.000000,33.000000,rank-biserial r,-0.060173,-0.063615,-0.056732,0.222707,0.214013,0.231401,True,5 -> 6,-0.109768,23 -> 24,0.282528
+Usage Frequency,KS D,0.042063,negligible,16.000000,15.000000,rank-biserial r,-0.053199,-0.056640,-0.049757,-0.135392,-0.144203,-0.126581,False,9 -> 10,-0.065487,5 -> 6,-0.153038
+Support Calls,KS D,0.292820,medium,3.000000,6.000000,rank-biserial r,0.645839,0.643429,0.648249,0.344375,0.336050,0.352700,False,4 -> 5,0.362166,4 -> 5,0.286251
+Payment Delay,KS D,0.239355,medium,12.000000,19.000000,rank-biserial r,0.336138,0.332990,0.339286,0.639857,0.633243,0.646470,False,20 -> 21,0.534440,15 -> 16,0.477835
+Total Spend,KS D,0.201936,medium,661.000000,534.000000,rank-biserial r,-0.464465,-0.467501,-0.461428,-0.091251,-0.100124,-0.082378,False,,,,
+Last Interaction,KS D,0.067633,negligible,14.000000,15.000000,rank-biserial r,0.173026,0.169676,0.176376,-0.003269,-0.012201,0.005663,False,15 -> 16,0.168685,9 -> 10,-0.028430
+Gender,Cramer's V,0.067984,negligible,,,Cramer's V,0.175395,0.172730,0.178092,0.164549,0.156414,0.171116,False,,,,
+Subscription Type,Cramer's V,0.006248,negligible,,,Cramer's V,0.020553,0.018048,0.023443,0.014565,0.007691,0.022142,False,,,,
+Contract Length,Cramer's V,0.118444,small,,,Cramer's V,0.433553,0.432055,0.435096,0.063932,0.054870,0.073524,False,,,,

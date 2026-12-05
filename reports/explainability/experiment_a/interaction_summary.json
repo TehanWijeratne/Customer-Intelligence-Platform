@@ -1,0 +1,134 @@
+{
+  "experiment": "experiment_a",
+  "label": "Experiment A (training file)",
+  "model": "random_forest_tuned",
+  "rows": 2000,
+  "method": "path-dependent TreeSHAP interaction values (churn class, probability scale)",
+  "processes": 4,
+  "base_value": 0.567122,
+  "checks": {
+    "rows_sum_to_shap_values": "1e-14",
+    "total_plus_base_equals_prediction": "1e-13",
+    "symmetric": "1e-15"
+  },
+  "row_sums_vs_saved_stage2_shap_max_gap": "5.0e-07",
+  "criteria": {
+    "clear": "bootstrap 95% CI lower bound of mean |pair total| >= 0.01",
+    "weak": "... >= 0.002",
+    "negligible": "below that",
+    "suspected pair evidence": "strength plus rule-cell mean pair interaction CI above 0 (toward churn)"
+  },
+  "top_pairs": [
+    {
+      "pair": "Age x Support Calls",
+      "mean_abs_interaction": 0.091487,
+      "ci_low": 0.087292,
+      "ci_high": 0.095921,
+      "rank_ci_low": 1,
+      "rank_ci_high": 1,
+      "strength": "clear"
+    },
+    {
+      "pair": "Support Calls x Total Spend",
+      "mean_abs_interaction": 0.073016,
+      "ci_low": 0.069699,
+      "ci_high": 0.076425,
+      "rank_ci_low": 2,
+      "rank_ci_high": 3,
+      "strength": "clear"
+    },
+    {
+      "pair": "Last Interaction x Gender",
+      "mean_abs_interaction": 0.069356,
+      "ci_low": 0.066956,
+      "ci_high": 0.071778,
+      "rank_ci_low": 2,
+      "rank_ci_high": 3,
+      "strength": "clear"
+    },
+    {
+      "pair": "Support Calls x Contract Length",
+      "mean_abs_interaction": 0.051287,
+      "ci_low": 0.047725,
+      "ci_high": 0.055017,
+      "rank_ci_low": 4,
+      "rank_ci_high": 5,
+      "strength": "clear"
+    },
+    {
+      "pair": "Support Calls x Payment Delay",
+      "mean_abs_interaction": 0.045794,
+      "ci_low": 0.042432,
+      "ci_high": 0.04953,
+      "rank_ci_low": 4,
+      "rank_ci_high": 5,
+      "strength": "clear"
+    }
+  ],
+  "strength_counts": {
+    "clear": 20,
+    "weak": 13,
+    "negligible": 12
+  },
+  "sign_pattern": [
+    {
+      "pair": "Age x Support Calls",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Support Calls x Total Spend",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Last Interaction x Gender",
+      "pattern": "opposes the shared push (floor/ceiling-like)"
+    },
+    {
+      "pair": "Support Calls x Contract Length",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Support Calls x Payment Delay",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Age x Total Spend",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Tenure x Usage Frequency",
+      "pattern": "opposes the shared push (floor/ceiling-like)"
+    },
+    {
+      "pair": "Tenure x Subscription Type",
+      "pattern": "opposes the shared push (floor/ceiling-like)"
+    }
+  ],
+  "suspected_pairs": [
+    {
+      "pair": "Age x Support Calls",
+      "rank_of_45": 1,
+      "strength": "clear",
+      "evidence": "model interaction, but not toward churn in the rule cell"
+    },
+    {
+      "pair": "Last Interaction x Gender",
+      "rank_of_45": 3,
+      "strength": "clear",
+      "evidence": "clear model interaction, toward churn in the rule cell"
+    },
+    {
+      "pair": "Tenure x Usage Frequency",
+      "rank_of_45": 14,
+      "strength": "clear",
+      "evidence": "clear model interaction, toward churn in the rule cell"
+    },
+    {
+      "pair": "Tenure x Subscription Type",
+      "rank_of_45": 24,
+      "strength": "weak",
+      "evidence": "weak model interaction, toward churn in the rule cell"
+    }
+  ],
+  "post_hoc": "interaction_age_support_calls_posthoc.csv and the sign-pattern labels were added after seeing the results; they are not part of the pre-set criteria"
+}

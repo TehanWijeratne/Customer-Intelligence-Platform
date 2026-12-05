@@ -1,0 +1,4 @@
+outcome_at_threshold,rows,rows_no_single_feature_crosses
+"churner, predicted churn",946,7
+"churner, predicted stay (FN)",1,0
+"non-churner, predicted stay",1053,255

@@ -1,0 +1,3714 @@
+feature,group,rows,value,mean_predicted_probability
+Age,all rows,2000,18,0.762275
+Age,all rows,2000,19,0.760140
+Age,all rows,2000,20,0.658771
+Age,all rows,2000,21,0.658706
+Age,all rows,2000,22,0.658661
+Age,all rows,2000,23,0.658630
+Age,all rows,2000,24,0.658605
+Age,all rows,2000,25,0.658585
+Age,all rows,2000,26,0.658521
+Age,all rows,2000,27,0.658472
+Age,all rows,2000,28,0.658265
+Age,all rows,2000,29,0.657190
+Age,all rows,2000,30,0.582923
+Age,all rows,2000,31,0.582872
+Age,all rows,2000,32,0.582843
+Age,all rows,2000,33,0.582828
+Age,all rows,2000,34,0.582840
+Age,all rows,2000,35,0.582835
+Age,all rows,2000,36,0.582799
+Age,all rows,2000,37,0.582767
+Age,all rows,2000,38,0.582692
+Age,all rows,2000,39,0.582315
+Age,all rows,2000,40,0.546785
+Age,all rows,2000,41,0.546729
+Age,all rows,2000,42,0.546743
+Age,all rows,2000,43,0.546728
+Age,all rows,2000,44,0.546724
+Age,all rows,2000,45,0.546751
+Age,all rows,2000,46,0.546762
+Age,all rows,2000,47,0.546756
+Age,all rows,2000,48,0.546716
+Age,all rows,2000,49,0.546718
+Age,all rows,2000,50,0.529168
+Age,all rows,2000,51,0.999432
+Age,all rows,2000,52,0.999751
+Age,all rows,2000,53,0.999808
+Age,all rows,2000,54,0.999831
+Age,all rows,2000,55,0.999844
+Age,all rows,2000,56,0.999846
+Age,all rows,2000,57,0.999846
+Age,all rows,2000,58,0.999846
+Age,all rows,2000,59,0.999846
+Age,all rows,2000,60,0.999846
+Age,all rows,2000,61,0.999846
+Age,all rows,2000,62,0.999846
+Age,all rows,2000,63,0.999846
+Age,all rows,2000,64,0.999846
+Age,all rows,2000,65,0.999846
+Age,SC 0-1,620,18,0.279459
+Age,SC 0-1,620,19,0.278865
+Age,SC 0-1,620,20,0.277377
+Age,SC 0-1,620,21,0.277270
+Age,SC 0-1,620,22,0.277270
+Age,SC 0-1,620,23,0.277242
+Age,SC 0-1,620,24,0.277220
+Age,SC 0-1,620,25,0.277204
+Age,SC 0-1,620,26,0.277235
+Age,SC 0-1,620,27,0.277273
+Age,SC 0-1,620,28,0.277307
+Age,SC 0-1,620,29,0.277440
+Age,SC 0-1,620,30,0.277380
+Age,SC 0-1,620,31,0.277350
+Age,SC 0-1,620,32,0.277342
+Age,SC 0-1,620,33,0.277342
+Age,SC 0-1,620,34,0.277359
+Age,SC 0-1,620,35,0.277353
+Age,SC 0-1,620,36,0.277337
+Age,SC 0-1,620,37,0.277334
+Age,SC 0-1,620,38,0.277346
+Age,SC 0-1,620,39,0.277334
+Age,SC 0-1,620,40,0.277311
+Age,SC 0-1,620,41,0.277313
+Age,SC 0-1,620,42,0.277319
+Age,SC 0-1,620,43,0.277317
+Age,SC 0-1,620,44,0.277311
+Age,SC 0-1,620,45,0.277357
+Age,SC 0-1,620,46,0.277348
+Age,SC 0-1,620,47,0.277343
+Age,SC 0-1,620,48,0.277294
+Age,SC 0-1,620,49,0.277326
+Age,SC 0-1,620,50,0.277325
+Age,SC 0-1,620,51,0.999738
+Age,SC 0-1,620,52,0.999851
+Age,SC 0-1,620,53,0.999851
+Age,SC 0-1,620,54,0.999859
+Age,SC 0-1,620,55,0.999859
+Age,SC 0-1,620,56,0.999859
+Age,SC 0-1,620,57,0.999859
+Age,SC 0-1,620,58,0.999859
+Age,SC 0-1,620,59,0.999859
+Age,SC 0-1,620,60,0.999859
+Age,SC 0-1,620,61,0.999859
+Age,SC 0-1,620,62,0.999859
+Age,SC 0-1,620,63,0.999859
+Age,SC 0-1,620,64,0.999859
+Age,SC 0-1,620,65,0.999859
+Age,SC 2,323,18,0.919434
+Age,SC 2,323,19,0.907368
+Age,SC 2,323,20,0.281885
+Age,SC 2,323,21,0.281556
+Age,SC 2,323,22,0.281572
+Age,SC 2,323,23,0.281472
+Age,SC 2,323,24,0.281441
+Age,SC 2,323,25,0.281488
+Age,SC 2,323,26,0.281500
+Age,SC 2,323,27,0.281513
+Age,SC 2,323,28,0.281526
+Age,SC 2,323,29,0.281647
+Age,SC 2,323,30,0.281310
+Age,SC 2,323,31,0.281313
+Age,SC 2,323,32,0.281346
+Age,SC 2,323,33,0.281408
+Age,SC 2,323,34,0.281409
+Age,SC 2,323,35,0.281416
+Age,SC 2,323,36,0.281415
+Age,SC 2,323,37,0.281426
+Age,SC 2,323,38,0.281441
+Age,SC 2,323,39,0.281445
+Age,SC 2,323,40,0.281410
+Age,SC 2,323,41,0.281395
+Age,SC 2,323,42,0.281381
+Age,SC 2,323,43,0.281345
+Age,SC 2,323,44,0.281361
+Age,SC 2,323,45,0.281444
+Age,SC 2,323,46,0.281444
+Age,SC 2,323,47,0.281412
+Age,SC 2,323,48,0.281351
+Age,SC 2,323,49,0.281365
+Age,SC 2,323,50,0.281400
+Age,SC 2,323,51,0.999853
+Age,SC 2,323,52,0.999946
+Age,SC 2,323,53,0.999961
+Age,SC 2,323,54,0.999961
+Age,SC 2,323,55,0.999961
+Age,SC 2,323,56,0.999961
+Age,SC 2,323,57,0.999961
+Age,SC 2,323,58,0.999961
+Age,SC 2,323,59,0.999961
+Age,SC 2,323,60,0.999961
+Age,SC 2,323,61,0.999961
+Age,SC 2,323,62,0.999961
+Age,SC 2,323,63,0.999961
+Age,SC 2,323,64,0.999961
+Age,SC 2,323,65,0.999961
+Age,SC 3,236,18,0.990546
+Age,SC 3,236,19,0.990485
+Age,SC 3,236,20,0.991242
+Age,SC 3,236,21,0.991425
+Age,SC 3,236,22,0.990998
+Age,SC 3,236,23,0.990943
+Age,SC 3,236,24,0.990832
+Age,SC 3,236,25,0.990640
+Age,SC 3,236,26,0.990089
+Age,SC 3,236,27,0.989528
+Age,SC 3,236,28,0.987727
+Age,SC 3,236,29,0.978075
+Age,SC 3,236,30,0.351196
+Age,SC 3,236,31,0.350754
+Age,SC 3,236,32,0.350610
+Age,SC 3,236,33,0.350696
+Age,SC 3,236,34,0.350756
+Age,SC 3,236,35,0.350784
+Age,SC 3,236,36,0.350800
+Age,SC 3,236,37,0.350775
+Age,SC 3,236,38,0.350789
+Age,SC 3,236,39,0.350779
+Age,SC 3,236,40,0.350781
+Age,SC 3,236,41,0.350769
+Age,SC 3,236,42,0.350858
+Age,SC 3,236,43,0.350756
+Age,SC 3,236,44,0.350741
+Age,SC 3,236,45,0.350783
+Age,SC 3,236,46,0.350820
+Age,SC 3,236,47,0.350810
+Age,SC 3,236,48,0.350773
+Age,SC 3,236,49,0.350778
+Age,SC 3,236,50,0.350736
+Age,SC 3,236,51,0.998528
+Age,SC 3,236,52,0.999587
+Age,SC 3,236,53,0.999714
+Age,SC 3,236,54,0.999820
+Age,SC 3,236,55,0.999841
+Age,SC 3,236,56,0.999841
+Age,SC 3,236,57,0.999841
+Age,SC 3,236,58,0.999841
+Age,SC 3,236,59,0.999841
+Age,SC 3,236,60,0.999841
+Age,SC 3,236,61,0.999841
+Age,SC 3,236,62,0.999841
+Age,SC 3,236,63,0.999841
+Age,SC 3,236,64,0.999841
+Age,SC 3,236,65,0.999841
+Age,SC 4,167,18,0.997286
+Age,SC 4,167,19,0.997336
+Age,SC 4,167,20,0.997560
+Age,SC 4,167,21,0.997560
+Age,SC 4,167,22,0.997590
+Age,SC 4,167,23,0.997590
+Age,SC 4,167,24,0.997590
+Age,SC 4,167,25,0.997590
+Age,SC 4,167,26,0.997461
+Age,SC 4,167,27,0.997506
+Age,SC 4,167,28,0.997416
+Age,SC 4,167,29,0.997466
+Age,SC 4,167,30,0.994828
+Age,SC 4,167,31,0.994954
+Age,SC 4,167,32,0.994765
+Age,SC 4,167,33,0.994352
+Age,SC 4,167,34,0.994342
+Age,SC 4,167,35,0.994252
+Age,SC 4,167,36,0.993873
+Age,SC 4,167,37,0.993518
+Age,SC 4,167,38,0.992515
+Age,SC 4,167,39,0.988057
+Age,SC 4,167,40,0.562723
+Age,SC 4,167,41,0.562070
+Age,SC 4,167,42,0.562118
+Age,SC 4,167,43,0.562158
+Age,SC 4,167,44,0.562122
+Age,SC 4,167,45,0.562079
+Age,SC 4,167,46,0.562199
+Age,SC 4,167,47,0.562219
+Age,SC 4,167,48,0.562089
+Age,SC 4,167,49,0.562048
+Age,SC 4,167,50,0.562333
+Age,SC 4,167,51,0.997229
+Age,SC 4,167,52,0.998726
+Age,SC 4,167,53,0.999085
+Age,SC 4,167,54,0.999115
+Age,SC 4,167,55,0.999235
+Age,SC 4,167,56,0.999264
+Age,SC 4,167,57,0.999264
+Age,SC 4,167,58,0.999264
+Age,SC 4,167,59,0.999264
+Age,SC 4,167,60,0.999264
+Age,SC 4,167,61,0.999264
+Age,SC 4,167,62,0.999264
+Age,SC 4,167,63,0.999264
+Age,SC 4,167,64,0.999264
+Age,SC 4,167,65,0.999264
+Age,SC 5,118,18,0.999947
+Age,SC 5,118,19,0.999947
+Age,SC 5,118,20,0.999947
+Age,SC 5,118,21,0.999947
+Age,SC 5,118,22,0.999947
+Age,SC 5,118,23,0.999947
+Age,SC 5,118,24,0.999947
+Age,SC 5,118,25,0.999947
+Age,SC 5,118,26,0.999947
+Age,SC 5,118,27,0.999947
+Age,SC 5,118,28,0.999947
+Age,SC 5,118,29,0.999947
+Age,SC 5,118,30,0.999905
+Age,SC 5,118,31,0.999905
+Age,SC 5,118,32,0.999905
+Age,SC 5,118,33,0.999905
+Age,SC 5,118,34,0.999905
+Age,SC 5,118,35,0.999905
+Age,SC 5,118,36,0.999888
+Age,SC 5,118,37,0.999888
+Age,SC 5,118,38,0.999888
+Age,SC 5,118,39,0.999888
+Age,SC 5,118,40,0.999845
+Age,SC 5,118,41,0.999888
+Age,SC 5,118,42,0.999888
+Age,SC 5,118,43,0.999888
+Age,SC 5,118,44,0.999888
+Age,SC 5,118,45,0.999845
+Age,SC 5,118,46,0.999845
+Age,SC 5,118,47,0.999845
+Age,SC 5,118,48,0.999845
+Age,SC 5,118,49,0.999718
+Age,SC 5,118,50,0.703447
+Age,SC 5,118,51,0.999022
+Age,SC 5,118,52,0.999340
+Age,SC 5,118,53,0.999509
+Age,SC 5,118,54,0.999605
+Age,SC 5,118,55,0.999605
+Age,SC 5,118,56,0.999605
+Age,SC 5,118,57,0.999605
+Age,SC 5,118,58,0.999605
+Age,SC 5,118,59,0.999605
+Age,SC 5,118,60,0.999605
+Age,SC 5,118,61,0.999605
+Age,SC 5,118,62,0.999605
+Age,SC 5,118,63,0.999605
+Age,SC 5,118,64,0.999605
+Age,SC 5,118,65,0.999605
+Age,SC 6+,536,18,1.000000
+Age,SC 6+,536,19,1.000000
+Age,SC 6+,536,20,1.000000
+Age,SC 6+,536,21,1.000000
+Age,SC 6+,536,22,1.000000
+Age,SC 6+,536,23,1.000000
+Age,SC 6+,536,24,1.000000
+Age,SC 6+,536,25,1.000000
+Age,SC 6+,536,26,1.000000
+Age,SC 6+,536,27,1.000000
+Age,SC 6+,536,28,1.000000
+Age,SC 6+,536,29,1.000000
+Age,SC 6+,536,30,1.000000
+Age,SC 6+,536,31,1.000000
+Age,SC 6+,536,32,1.000000
+Age,SC 6+,536,33,1.000000
+Age,SC 6+,536,34,1.000000
+Age,SC 6+,536,35,1.000000
+Age,SC 6+,536,36,1.000000
+Age,SC 6+,536,37,1.000000
+Age,SC 6+,536,38,1.000000
+Age,SC 6+,536,39,1.000000
+Age,SC 6+,536,40,1.000000
+Age,SC 6+,536,41,1.000000
+Age,SC 6+,536,42,1.000000
+Age,SC 6+,536,43,1.000000
+Age,SC 6+,536,44,1.000000
+Age,SC 6+,536,45,1.000000
+Age,SC 6+,536,46,1.000000
+Age,SC 6+,536,47,1.000000
+Age,SC 6+,536,48,1.000000
+Age,SC 6+,536,49,1.000000
+Age,SC 6+,536,50,0.999651
+Age,SC 6+,536,51,1.000000
+Age,SC 6+,536,52,1.000000
+Age,SC 6+,536,53,1.000000
+Age,SC 6+,536,54,1.000000
+Age,SC 6+,536,55,1.000000
+Age,SC 6+,536,56,1.000000
+Age,SC 6+,536,57,1.000000
+Age,SC 6+,536,58,1.000000
+Age,SC 6+,536,59,1.000000
+Age,SC 6+,536,60,1.000000
+Age,SC 6+,536,61,1.000000
+Age,SC 6+,536,62,1.000000
+Age,SC 6+,536,63,1.000000
+Age,SC 6+,536,64,1.000000
+Age,SC 6+,536,65,1.000000
+Tenure,all rows,2000,1,0.679284
+Tenure,all rows,2000,2,0.679070
+Tenure,all rows,2000,3,0.678383
+Tenure,all rows,2000,4,0.677233
+Tenure,all rows,2000,5,0.673416
+Tenure,all rows,2000,6,0.564904
+Tenure,all rows,2000,7,0.564648
+Tenure,all rows,2000,8,0.564627
+Tenure,all rows,2000,9,0.564628
+Tenure,all rows,2000,10,0.564658
+Tenure,all rows,2000,11,0.564850
+Tenure,all rows,2000,12,0.656713
+Tenure,all rows,2000,13,0.662328
+Tenure,all rows,2000,14,0.663966
+Tenure,all rows,2000,15,0.664472
+Tenure,all rows,2000,16,0.664999
+Tenure,all rows,2000,17,0.665112
+Tenure,all rows,2000,18,0.665184
+Tenure,all rows,2000,19,0.665227
+Tenure,all rows,2000,20,0.665215
+Tenure,all rows,2000,21,0.665122
+Tenure,all rows,2000,22,0.664876
+Tenure,all rows,2000,23,0.663963
+Tenure,all rows,2000,24,0.660674
+Tenure,all rows,2000,25,0.564569
+Tenure,all rows,2000,26,0.564429
+Tenure,all rows,2000,27,0.564412
+Tenure,all rows,2000,28,0.564401
+Tenure,all rows,2000,29,0.564400
+Tenure,all rows,2000,30,0.564383
+Tenure,all rows,2000,31,0.564367
+Tenure,all rows,2000,32,0.564365
+Tenure,all rows,2000,33,0.564365
+Tenure,all rows,2000,34,0.564355
+Tenure,all rows,2000,35,0.564347
+Tenure,all rows,2000,36,0.564351
+Tenure,all rows,2000,37,0.564336
+Tenure,all rows,2000,38,0.564348
+Tenure,all rows,2000,39,0.564343
+Tenure,all rows,2000,40,0.564332
+Tenure,all rows,2000,41,0.564325
+Tenure,all rows,2000,42,0.564324
+Tenure,all rows,2000,43,0.564325
+Tenure,all rows,2000,44,0.564314
+Tenure,all rows,2000,45,0.564324
+Tenure,all rows,2000,46,0.564333
+Tenure,all rows,2000,47,0.564337
+Tenure,all rows,2000,48,0.564335
+Tenure,all rows,2000,49,0.564325
+Tenure,all rows,2000,50,0.564316
+Tenure,all rows,2000,51,0.564317
+Tenure,all rows,2000,52,0.564316
+Tenure,all rows,2000,53,0.564312
+Tenure,all rows,2000,54,0.564306
+Tenure,all rows,2000,55,0.564287
+Tenure,all rows,2000,56,0.564285
+Tenure,all rows,2000,57,0.564306
+Tenure,all rows,2000,58,0.564324
+Tenure,all rows,2000,59,0.564352
+Tenure,all rows,2000,60,0.564377
+Tenure,"Usage < 10, Basic",160,1,0.897713
+Tenure,"Usage < 10, Basic",160,2,0.897047
+Tenure,"Usage < 10, Basic",160,3,0.893898
+Tenure,"Usage < 10, Basic",160,4,0.888985
+Tenure,"Usage < 10, Basic",160,5,0.878282
+Tenure,"Usage < 10, Basic",160,6,0.557867
+Tenure,"Usage < 10, Basic",160,7,0.556642
+Tenure,"Usage < 10, Basic",160,8,0.556514
+Tenure,"Usage < 10, Basic",160,9,0.556658
+Tenure,"Usage < 10, Basic",160,10,0.556765
+Tenure,"Usage < 10, Basic",160,11,0.557351
+Tenure,"Usage < 10, Basic",160,12,0.918085
+Tenure,"Usage < 10, Basic",160,13,0.949045
+Tenure,"Usage < 10, Basic",160,14,0.955426
+Tenure,"Usage < 10, Basic",160,15,0.957082
+Tenure,"Usage < 10, Basic",160,16,0.958635
+Tenure,"Usage < 10, Basic",160,17,0.958790
+Tenure,"Usage < 10, Basic",160,18,0.959065
+Tenure,"Usage < 10, Basic",160,19,0.959159
+Tenure,"Usage < 10, Basic",160,20,0.958753
+Tenure,"Usage < 10, Basic",160,21,0.958359
+Tenure,"Usage < 10, Basic",160,22,0.957022
+Tenure,"Usage < 10, Basic",160,23,0.952763
+Tenure,"Usage < 10, Basic",160,24,0.938819
+Tenure,"Usage < 10, Basic",160,25,0.557219
+Tenure,"Usage < 10, Basic",160,26,0.556157
+Tenure,"Usage < 10, Basic",160,27,0.556085
+Tenure,"Usage < 10, Basic",160,28,0.556015
+Tenure,"Usage < 10, Basic",160,29,0.555963
+Tenure,"Usage < 10, Basic",160,30,0.556051
+Tenure,"Usage < 10, Basic",160,31,0.556010
+Tenure,"Usage < 10, Basic",160,32,0.555998
+Tenure,"Usage < 10, Basic",160,33,0.555953
+Tenure,"Usage < 10, Basic",160,34,0.555953
+Tenure,"Usage < 10, Basic",160,35,0.555859
+Tenure,"Usage < 10, Basic",160,36,0.555961
+Tenure,"Usage < 10, Basic",160,37,0.555890
+Tenure,"Usage < 10, Basic",160,38,0.555890
+Tenure,"Usage < 10, Basic",160,39,0.555848
+Tenure,"Usage < 10, Basic",160,40,0.555848
+Tenure,"Usage < 10, Basic",160,41,0.555833
+Tenure,"Usage < 10, Basic",160,42,0.555801
+Tenure,"Usage < 10, Basic",160,43,0.555786
+Tenure,"Usage < 10, Basic",160,44,0.555786
+Tenure,"Usage < 10, Basic",160,45,0.555817
+Tenure,"Usage < 10, Basic",160,46,0.555817
+Tenure,"Usage < 10, Basic",160,47,0.555848
+Tenure,"Usage < 10, Basic",160,48,0.555880
+Tenure,"Usage < 10, Basic",160,49,0.555877
+Tenure,"Usage < 10, Basic",160,50,0.555825
+Tenure,"Usage < 10, Basic",160,51,0.555840
+Tenure,"Usage < 10, Basic",160,52,0.555851
+Tenure,"Usage < 10, Basic",160,53,0.555830
+Tenure,"Usage < 10, Basic",160,54,0.555793
+Tenure,"Usage < 10, Basic",160,55,0.555829
+Tenure,"Usage < 10, Basic",160,56,0.555767
+Tenure,"Usage < 10, Basic",160,57,0.555785
+Tenure,"Usage < 10, Basic",160,58,0.555852
+Tenure,"Usage < 10, Basic",160,59,0.555756
+Tenure,"Usage < 10, Basic",160,60,0.555835
+Tenure,"Usage < 10, not Basic",405,1,0.639151
+Tenure,"Usage < 10, not Basic",405,2,0.638714
+Tenure,"Usage < 10, not Basic",405,3,0.638383
+Tenure,"Usage < 10, not Basic",405,4,0.638341
+Tenure,"Usage < 10, not Basic",405,5,0.638279
+Tenure,"Usage < 10, not Basic",405,6,0.638036
+Tenure,"Usage < 10, not Basic",405,7,0.638023
+Tenure,"Usage < 10, not Basic",405,8,0.638020
+Tenure,"Usage < 10, not Basic",405,9,0.638040
+Tenure,"Usage < 10, not Basic",405,10,0.638103
+Tenure,"Usage < 10, not Basic",405,11,0.638852
+Tenure,"Usage < 10, not Basic",405,12,0.949638
+Tenure,"Usage < 10, not Basic",405,13,0.965275
+Tenure,"Usage < 10, not Basic",405,14,0.970901
+Tenure,"Usage < 10, not Basic",405,15,0.972806
+Tenure,"Usage < 10, not Basic",405,16,0.974787
+Tenure,"Usage < 10, not Basic",405,17,0.975287
+Tenure,"Usage < 10, not Basic",405,18,0.975520
+Tenure,"Usage < 10, not Basic",405,19,0.975597
+Tenure,"Usage < 10, not Basic",405,20,0.975703
+Tenure,"Usage < 10, not Basic",405,21,0.975349
+Tenure,"Usage < 10, not Basic",405,22,0.974615
+Tenure,"Usage < 10, not Basic",405,23,0.971627
+Tenure,"Usage < 10, not Basic",405,24,0.960789
+Tenure,"Usage < 10, not Basic",405,25,0.637416
+Tenure,"Usage < 10, not Basic",405,26,0.637205
+Tenure,"Usage < 10, not Basic",405,27,0.637144
+Tenure,"Usage < 10, not Basic",405,28,0.637150
+Tenure,"Usage < 10, not Basic",405,29,0.637133
+Tenure,"Usage < 10, not Basic",405,30,0.637107
+Tenure,"Usage < 10, not Basic",405,31,0.637062
+Tenure,"Usage < 10, not Basic",405,32,0.637030
+Tenure,"Usage < 10, not Basic",405,33,0.637030
+Tenure,"Usage < 10, not Basic",405,34,0.637017
+Tenure,"Usage < 10, not Basic",405,35,0.637011
+Tenure,"Usage < 10, not Basic",405,36,0.637027
+Tenure,"Usage < 10, not Basic",405,37,0.637015
+Tenure,"Usage < 10, not Basic",405,38,0.637002
+Tenure,"Usage < 10, not Basic",405,39,0.637008
+Tenure,"Usage < 10, not Basic",405,40,0.637008
+Tenure,"Usage < 10, not Basic",405,41,0.637019
+Tenure,"Usage < 10, not Basic",405,42,0.637047
+Tenure,"Usage < 10, not Basic",405,43,0.637025
+Tenure,"Usage < 10, not Basic",405,44,0.637025
+Tenure,"Usage < 10, not Basic",405,45,0.637031
+Tenure,"Usage < 10, not Basic",405,46,0.637025
+Tenure,"Usage < 10, not Basic",405,47,0.637044
+Tenure,"Usage < 10, not Basic",405,48,0.637025
+Tenure,"Usage < 10, not Basic",405,49,0.636999
+Tenure,"Usage < 10, not Basic",405,50,0.636999
+Tenure,"Usage < 10, not Basic",405,51,0.637011
+Tenure,"Usage < 10, not Basic",405,52,0.637017
+Tenure,"Usage < 10, not Basic",405,53,0.637014
+Tenure,"Usage < 10, not Basic",405,54,0.637002
+Tenure,"Usage < 10, not Basic",405,55,0.636983
+Tenure,"Usage < 10, not Basic",405,56,0.637003
+Tenure,"Usage < 10, not Basic",405,57,0.637005
+Tenure,"Usage < 10, not Basic",405,58,0.637013
+Tenure,"Usage < 10, not Basic",405,59,0.637059
+Tenure,"Usage < 10, not Basic",405,60,0.637071
+Tenure,"Usage >= 10, Basic",466,1,0.954260
+Tenure,"Usage >= 10, Basic",466,2,0.954161
+Tenure,"Usage >= 10, Basic",466,3,0.952912
+Tenure,"Usage >= 10, Basic",466,4,0.949856
+Tenure,"Usage >= 10, Basic",466,5,0.937028
+Tenure,"Usage >= 10, Basic",466,6,0.582414
+Tenure,"Usage >= 10, Basic",466,7,0.581794
+Tenure,"Usage >= 10, Basic",466,8,0.581753
+Tenure,"Usage >= 10, Basic",466,9,0.581709
+Tenure,"Usage >= 10, Basic",466,10,0.581712
+Tenure,"Usage >= 10, Basic",466,11,0.581731
+Tenure,"Usage >= 10, Basic",466,12,0.581814
+Tenure,"Usage >= 10, Basic",466,13,0.581737
+Tenure,"Usage >= 10, Basic",466,14,0.581758
+Tenure,"Usage >= 10, Basic",466,15,0.581703
+Tenure,"Usage >= 10, Basic",466,16,0.581718
+Tenure,"Usage >= 10, Basic",466,17,0.581723
+Tenure,"Usage >= 10, Basic",466,18,0.581733
+Tenure,"Usage >= 10, Basic",466,19,0.581747
+Tenure,"Usage >= 10, Basic",466,20,0.581727
+Tenure,"Usage >= 10, Basic",466,21,0.581782
+Tenure,"Usage >= 10, Basic",466,22,0.581776
+Tenure,"Usage >= 10, Basic",466,23,0.581809
+Tenure,"Usage >= 10, Basic",466,24,0.581877
+Tenure,"Usage >= 10, Basic",466,25,0.581545
+Tenure,"Usage >= 10, Basic",466,26,0.581522
+Tenure,"Usage >= 10, Basic",466,27,0.581527
+Tenure,"Usage >= 10, Basic",466,28,0.581508
+Tenure,"Usage >= 10, Basic",466,29,0.581518
+Tenure,"Usage >= 10, Basic",466,30,0.581461
+Tenure,"Usage >= 10, Basic",466,31,0.581461
+Tenure,"Usage >= 10, Basic",466,32,0.581474
+Tenure,"Usage >= 10, Basic",466,33,0.581484
+Tenure,"Usage >= 10, Basic",466,34,0.581480
+Tenure,"Usage >= 10, Basic",466,35,0.581485
+Tenure,"Usage >= 10, Basic",466,36,0.581467
+Tenure,"Usage >= 10, Basic",466,37,0.581462
+Tenure,"Usage >= 10, Basic",466,38,0.581491
+Tenure,"Usage >= 10, Basic",466,39,0.581495
+Tenure,"Usage >= 10, Basic",466,40,0.581481
+Tenure,"Usage >= 10, Basic",466,41,0.581476
+Tenure,"Usage >= 10, Basic",466,42,0.581476
+Tenure,"Usage >= 10, Basic",466,43,0.581482
+Tenure,"Usage >= 10, Basic",466,44,0.581483
+Tenure,"Usage >= 10, Basic",466,45,0.581472
+Tenure,"Usage >= 10, Basic",466,46,0.581493
+Tenure,"Usage >= 10, Basic",466,47,0.581482
+Tenure,"Usage >= 10, Basic",466,48,0.581482
+Tenure,"Usage >= 10, Basic",466,49,0.581449
+Tenure,"Usage >= 10, Basic",466,50,0.581446
+Tenure,"Usage >= 10, Basic",466,51,0.581453
+Tenure,"Usage >= 10, Basic",466,52,0.581446
+Tenure,"Usage >= 10, Basic",466,53,0.581429
+Tenure,"Usage >= 10, Basic",466,54,0.581429
+Tenure,"Usage >= 10, Basic",466,55,0.581387
+Tenure,"Usage >= 10, Basic",466,56,0.581403
+Tenure,"Usage >= 10, Basic",466,57,0.581448
+Tenure,"Usage >= 10, Basic",466,58,0.581479
+Tenure,"Usage >= 10, Basic",466,59,0.581512
+Tenure,"Usage >= 10, Basic",466,60,0.581574
+Tenure,"Usage >= 10, not Basic",969,1,0.527753
+Tenure,"Usage >= 10, not Basic",969,2,0.527652
+Tenure,"Usage >= 10, not Basic",969,3,0.527492
+Tenure,"Usage >= 10, not Basic",969,4,0.527418
+Tenure,"Usage >= 10, not Basic",969,5,0.527501
+Tenure,"Usage >= 10, not Basic",969,6,0.527079
+Tenure,"Usage >= 10, not Basic",969,7,0.527057
+Tenure,"Usage >= 10, not Basic",969,8,0.527055
+Tenure,"Usage >= 10, not Basic",969,9,0.527047
+Tenure,"Usage >= 10, not Basic",969,10,0.527063
+Tenure,"Usage >= 10, not Basic",969,11,0.527041
+Tenure,"Usage >= 10, not Basic",969,12,0.527145
+Tenure,"Usage >= 10, not Basic",969,13,0.527124
+Tenure,"Usage >= 10, not Basic",969,14,0.527089
+Tenure,"Usage >= 10, not Basic",969,15,0.527090
+Tenure,"Usage >= 10, not Basic",969,16,0.527088
+Tenure,"Usage >= 10, not Basic",969,17,0.527082
+Tenure,"Usage >= 10, not Basic",969,18,0.527084
+Tenure,"Usage >= 10, not Basic",969,19,0.527120
+Tenure,"Usage >= 10, not Basic",969,20,0.527127
+Tenure,"Usage >= 10, not Basic",969,21,0.527121
+Tenure,"Usage >= 10, not Basic",969,22,0.527143
+Tenure,"Usage >= 10, not Basic",969,23,0.527194
+Tenure,"Usage >= 10, not Basic",969,24,0.527206
+Tenure,"Usage >= 10, not Basic",969,25,0.527171
+Tenure,"Usage >= 10, not Basic",969,26,0.527158
+Tenure,"Usage >= 10, not Basic",969,27,0.527156
+Tenure,"Usage >= 10, not Basic",969,28,0.527153
+Tenure,"Usage >= 10, not Basic",969,29,0.527161
+Tenure,"Usage >= 10, not Basic",969,30,0.527150
+Tenure,"Usage >= 10, not Basic",969,31,0.527143
+Tenure,"Usage >= 10, not Basic",969,32,0.527147
+Tenure,"Usage >= 10, not Basic",969,33,0.527151
+Tenure,"Usage >= 10, not Basic",969,34,0.527138
+Tenure,"Usage >= 10, not Basic",969,35,0.527136
+Tenure,"Usage >= 10, not Basic",969,36,0.527129
+Tenure,"Usage >= 10, not Basic",969,37,0.527118
+Tenure,"Usage >= 10, not Basic",969,38,0.527133
+Tenure,"Usage >= 10, not Basic",969,39,0.527127
+Tenure,"Usage >= 10, not Basic",969,40,0.527111
+Tenure,"Usage >= 10, not Basic",969,41,0.527097
+Tenure,"Usage >= 10, not Basic",969,42,0.527087
+Tenure,"Usage >= 10, not Basic",969,43,0.527098
+Tenure,"Usage >= 10, not Basic",969,44,0.527076
+Tenure,"Usage >= 10, not Basic",969,45,0.527093
+Tenure,"Usage >= 10, not Basic",969,46,0.527103
+Tenure,"Usage >= 10, not Basic",969,47,0.527106
+Tenure,"Usage >= 10, not Basic",969,48,0.527104
+Tenure,"Usage >= 10, not Basic",969,49,0.527111
+Tenure,"Usage >= 10, not Basic",969,50,0.527102
+Tenure,"Usage >= 10, not Basic",969,51,0.527092
+Tenure,"Usage >= 10, not Basic",969,52,0.527090
+Tenure,"Usage >= 10, not Basic",969,53,0.527094
+Tenure,"Usage >= 10, not Basic",969,54,0.527093
+Tenure,"Usage >= 10, not Basic",969,55,0.527075
+Tenure,"Usage >= 10, not Basic",969,56,0.527066
+Tenure,"Usage >= 10, not Basic",969,57,0.527083
+Tenure,"Usage >= 10, not Basic",969,58,0.527091
+Tenure,"Usage >= 10, not Basic",969,59,0.527130
+Tenure,"Usage >= 10, not Basic",969,60,0.527135
+Usage Frequency,all rows,2000,1,0.639990
+Usage Frequency,all rows,2000,2,0.639973
+Usage Frequency,all rows,2000,3,0.640072
+Usage Frequency,all rows,2000,4,0.637732
+Usage Frequency,all rows,2000,5,0.637756
+Usage Frequency,all rows,2000,6,0.637686
+Usage Frequency,all rows,2000,7,0.637261
+Usage Frequency,all rows,2000,8,0.636448
+Usage Frequency,all rows,2000,9,0.633761
+Usage Frequency,all rows,2000,10,0.565052
+Usage Frequency,all rows,2000,11,0.564950
+Usage Frequency,all rows,2000,12,0.564877
+Usage Frequency,all rows,2000,13,0.564868
+Usage Frequency,all rows,2000,14,0.564870
+Usage Frequency,all rows,2000,15,0.564844
+Usage Frequency,all rows,2000,16,0.564833
+Usage Frequency,all rows,2000,17,0.564835
+Usage Frequency,all rows,2000,18,0.564831
+Usage Frequency,all rows,2000,19,0.564845
+Usage Frequency,all rows,2000,20,0.564841
+Usage Frequency,all rows,2000,21,0.564845
+Usage Frequency,all rows,2000,22,0.564841
+Usage Frequency,all rows,2000,23,0.564839
+Usage Frequency,all rows,2000,24,0.564845
+Usage Frequency,all rows,2000,25,0.564848
+Usage Frequency,all rows,2000,26,0.564852
+Usage Frequency,all rows,2000,27,0.564857
+Usage Frequency,all rows,2000,28,0.564856
+Usage Frequency,all rows,2000,29,0.564882
+Usage Frequency,all rows,2000,30,0.564885
+Usage Frequency,Tenure 12-24,413,1,0.966304
+Usage Frequency,Tenure 12-24,413,2,0.967311
+Usage Frequency,Tenure 12-24,413,3,0.967935
+Usage Frequency,Tenure 12-24,413,4,0.967973
+Usage Frequency,Tenure 12-24,413,5,0.968095
+Usage Frequency,Tenure 12-24,413,6,0.967987
+Usage Frequency,Tenure 12-24,413,7,0.966079
+Usage Frequency,Tenure 12-24,413,8,0.962070
+Usage Frequency,Tenure 12-24,413,9,0.948932
+Usage Frequency,Tenure 12-24,413,10,0.618033
+Usage Frequency,Tenure 12-24,413,11,0.617608
+Usage Frequency,Tenure 12-24,413,12,0.617486
+Usage Frequency,Tenure 12-24,413,13,0.617458
+Usage Frequency,Tenure 12-24,413,14,0.617416
+Usage Frequency,Tenure 12-24,413,15,0.617426
+Usage Frequency,Tenure 12-24,413,16,0.617433
+Usage Frequency,Tenure 12-24,413,17,0.617421
+Usage Frequency,Tenure 12-24,413,18,0.617428
+Usage Frequency,Tenure 12-24,413,19,0.617474
+Usage Frequency,Tenure 12-24,413,20,0.617479
+Usage Frequency,Tenure 12-24,413,21,0.617492
+Usage Frequency,Tenure 12-24,413,22,0.617480
+Usage Frequency,Tenure 12-24,413,23,0.617473
+Usage Frequency,Tenure 12-24,413,24,0.617457
+Usage Frequency,Tenure 12-24,413,25,0.617449
+Usage Frequency,Tenure 12-24,413,26,0.617457
+Usage Frequency,Tenure 12-24,413,27,0.617459
+Usage Frequency,Tenure 12-24,413,28,0.617479
+Usage Frequency,Tenure 12-24,413,29,0.617482
+Usage Frequency,Tenure 12-24,413,30,0.617532
+Usage Frequency,Tenure outside 12-24,1587,1,0.555071
+Usage Frequency,Tenure outside 12-24,1587,2,0.554786
+Usage Frequency,Tenure outside 12-24,1587,3,0.554749
+Usage Frequency,Tenure outside 12-24,1587,4,0.551790
+Usage Frequency,Tenure outside 12-24,1587,5,0.551789
+Usage Frequency,Tenure outside 12-24,1587,6,0.551728
+Usage Frequency,Tenure outside 12-24,1587,7,0.551689
+Usage Frequency,Tenure outside 12-24,1587,8,0.551708
+Usage Frequency,Tenure outside 12-24,1587,9,0.551741
+Usage Frequency,Tenure outside 12-24,1587,10,0.551265
+Usage Frequency,Tenure outside 12-24,1587,11,0.551246
+Usage Frequency,Tenure outside 12-24,1587,12,0.551186
+Usage Frequency,Tenure outside 12-24,1587,13,0.551182
+Usage Frequency,Tenure outside 12-24,1587,14,0.551195
+Usage Frequency,Tenure outside 12-24,1587,15,0.551160
+Usage Frequency,Tenure outside 12-24,1587,16,0.551145
+Usage Frequency,Tenure outside 12-24,1587,17,0.551150
+Usage Frequency,Tenure outside 12-24,1587,18,0.551143
+Usage Frequency,Tenure outside 12-24,1587,19,0.551149
+Usage Frequency,Tenure outside 12-24,1587,20,0.551143
+Usage Frequency,Tenure outside 12-24,1587,21,0.551144
+Usage Frequency,Tenure outside 12-24,1587,22,0.551143
+Usage Frequency,Tenure outside 12-24,1587,23,0.551142
+Usage Frequency,Tenure outside 12-24,1587,24,0.551154
+Usage Frequency,Tenure outside 12-24,1587,25,0.551159
+Usage Frequency,Tenure outside 12-24,1587,26,0.551162
+Usage Frequency,Tenure outside 12-24,1587,27,0.551168
+Usage Frequency,Tenure outside 12-24,1587,28,0.551161
+Usage Frequency,Tenure outside 12-24,1587,29,0.551194
+Usage Frequency,Tenure outside 12-24,1587,30,0.551184
+Support Calls,all rows,2000,0,0.518622
+Support Calls,all rows,2000,1,0.518601
+Support Calls,all rows,2000,2,0.531679
+Support Calls,all rows,2000,3,0.648522
+Support Calls,all rows,2000,4,0.800485
+Support Calls,all rows,2000,5,0.981469
+Support Calls,all rows,2000,6,0.999952
+Support Calls,all rows,2000,7,0.999971
+Support Calls,all rows,2000,8,0.999971
+Support Calls,all rows,2000,9,0.999971
+Support Calls,all rows,2000,10,0.999971
+Support Calls,Age 18-19,74,0,0.596028
+Support Calls,Age 18-19,74,1,0.596061
+Support Calls,Age 18-19,74,2,0.949909
+Support Calls,Age 18-19,74,3,0.994840
+Support Calls,Age 18-19,74,4,0.998241
+Support Calls,Age 18-19,74,5,0.999899
+Support Calls,Age 18-19,74,6,1.000000
+Support Calls,Age 18-19,74,7,1.000000
+Support Calls,Age 18-19,74,8,1.000000
+Support Calls,Age 18-19,74,9,1.000000
+Support Calls,Age 18-19,74,10,1.000000
+Support Calls,Age 20-29,435,0,0.458880
+Support Calls,Age 20-29,435,1,0.458841
+Support Calls,Age 20-29,435,2,0.458935
+Support Calls,Age 20-29,435,3,0.989446
+Support Calls,Age 20-29,435,4,0.997594
+Support Calls,Age 20-29,435,5,0.999814
+Support Calls,Age 20-29,435,6,1.000000
+Support Calls,Age 20-29,435,7,1.000000
+Support Calls,Age 20-29,435,8,1.000000
+Support Calls,Age 20-29,435,9,1.000000
+Support Calls,Age 20-29,435,10,1.000000
+Support Calls,Age 30-39,504,0,0.392458
+Support Calls,Age 30-39,504,1,0.392441
+Support Calls,Age 30-39,504,2,0.392402
+Support Calls,Age 30-39,504,3,0.392265
+Support Calls,Age 30-39,504,4,0.991132
+Support Calls,Age 30-39,504,5,0.999791
+Support Calls,Age 30-39,504,6,0.999990
+Support Calls,Age 30-39,504,7,0.999990
+Support Calls,Age 30-39,504,8,0.999990
+Support Calls,Age 30-39,504,9,0.999990
+Support Calls,Age 30-39,504,10,0.999990
+Support Calls,Age 40-49,556,0,0.359362
+Support Calls,Age 40-49,556,1,0.359348
+Support Calls,Age 40-49,556,2,0.359273
+Support Calls,Age 40-49,556,3,0.358927
+Support Calls,Age 40-49,556,4,0.356388
+Support Calls,Age 40-49,556,5,0.999558
+Support Calls,Age 40-49,556,6,0.999987
+Support Calls,Age 40-49,556,7,0.999987
+Support Calls,Age 40-49,556,8,0.999987
+Support Calls,Age 40-49,556,9,0.999987
+Support Calls,Age 40-49,556,10,0.999987
+Support Calls,Age 50,54,0,0.350394
+Support Calls,Age 50,54,1,0.350208
+Support Calls,Age 50,54,2,0.350116
+Support Calls,Age 50,54,3,0.348436
+Support Calls,Age 50,54,4,0.344612
+Support Calls,Age 50,54,5,0.324442
+Support Calls,Age 50,54,6,0.998472
+Support Calls,Age 50,54,7,0.999167
+Support Calls,Age 50,54,8,0.999167
+Support Calls,Age 50,54,9,0.999167
+Support Calls,Age 50,54,10,0.999167
+Support Calls,Age 51+,377,0,1.000000
+Support Calls,Age 51+,377,1,1.000000
+Support Calls,Age 51+,377,2,0.999987
+Support Calls,Age 51+,377,3,0.999832
+Support Calls,Age 51+,377,4,0.999614
+Support Calls,Age 51+,377,5,0.999621
+Support Calls,Age 51+,377,6,1.000000
+Support Calls,Age 51+,377,7,1.000000
+Support Calls,Age 51+,377,8,1.000000
+Support Calls,Age 51+,377,9,1.000000
+Support Calls,Age 51+,377,10,1.000000
+Payment Delay,all rows,2000,0,0.554904
+Payment Delay,all rows,2000,1,0.554841
+Payment Delay,all rows,2000,2,0.554903
+Payment Delay,all rows,2000,3,0.554881
+Payment Delay,all rows,2000,4,0.554861
+Payment Delay,all rows,2000,5,0.554910
+Payment Delay,all rows,2000,6,0.554893
+Payment Delay,all rows,2000,7,0.554894
+Payment Delay,all rows,2000,8,0.554891
+Payment Delay,all rows,2000,9,0.554908
+Payment Delay,all rows,2000,10,0.554900
+Payment Delay,all rows,2000,11,0.554906
+Payment Delay,all rows,2000,12,0.554891
+Payment Delay,all rows,2000,13,0.554879
+Payment Delay,all rows,2000,14,0.554888
+Payment Delay,all rows,2000,15,0.554903
+Payment Delay,all rows,2000,16,0.554890
+Payment Delay,all rows,2000,17,0.554902
+Payment Delay,all rows,2000,18,0.554930
+Payment Delay,all rows,2000,19,0.554974
+Payment Delay,all rows,2000,20,0.555053
+Payment Delay,all rows,2000,21,0.999088
+Payment Delay,all rows,2000,22,0.999590
+Payment Delay,all rows,2000,23,0.999729
+Payment Delay,all rows,2000,24,0.999779
+Payment Delay,all rows,2000,25,0.999782
+Payment Delay,all rows,2000,26,0.999782
+Payment Delay,all rows,2000,27,0.999782
+Payment Delay,all rows,2000,28,0.999782
+Payment Delay,all rows,2000,29,0.999782
+Payment Delay,all rows,2000,30,0.999782
+Payment Delay,Support Calls < 4.5,1346,0,0.343278
+Payment Delay,Support Calls < 4.5,1346,1,0.343188
+Payment Delay,Support Calls < 4.5,1346,2,0.343279
+Payment Delay,Support Calls < 4.5,1346,3,0.343250
+Payment Delay,Support Calls < 4.5,1346,4,0.343219
+Payment Delay,Support Calls < 4.5,1346,5,0.343280
+Payment Delay,Support Calls < 4.5,1346,6,0.343268
+Payment Delay,Support Calls < 4.5,1346,7,0.343272
+Payment Delay,Support Calls < 4.5,1346,8,0.343271
+Payment Delay,Support Calls < 4.5,1346,9,0.343296
+Payment Delay,Support Calls < 4.5,1346,10,0.343285
+Payment Delay,Support Calls < 4.5,1346,11,0.343288
+Payment Delay,Support Calls < 4.5,1346,12,0.343269
+Payment Delay,Support Calls < 4.5,1346,13,0.343251
+Payment Delay,Support Calls < 4.5,1346,14,0.343265
+Payment Delay,Support Calls < 4.5,1346,15,0.343284
+Payment Delay,Support Calls < 4.5,1346,16,0.343263
+Payment Delay,Support Calls < 4.5,1346,17,0.343274
+Payment Delay,Support Calls < 4.5,1346,18,0.343317
+Payment Delay,Support Calls < 4.5,1346,19,0.343386
+Payment Delay,Support Calls < 4.5,1346,20,0.343434
+Payment Delay,Support Calls < 4.5,1346,21,0.999134
+Payment Delay,Support Calls < 4.5,1346,22,0.999583
+Payment Delay,Support Calls < 4.5,1346,23,0.999709
+Payment Delay,Support Calls < 4.5,1346,24,0.999743
+Payment Delay,Support Calls < 4.5,1346,25,0.999747
+Payment Delay,Support Calls < 4.5,1346,26,0.999747
+Payment Delay,Support Calls < 4.5,1346,27,0.999747
+Payment Delay,Support Calls < 4.5,1346,28,0.999747
+Payment Delay,Support Calls < 4.5,1346,29,0.999747
+Payment Delay,Support Calls < 4.5,1346,30,0.999747
+Payment Delay,Support Calls >= 4.5,654,0,0.990454
+Payment Delay,Support Calls >= 4.5,654,1,0.990445
+Payment Delay,Support Calls >= 4.5,654,2,0.990449
+Payment Delay,Support Calls >= 4.5,654,3,0.990440
+Payment Delay,Support Calls >= 4.5,654,4,0.990442
+Payment Delay,Support Calls >= 4.5,654,5,0.990465
+Payment Delay,Support Calls >= 4.5,654,6,0.990441
+Payment Delay,Support Calls >= 4.5,654,7,0.990433
+Payment Delay,Support Calls >= 4.5,654,8,0.990427
+Payment Delay,Support Calls >= 4.5,654,9,0.990427
+Payment Delay,Support Calls >= 4.5,654,10,0.990427
+Payment Delay,Support Calls >= 4.5,654,11,0.990438
+Payment Delay,Support Calls >= 4.5,654,12,0.990431
+Payment Delay,Support Calls >= 4.5,654,13,0.990429
+Payment Delay,Support Calls >= 4.5,654,14,0.990429
+Payment Delay,Support Calls >= 4.5,654,15,0.990435
+Payment Delay,Support Calls >= 4.5,654,16,0.990439
+Payment Delay,Support Calls >= 4.5,654,17,0.990455
+Payment Delay,Support Calls >= 4.5,654,18,0.990450
+Payment Delay,Support Calls >= 4.5,654,19,0.990442
+Payment Delay,Support Calls >= 4.5,654,20,0.990587
+Payment Delay,Support Calls >= 4.5,654,21,0.998993
+Payment Delay,Support Calls >= 4.5,654,22,0.999605
+Payment Delay,Support Calls >= 4.5,654,23,0.999769
+Payment Delay,Support Calls >= 4.5,654,24,0.999853
+Payment Delay,Support Calls >= 4.5,654,25,0.999853
+Payment Delay,Support Calls >= 4.5,654,26,0.999853
+Payment Delay,Support Calls >= 4.5,654,27,0.999853
+Payment Delay,Support Calls >= 4.5,654,28,0.999853
+Payment Delay,Support Calls >= 4.5,654,29,0.999853
+Payment Delay,Support Calls >= 4.5,654,30,0.999853
+Total Spend,all rows,2000,100,0.999963
+Total Spend,all rows,2000,101,0.999963
+Total Spend,all rows,2000,102,0.999963
+Total Spend,all rows,2000,103,0.999963
+Total Spend,all rows,2000,104,0.999963
+Total Spend,all rows,2000,105,0.999963
+Total Spend,all rows,2000,106,0.999963
+Total Spend,all rows,2000,107,0.999963
+Total Spend,all rows,2000,108,0.999963
+Total Spend,all rows,2000,109,0.999963
+Total Spend,all rows,2000,110,0.999963
+Total Spend,all rows,2000,111,0.999963
+Total Spend,all rows,2000,112,0.999963
+Total Spend,all rows,2000,113,0.999963
+Total Spend,all rows,2000,114,0.999963
+Total Spend,all rows,2000,115,0.999963
+Total Spend,all rows,2000,116,0.999963
+Total Spend,all rows,2000,117,0.999963
+Total Spend,all rows,2000,118,0.999963
+Total Spend,all rows,2000,119,0.999963
+Total Spend,all rows,2000,120,0.999963
+Total Spend,all rows,2000,121,0.999963
+Total Spend,all rows,2000,122,0.999963
+Total Spend,all rows,2000,123,0.999963
+Total Spend,all rows,2000,124,0.999963
+Total Spend,all rows,2000,125,0.999963
+Total Spend,all rows,2000,126,0.999963
+Total Spend,all rows,2000,127,0.999963
+Total Spend,all rows,2000,128,0.999963
+Total Spend,all rows,2000,129,0.999963
+Total Spend,all rows,2000,130,0.999963
+Total Spend,all rows,2000,131,0.999963
+Total Spend,all rows,2000,132,0.999963
+Total Spend,all rows,2000,133,0.999963
+Total Spend,all rows,2000,134,0.999963
+Total Spend,all rows,2000,135,0.999963
+Total Spend,all rows,2000,136,0.999963
+Total Spend,all rows,2000,137,0.999963
+Total Spend,all rows,2000,138,0.999963
+Total Spend,all rows,2000,139,0.999963
+Total Spend,all rows,2000,140,0.999963
+Total Spend,all rows,2000,141,0.999963
+Total Spend,all rows,2000,142,0.999963
+Total Spend,all rows,2000,143,0.999963
+Total Spend,all rows,2000,144,0.999963
+Total Spend,all rows,2000,145,0.999963
+Total Spend,all rows,2000,146,0.999963
+Total Spend,all rows,2000,147,0.999963
+Total Spend,all rows,2000,148,0.999963
+Total Spend,all rows,2000,149,0.999963
+Total Spend,all rows,2000,150,0.999963
+Total Spend,all rows,2000,151,0.999963
+Total Spend,all rows,2000,152,0.999963
+Total Spend,all rows,2000,153,0.999963
+Total Spend,all rows,2000,154,0.999963
+Total Spend,all rows,2000,155,0.999963
+Total Spend,all rows,2000,156,0.999963
+Total Spend,all rows,2000,157,0.999963
+Total Spend,all rows,2000,158,0.999963
+Total Spend,all rows,2000,159,0.999963
+Total Spend,all rows,2000,160,0.999963
+Total Spend,all rows,2000,161,0.999963
+Total Spend,all rows,2000,162,0.999963
+Total Spend,all rows,2000,163,0.999963
+Total Spend,all rows,2000,164,0.999963
+Total Spend,all rows,2000,165,0.999963
+Total Spend,all rows,2000,166,0.999963
+Total Spend,all rows,2000,167,0.999963
+Total Spend,all rows,2000,168,0.999963
+Total Spend,all rows,2000,169,0.999963
+Total Spend,all rows,2000,170,0.999963
+Total Spend,all rows,2000,171,0.999963
+Total Spend,all rows,2000,172,0.999963
+Total Spend,all rows,2000,173,0.999963
+Total Spend,all rows,2000,174,0.999963
+Total Spend,all rows,2000,175,0.999963
+Total Spend,all rows,2000,176,0.999963
+Total Spend,all rows,2000,177,0.999963
+Total Spend,all rows,2000,178,0.999963
+Total Spend,all rows,2000,179,0.999963
+Total Spend,all rows,2000,180,0.999963
+Total Spend,all rows,2000,181,0.999963
+Total Spend,all rows,2000,182,0.999963
+Total Spend,all rows,2000,183,0.999963
+Total Spend,all rows,2000,184,0.999963
+Total Spend,all rows,2000,185,0.999963
+Total Spend,all rows,2000,186,0.999963
+Total Spend,all rows,2000,187,0.999963
+Total Spend,all rows,2000,188,0.999963
+Total Spend,all rows,2000,189,0.999963
+Total Spend,all rows,2000,190,0.999963
+Total Spend,all rows,2000,191,0.999963
+Total Spend,all rows,2000,192,0.999963
+Total Spend,all rows,2000,193,0.999963
+Total Spend,all rows,2000,194,0.999963
+Total Spend,all rows,2000,195,0.999963
+Total Spend,all rows,2000,196,0.999963
+Total Spend,all rows,2000,197,0.999963
+Total Spend,all rows,2000,198,0.999963
+Total Spend,all rows,2000,199,0.999963
+Total Spend,all rows,2000,200,0.999963
+Total Spend,all rows,2000,201,0.999963
+Total Spend,all rows,2000,202,0.999963
+Total Spend,all rows,2000,203,0.999963
+Total Spend,all rows,2000,204,0.999963
+Total Spend,all rows,2000,205,0.999963
+Total Spend,all rows,2000,206,0.999963
+Total Spend,all rows,2000,207,0.999963
+Total Spend,all rows,2000,208,0.999963
+Total Spend,all rows,2000,209,0.999963
+Total Spend,all rows,2000,210,0.999963
+Total Spend,all rows,2000,211,0.999963
+Total Spend,all rows,2000,212,0.999963
+Total Spend,all rows,2000,213,0.999963
+Total Spend,all rows,2000,214,0.999963
+Total Spend,all rows,2000,215,0.999963
+Total Spend,all rows,2000,216,0.999963
+Total Spend,all rows,2000,217,0.999963
+Total Spend,all rows,2000,218,0.999963
+Total Spend,all rows,2000,219,0.999963
+Total Spend,all rows,2000,220,0.999963
+Total Spend,all rows,2000,221,0.999963
+Total Spend,all rows,2000,222,0.999963
+Total Spend,all rows,2000,223,0.999963
+Total Spend,all rows,2000,224,0.999963
+Total Spend,all rows,2000,225,0.999963
+Total Spend,all rows,2000,226,0.999963
+Total Spend,all rows,2000,227,0.999963
+Total Spend,all rows,2000,228,0.999963
+Total Spend,all rows,2000,229,0.999963
+Total Spend,all rows,2000,230,0.999963
+Total Spend,all rows,2000,231,0.999963
+Total Spend,all rows,2000,232,0.999963
+Total Spend,all rows,2000,233,0.999963
+Total Spend,all rows,2000,234,0.999963
+Total Spend,all rows,2000,235,0.999963
+Total Spend,all rows,2000,236,0.999963
+Total Spend,all rows,2000,237,0.999963
+Total Spend,all rows,2000,238,0.999963
+Total Spend,all rows,2000,239,0.999963
+Total Spend,all rows,2000,240,0.999963
+Total Spend,all rows,2000,241,0.999963
+Total Spend,all rows,2000,242,0.999963
+Total Spend,all rows,2000,243,0.999963
+Total Spend,all rows,2000,244,0.999963
+Total Spend,all rows,2000,245,0.999963
+Total Spend,all rows,2000,246,0.999963
+Total Spend,all rows,2000,247,0.999963
+Total Spend,all rows,2000,248,0.999963
+Total Spend,all rows,2000,249,0.999963
+Total Spend,all rows,2000,250,0.999963
+Total Spend,all rows,2000,251,0.999963
+Total Spend,all rows,2000,252,0.999963
+Total Spend,all rows,2000,253,0.999963
+Total Spend,all rows,2000,254,0.999963
+Total Spend,all rows,2000,255,0.999963
+Total Spend,all rows,2000,256,0.999963
+Total Spend,all rows,2000,257,0.999963
+Total Spend,all rows,2000,258,0.999963
+Total Spend,all rows,2000,259,0.999963
+Total Spend,all rows,2000,260,0.999963
+Total Spend,all rows,2000,261,0.999963
+Total Spend,all rows,2000,262,0.999963
+Total Spend,all rows,2000,263,0.999963
+Total Spend,all rows,2000,264,0.999963
+Total Spend,all rows,2000,265,0.999963
+Total Spend,all rows,2000,266,0.999963
+Total Spend,all rows,2000,267,0.999963
+Total Spend,all rows,2000,268,0.999963
+Total Spend,all rows,2000,269,0.999963
+Total Spend,all rows,2000,270,0.999963
+Total Spend,all rows,2000,271,0.999963
+Total Spend,all rows,2000,272,0.999963
+Total Spend,all rows,2000,273,0.999963
+Total Spend,all rows,2000,274,0.999963
+Total Spend,all rows,2000,275,0.999963
+Total Spend,all rows,2000,276,0.999963
+Total Spend,all rows,2000,277,0.999963
+Total Spend,all rows,2000,278,0.999963
+Total Spend,all rows,2000,279,0.999963
+Total Spend,all rows,2000,280,0.999963
+Total Spend,all rows,2000,281,0.999963
+Total Spend,all rows,2000,282,0.999963
+Total Spend,all rows,2000,283,0.999963
+Total Spend,all rows,2000,284,0.999963
+Total Spend,all rows,2000,285,0.999963
+Total Spend,all rows,2000,286,0.999963
+Total Spend,all rows,2000,287,0.999963
+Total Spend,all rows,2000,288,0.999963
+Total Spend,all rows,2000,289,0.999963
+Total Spend,all rows,2000,290,0.999963
+Total Spend,all rows,2000,291,0.999963
+Total Spend,all rows,2000,292,0.999963
+Total Spend,all rows,2000,293,0.999963
+Total Spend,all rows,2000,294,0.999963
+Total Spend,all rows,2000,295,0.999963
+Total Spend,all rows,2000,296,0.999963
+Total Spend,all rows,2000,297,0.999963
+Total Spend,all rows,2000,298,0.999963
+Total Spend,all rows,2000,299,0.999963
+Total Spend,all rows,2000,300,0.999963
+Total Spend,all rows,2000,301,0.999963
+Total Spend,all rows,2000,302,0.999963
+Total Spend,all rows,2000,303,0.999963
+Total Spend,all rows,2000,304,0.999963
+Total Spend,all rows,2000,305,0.999963
+Total Spend,all rows,2000,306,0.999963
+Total Spend,all rows,2000,307,0.999963
+Total Spend,all rows,2000,308,0.999963
+Total Spend,all rows,2000,309,0.999963
+Total Spend,all rows,2000,310,0.999963
+Total Spend,all rows,2000,311,0.999963
+Total Spend,all rows,2000,312,0.999963
+Total Spend,all rows,2000,313,0.999963
+Total Spend,all rows,2000,314,0.999963
+Total Spend,all rows,2000,315,0.999963
+Total Spend,all rows,2000,316,0.999963
+Total Spend,all rows,2000,317,0.999963
+Total Spend,all rows,2000,318,0.999963
+Total Spend,all rows,2000,319,0.999963
+Total Spend,all rows,2000,320,0.999963
+Total Spend,all rows,2000,321,0.999963
+Total Spend,all rows,2000,322,0.999963
+Total Spend,all rows,2000,323,0.999963
+Total Spend,all rows,2000,324,0.999963
+Total Spend,all rows,2000,325,0.999963
+Total Spend,all rows,2000,326,0.999963
+Total Spend,all rows,2000,327,0.999963
+Total Spend,all rows,2000,328,0.999963
+Total Spend,all rows,2000,329,0.999963
+Total Spend,all rows,2000,330,0.999963
+Total Spend,all rows,2000,331,0.999963
+Total Spend,all rows,2000,332,0.999963
+Total Spend,all rows,2000,333,0.999963
+Total Spend,all rows,2000,334,0.999963
+Total Spend,all rows,2000,335,0.999963
+Total Spend,all rows,2000,336,0.999963
+Total Spend,all rows,2000,337,0.999963
+Total Spend,all rows,2000,338,0.999963
+Total Spend,all rows,2000,339,0.999963
+Total Spend,all rows,2000,340,0.999963
+Total Spend,all rows,2000,341,0.999963
+Total Spend,all rows,2000,342,0.999963
+Total Spend,all rows,2000,343,0.999963
+Total Spend,all rows,2000,344,0.999963
+Total Spend,all rows,2000,345,0.999963
+Total Spend,all rows,2000,346,0.999963
+Total Spend,all rows,2000,347,0.999963
+Total Spend,all rows,2000,348,0.999963
+Total Spend,all rows,2000,349,0.999963
+Total Spend,all rows,2000,350,0.999963
+Total Spend,all rows,2000,351,0.999963
+Total Spend,all rows,2000,352,0.999963
+Total Spend,all rows,2000,353,0.999963
+Total Spend,all rows,2000,354,0.999963
+Total Spend,all rows,2000,355,0.999963
+Total Spend,all rows,2000,356,0.999963
+Total Spend,all rows,2000,357,0.999963
+Total Spend,all rows,2000,358,0.999963
+Total Spend,all rows,2000,359,0.999963
+Total Spend,all rows,2000,360,0.999958
+Total Spend,all rows,2000,361,0.999958
+Total Spend,all rows,2000,362,0.999958
+Total Spend,all rows,2000,363,0.999958
+Total Spend,all rows,2000,364,0.999958
+Total Spend,all rows,2000,365,0.999958
+Total Spend,all rows,2000,366,0.999958
+Total Spend,all rows,2000,367,0.999958
+Total Spend,all rows,2000,368,0.999958
+Total Spend,all rows,2000,369,0.999958
+Total Spend,all rows,2000,370,0.999958
+Total Spend,all rows,2000,371,0.999958
+Total Spend,all rows,2000,372,0.999958
+Total Spend,all rows,2000,373,0.999958
+Total Spend,all rows,2000,374,0.999958
+Total Spend,all rows,2000,375,0.999958
+Total Spend,all rows,2000,376,0.999958
+Total Spend,all rows,2000,377,0.999958
+Total Spend,all rows,2000,378,0.999958
+Total Spend,all rows,2000,379,0.999958
+Total Spend,all rows,2000,380,0.999958
+Total Spend,all rows,2000,381,0.999958
+Total Spend,all rows,2000,382,0.999958
+Total Spend,all rows,2000,383,0.999958
+Total Spend,all rows,2000,384,0.999958
+Total Spend,all rows,2000,385,0.999958
+Total Spend,all rows,2000,386,0.999958
+Total Spend,all rows,2000,387,0.999958
+Total Spend,all rows,2000,388,0.999958
+Total Spend,all rows,2000,389,0.999958
+Total Spend,all rows,2000,390,0.999958
+Total Spend,all rows,2000,391,0.999958
+Total Spend,all rows,2000,392,0.999958
+Total Spend,all rows,2000,393,0.999958
+Total Spend,all rows,2000,394,0.999958
+Total Spend,all rows,2000,395,0.999958
+Total Spend,all rows,2000,396,0.999958
+Total Spend,all rows,2000,397,0.999958
+Total Spend,all rows,2000,398,0.999958
+Total Spend,all rows,2000,399,0.999958
+Total Spend,all rows,2000,400,0.999958
+Total Spend,all rows,2000,401,0.999958
+Total Spend,all rows,2000,402,0.999958
+Total Spend,all rows,2000,403,0.999958
+Total Spend,all rows,2000,404,0.999958
+Total Spend,all rows,2000,405,0.999958
+Total Spend,all rows,2000,406,0.999958
+Total Spend,all rows,2000,407,0.999958
+Total Spend,all rows,2000,408,0.999958
+Total Spend,all rows,2000,409,0.999958
+Total Spend,all rows,2000,410,0.999958
+Total Spend,all rows,2000,411,0.999958
+Total Spend,all rows,2000,412,0.999955
+Total Spend,all rows,2000,413,0.999955
+Total Spend,all rows,2000,414,0.999955
+Total Spend,all rows,2000,415,0.999955
+Total Spend,all rows,2000,416,0.999955
+Total Spend,all rows,2000,417,0.999955
+Total Spend,all rows,2000,418,0.999955
+Total Spend,all rows,2000,419,0.999955
+Total Spend,all rows,2000,420,0.999953
+Total Spend,all rows,2000,421,0.999953
+Total Spend,all rows,2000,422,0.999953
+Total Spend,all rows,2000,423,0.999953
+Total Spend,all rows,2000,424,0.999953
+Total Spend,all rows,2000,425,0.999953
+Total Spend,all rows,2000,426,0.999948
+Total Spend,all rows,2000,427,0.999948
+Total Spend,all rows,2000,428,0.999948
+Total Spend,all rows,2000,429,0.999948
+Total Spend,all rows,2000,430,0.999948
+Total Spend,all rows,2000,431,0.999948
+Total Spend,all rows,2000,432,0.999948
+Total Spend,all rows,2000,433,0.999948
+Total Spend,all rows,2000,434,0.999948
+Total Spend,all rows,2000,435,0.999948
+Total Spend,all rows,2000,436,0.999945
+Total Spend,all rows,2000,437,0.999945
+Total Spend,all rows,2000,438,0.999943
+Total Spend,all rows,2000,439,0.999943
+Total Spend,all rows,2000,440,0.999943
+Total Spend,all rows,2000,441,0.999943
+Total Spend,all rows,2000,442,0.999943
+Total Spend,all rows,2000,443,0.999943
+Total Spend,all rows,2000,444,0.999943
+Total Spend,all rows,2000,445,0.999940
+Total Spend,all rows,2000,446,0.999940
+Total Spend,all rows,2000,447,0.999935
+Total Spend,all rows,2000,448,0.999932
+Total Spend,all rows,2000,449,0.999927
+Total Spend,all rows,2000,450,0.999927
+Total Spend,all rows,2000,451,0.999917
+Total Spend,all rows,2000,452,0.999894
+Total Spend,all rows,2000,453,0.999894
+Total Spend,all rows,2000,454,0.999894
+Total Spend,all rows,2000,455,0.999894
+Total Spend,all rows,2000,456,0.999894
+Total Spend,all rows,2000,457,0.999891
+Total Spend,all rows,2000,458,0.999886
+Total Spend,all rows,2000,459,0.999886
+Total Spend,all rows,2000,460,0.999886
+Total Spend,all rows,2000,461,0.999886
+Total Spend,all rows,2000,462,0.999886
+Total Spend,all rows,2000,463,0.999881
+Total Spend,all rows,2000,464,0.999881
+Total Spend,all rows,2000,465,0.999881
+Total Spend,all rows,2000,466,0.999881
+Total Spend,all rows,2000,467,0.999878
+Total Spend,all rows,2000,468,0.999877
+Total Spend,all rows,2000,469,0.999877
+Total Spend,all rows,2000,470,0.999869
+Total Spend,all rows,2000,471,0.999869
+Total Spend,all rows,2000,472,0.999866
+Total Spend,all rows,2000,473,0.999855
+Total Spend,all rows,2000,474,0.999855
+Total Spend,all rows,2000,475,0.999855
+Total Spend,all rows,2000,476,0.999855
+Total Spend,all rows,2000,477,0.999843
+Total Spend,all rows,2000,478,0.999831
+Total Spend,all rows,2000,479,0.999828
+Total Spend,all rows,2000,480,0.999828
+Total Spend,all rows,2000,481,0.999723
+Total Spend,all rows,2000,482,0.999680
+Total Spend,all rows,2000,483,0.999677
+Total Spend,all rows,2000,484,0.999672
+Total Spend,all rows,2000,485,0.999653
+Total Spend,all rows,2000,486,0.999641
+Total Spend,all rows,2000,487,0.999636
+Total Spend,all rows,2000,488,0.999626
+Total Spend,all rows,2000,489,0.999623
+Total Spend,all rows,2000,490,0.999623
+Total Spend,all rows,2000,491,0.999621
+Total Spend,all rows,2000,492,0.999601
+Total Spend,all rows,2000,493,0.999600
+Total Spend,all rows,2000,494,0.999498
+Total Spend,all rows,2000,495,0.999385
+Total Spend,all rows,2000,496,0.999295
+Total Spend,all rows,2000,497,0.999184
+Total Spend,all rows,2000,498,0.998875
+Total Spend,all rows,2000,499,0.998514
+Total Spend,all rows,2000,500,0.969221
+Total Spend,all rows,2000,501,0.549615
+Total Spend,all rows,2000,502,0.548565
+Total Spend,all rows,2000,503,0.548366
+Total Spend,all rows,2000,504,0.548544
+Total Spend,all rows,2000,505,0.548052
+Total Spend,all rows,2000,506,0.548771
+Total Spend,all rows,2000,507,0.548154
+Total Spend,all rows,2000,508,0.548155
+Total Spend,all rows,2000,509,0.548108
+Total Spend,all rows,2000,510,0.547839
+Total Spend,all rows,2000,511,0.547804
+Total Spend,all rows,2000,512,0.547922
+Total Spend,all rows,2000,513,0.547779
+Total Spend,all rows,2000,514,0.547837
+Total Spend,all rows,2000,515,0.547887
+Total Spend,all rows,2000,516,0.547781
+Total Spend,all rows,2000,517,0.547715
+Total Spend,all rows,2000,518,0.547774
+Total Spend,all rows,2000,519,0.547780
+Total Spend,all rows,2000,520,0.547713
+Total Spend,all rows,2000,521,0.548253
+Total Spend,all rows,2000,522,0.547753
+Total Spend,all rows,2000,523,0.547736
+Total Spend,all rows,2000,524,0.547763
+Total Spend,all rows,2000,525,0.547798
+Total Spend,all rows,2000,526,0.547839
+Total Spend,all rows,2000,527,0.548123
+Total Spend,all rows,2000,528,0.547845
+Total Spend,all rows,2000,529,0.547789
+Total Spend,all rows,2000,530,0.547827
+Total Spend,all rows,2000,531,0.547840
+Total Spend,all rows,2000,532,0.547795
+Total Spend,all rows,2000,533,0.547713
+Total Spend,all rows,2000,534,0.547841
+Total Spend,all rows,2000,535,0.547733
+Total Spend,all rows,2000,536,0.547730
+Total Spend,all rows,2000,537,0.547682
+Total Spend,all rows,2000,538,0.547686
+Total Spend,all rows,2000,539,0.548291
+Total Spend,all rows,2000,540,0.547700
+Total Spend,all rows,2000,541,0.547706
+Total Spend,all rows,2000,542,0.547681
+Total Spend,all rows,2000,543,0.547673
+Total Spend,all rows,2000,544,0.547670
+Total Spend,all rows,2000,545,0.547683
+Total Spend,all rows,2000,546,0.547691
+Total Spend,all rows,2000,547,0.547720
+Total Spend,all rows,2000,548,0.547726
+Total Spend,all rows,2000,549,0.547728
+Total Spend,all rows,2000,550,0.547852
+Total Spend,all rows,2000,551,0.547954
+Total Spend,all rows,2000,552,0.547762
+Total Spend,all rows,2000,553,0.547675
+Total Spend,all rows,2000,554,0.547782
+Total Spend,all rows,2000,555,0.547701
+Total Spend,all rows,2000,556,0.547676
+Total Spend,all rows,2000,557,0.547702
+Total Spend,all rows,2000,558,0.547735
+Total Spend,all rows,2000,559,0.547681
+Total Spend,all rows,2000,560,0.547690
+Total Spend,all rows,2000,561,0.547682
+Total Spend,all rows,2000,562,0.547671
+Total Spend,all rows,2000,563,0.547669
+Total Spend,all rows,2000,564,0.547665
+Total Spend,all rows,2000,565,0.547670
+Total Spend,all rows,2000,566,0.547664
+Total Spend,all rows,2000,567,0.547651
+Total Spend,all rows,2000,568,0.547650
+Total Spend,all rows,2000,569,0.547668
+Total Spend,all rows,2000,570,0.547654
+Total Spend,all rows,2000,571,0.547747
+Total Spend,all rows,2000,572,0.547652
+Total Spend,all rows,2000,573,0.547796
+Total Spend,all rows,2000,574,0.547706
+Total Spend,all rows,2000,575,0.547709
+Total Spend,all rows,2000,576,0.547699
+Total Spend,all rows,2000,577,0.547678
+Total Spend,all rows,2000,578,0.547699
+Total Spend,all rows,2000,579,0.547692
+Total Spend,all rows,2000,580,0.547830
+Total Spend,all rows,2000,581,0.547664
+Total Spend,all rows,2000,582,0.547663
+Total Spend,all rows,2000,583,0.547655
+Total Spend,all rows,2000,584,0.547658
+Total Spend,all rows,2000,585,0.547654
+Total Spend,all rows,2000,586,0.547670
+Total Spend,all rows,2000,587,0.547662
+Total Spend,all rows,2000,588,0.547656
+Total Spend,all rows,2000,589,0.547657
+Total Spend,all rows,2000,590,0.547661
+Total Spend,all rows,2000,591,0.547659
+Total Spend,all rows,2000,592,0.547657
+Total Spend,all rows,2000,593,0.547647
+Total Spend,all rows,2000,594,0.547669
+Total Spend,all rows,2000,595,0.547685
+Total Spend,all rows,2000,596,0.547733
+Total Spend,all rows,2000,597,0.547653
+Total Spend,all rows,2000,598,0.547658
+Total Spend,all rows,2000,599,0.547656
+Total Spend,all rows,2000,600,0.547732
+Total Spend,all rows,2000,601,0.547702
+Total Spend,all rows,2000,602,0.547669
+Total Spend,all rows,2000,603,0.547672
+Total Spend,all rows,2000,604,0.547647
+Total Spend,all rows,2000,605,0.547653
+Total Spend,all rows,2000,606,0.547665
+Total Spend,all rows,2000,607,0.547649
+Total Spend,all rows,2000,608,0.547695
+Total Spend,all rows,2000,609,0.547641
+Total Spend,all rows,2000,610,0.547644
+Total Spend,all rows,2000,611,0.547652
+Total Spend,all rows,2000,612,0.547665
+Total Spend,all rows,2000,613,0.547664
+Total Spend,all rows,2000,614,0.547665
+Total Spend,all rows,2000,615,0.547709
+Total Spend,all rows,2000,616,0.547674
+Total Spend,all rows,2000,617,0.547647
+Total Spend,all rows,2000,618,0.547656
+Total Spend,all rows,2000,619,0.547694
+Total Spend,all rows,2000,620,0.547659
+Total Spend,all rows,2000,621,0.547654
+Total Spend,all rows,2000,622,0.547711
+Total Spend,all rows,2000,623,0.547673
+Total Spend,all rows,2000,624,0.547686
+Total Spend,all rows,2000,625,0.547665
+Total Spend,all rows,2000,626,0.547672
+Total Spend,all rows,2000,627,0.547657
+Total Spend,all rows,2000,628,0.547680
+Total Spend,all rows,2000,629,0.547680
+Total Spend,all rows,2000,630,0.547674
+Total Spend,all rows,2000,631,0.547800
+Total Spend,all rows,2000,632,0.547703
+Total Spend,all rows,2000,633,0.547669
+Total Spend,all rows,2000,634,0.547714
+Total Spend,all rows,2000,635,0.547676
+Total Spend,all rows,2000,636,0.547650
+Total Spend,all rows,2000,637,0.547666
+Total Spend,all rows,2000,638,0.547666
+Total Spend,all rows,2000,639,0.547680
+Total Spend,all rows,2000,640,0.547688
+Total Spend,all rows,2000,641,0.547672
+Total Spend,all rows,2000,642,0.547694
+Total Spend,all rows,2000,643,0.547654
+Total Spend,all rows,2000,644,0.547641
+Total Spend,all rows,2000,645,0.547665
+Total Spend,all rows,2000,646,0.547647
+Total Spend,all rows,2000,647,0.547677
+Total Spend,all rows,2000,648,0.547648
+Total Spend,all rows,2000,649,0.547691
+Total Spend,all rows,2000,650,0.547658
+Total Spend,all rows,2000,651,0.547681
+Total Spend,all rows,2000,652,0.547628
+Total Spend,all rows,2000,653,0.547628
+Total Spend,all rows,2000,654,0.547625
+Total Spend,all rows,2000,655,0.547627
+Total Spend,all rows,2000,656,0.547629
+Total Spend,all rows,2000,657,0.547630
+Total Spend,all rows,2000,658,0.547701
+Total Spend,all rows,2000,659,0.547625
+Total Spend,all rows,2000,660,0.547628
+Total Spend,all rows,2000,661,0.547645
+Total Spend,all rows,2000,662,0.547644
+Total Spend,all rows,2000,663,0.547731
+Total Spend,all rows,2000,664,0.547660
+Total Spend,all rows,2000,665,0.547643
+Total Spend,all rows,2000,666,0.547650
+Total Spend,all rows,2000,667,0.547656
+Total Spend,all rows,2000,668,0.547661
+Total Spend,all rows,2000,669,0.547703
+Total Spend,all rows,2000,670,0.547636
+Total Spend,all rows,2000,671,0.547643
+Total Spend,all rows,2000,672,0.547637
+Total Spend,all rows,2000,673,0.547652
+Total Spend,all rows,2000,674,0.547640
+Total Spend,all rows,2000,675,0.547678
+Total Spend,all rows,2000,676,0.547689
+Total Spend,all rows,2000,677,0.547642
+Total Spend,all rows,2000,678,0.547641
+Total Spend,all rows,2000,679,0.547641
+Total Spend,all rows,2000,680,0.547649
+Total Spend,all rows,2000,681,0.547664
+Total Spend,all rows,2000,682,0.547660
+Total Spend,all rows,2000,683,0.547663
+Total Spend,all rows,2000,684,0.547666
+Total Spend,all rows,2000,685,0.547650
+Total Spend,all rows,2000,686,0.547656
+Total Spend,all rows,2000,687,0.547639
+Total Spend,all rows,2000,688,0.547635
+Total Spend,all rows,2000,689,0.547638
+Total Spend,all rows,2000,690,0.547642
+Total Spend,all rows,2000,691,0.547642
+Total Spend,all rows,2000,692,0.547638
+Total Spend,all rows,2000,693,0.547642
+Total Spend,all rows,2000,694,0.547642
+Total Spend,all rows,2000,695,0.547659
+Total Spend,all rows,2000,696,0.547665
+Total Spend,all rows,2000,697,0.547638
+Total Spend,all rows,2000,698,0.547634
+Total Spend,all rows,2000,699,0.547638
+Total Spend,all rows,2000,700,0.547656
+Total Spend,all rows,2000,701,0.547692
+Total Spend,all rows,2000,702,0.547667
+Total Spend,all rows,2000,703,0.547664
+Total Spend,all rows,2000,704,0.547667
+Total Spend,all rows,2000,705,0.547661
+Total Spend,all rows,2000,706,0.547649
+Total Spend,all rows,2000,707,0.547643
+Total Spend,all rows,2000,708,0.547641
+Total Spend,all rows,2000,709,0.547644
+Total Spend,all rows,2000,710,0.547700
+Total Spend,all rows,2000,711,0.547640
+Total Spend,all rows,2000,712,0.547652
+Total Spend,all rows,2000,713,0.547665
+Total Spend,all rows,2000,714,0.547647
+Total Spend,all rows,2000,715,0.547649
+Total Spend,all rows,2000,716,0.547632
+Total Spend,all rows,2000,717,0.547641
+Total Spend,all rows,2000,718,0.547641
+Total Spend,all rows,2000,719,0.547644
+Total Spend,all rows,2000,720,0.547643
+Total Spend,all rows,2000,721,0.547632
+Total Spend,all rows,2000,722,0.547639
+Total Spend,all rows,2000,723,0.547642
+Total Spend,all rows,2000,724,0.547646
+Total Spend,all rows,2000,725,0.547647
+Total Spend,all rows,2000,726,0.547669
+Total Spend,all rows,2000,727,0.547663
+Total Spend,all rows,2000,728,0.547675
+Total Spend,all rows,2000,729,0.547635
+Total Spend,all rows,2000,730,0.547639
+Total Spend,all rows,2000,731,0.547636
+Total Spend,all rows,2000,732,0.547637
+Total Spend,all rows,2000,733,0.547637
+Total Spend,all rows,2000,734,0.547636
+Total Spend,all rows,2000,735,0.547664
+Total Spend,all rows,2000,736,0.547706
+Total Spend,all rows,2000,737,0.547667
+Total Spend,all rows,2000,738,0.547701
+Total Spend,all rows,2000,739,0.547666
+Total Spend,all rows,2000,740,0.547665
+Total Spend,all rows,2000,741,0.547670
+Total Spend,all rows,2000,742,0.547646
+Total Spend,all rows,2000,743,0.547637
+Total Spend,all rows,2000,744,0.547631
+Total Spend,all rows,2000,745,0.547660
+Total Spend,all rows,2000,746,0.547631
+Total Spend,all rows,2000,747,0.547654
+Total Spend,all rows,2000,748,0.547639
+Total Spend,all rows,2000,749,0.547639
+Total Spend,all rows,2000,750,0.547688
+Total Spend,all rows,2000,751,0.547657
+Total Spend,all rows,2000,752,0.547632
+Total Spend,all rows,2000,753,0.547622
+Total Spend,all rows,2000,754,0.547683
+Total Spend,all rows,2000,755,0.547626
+Total Spend,all rows,2000,756,0.547650
+Total Spend,all rows,2000,757,0.547621
+Total Spend,all rows,2000,758,0.547646
+Total Spend,all rows,2000,759,0.547615
+Total Spend,all rows,2000,760,0.547687
+Total Spend,all rows,2000,761,0.547604
+Total Spend,all rows,2000,762,0.547605
+Total Spend,all rows,2000,763,0.547607
+Total Spend,all rows,2000,764,0.547608
+Total Spend,all rows,2000,765,0.547610
+Total Spend,all rows,2000,766,0.547610
+Total Spend,all rows,2000,767,0.547610
+Total Spend,all rows,2000,768,0.547649
+Total Spend,all rows,2000,769,0.547615
+Total Spend,all rows,2000,770,0.547643
+Total Spend,all rows,2000,771,0.547643
+Total Spend,all rows,2000,772,0.547631
+Total Spend,all rows,2000,773,0.547633
+Total Spend,all rows,2000,774,0.547611
+Total Spend,all rows,2000,775,0.547601
+Total Spend,all rows,2000,776,0.547609
+Total Spend,all rows,2000,777,0.547626
+Total Spend,all rows,2000,778,0.547628
+Total Spend,all rows,2000,779,0.547647
+Total Spend,all rows,2000,780,0.547619
+Total Spend,all rows,2000,781,0.547620
+Total Spend,all rows,2000,782,0.547628
+Total Spend,all rows,2000,783,0.547634
+Total Spend,all rows,2000,784,0.547630
+Total Spend,all rows,2000,785,0.547634
+Total Spend,all rows,2000,786,0.547622
+Total Spend,all rows,2000,787,0.547623
+Total Spend,all rows,2000,788,0.547623
+Total Spend,all rows,2000,789,0.547625
+Total Spend,all rows,2000,790,0.547628
+Total Spend,all rows,2000,791,0.547629
+Total Spend,all rows,2000,792,0.547644
+Total Spend,all rows,2000,793,0.547650
+Total Spend,all rows,2000,794,0.547660
+Total Spend,all rows,2000,795,0.547629
+Total Spend,all rows,2000,796,0.547628
+Total Spend,all rows,2000,797,0.547664
+Total Spend,all rows,2000,798,0.547636
+Total Spend,all rows,2000,799,0.547630
+Total Spend,all rows,2000,800,0.547651
+Total Spend,all rows,2000,801,0.547633
+Total Spend,all rows,2000,802,0.547657
+Total Spend,all rows,2000,803,0.547660
+Total Spend,all rows,2000,804,0.547662
+Total Spend,all rows,2000,805,0.547656
+Total Spend,all rows,2000,806,0.547656
+Total Spend,all rows,2000,807,0.547654
+Total Spend,all rows,2000,808,0.547664
+Total Spend,all rows,2000,809,0.547647
+Total Spend,all rows,2000,810,0.547894
+Total Spend,all rows,2000,811,0.547643
+Total Spend,all rows,2000,812,0.547636
+Total Spend,all rows,2000,813,0.547637
+Total Spend,all rows,2000,814,0.547635
+Total Spend,all rows,2000,815,0.547636
+Total Spend,all rows,2000,816,0.547647
+Total Spend,all rows,2000,817,0.547633
+Total Spend,all rows,2000,818,0.547660
+Total Spend,all rows,2000,819,0.547647
+Total Spend,all rows,2000,820,0.547646
+Total Spend,all rows,2000,821,0.547641
+Total Spend,all rows,2000,822,0.547646
+Total Spend,all rows,2000,823,0.547646
+Total Spend,all rows,2000,824,0.547647
+Total Spend,all rows,2000,825,0.547641
+Total Spend,all rows,2000,826,0.547697
+Total Spend,all rows,2000,827,0.547631
+Total Spend,all rows,2000,828,0.547629
+Total Spend,all rows,2000,829,0.547627
+Total Spend,all rows,2000,830,0.547624
+Total Spend,all rows,2000,831,0.547622
+Total Spend,all rows,2000,832,0.547652
+Total Spend,all rows,2000,833,0.547643
+Total Spend,all rows,2000,834,0.547629
+Total Spend,all rows,2000,835,0.547625
+Total Spend,all rows,2000,836,0.547629
+Total Spend,all rows,2000,837,0.547644
+Total Spend,all rows,2000,838,0.547648
+Total Spend,all rows,2000,839,0.547629
+Total Spend,all rows,2000,840,0.547625
+Total Spend,all rows,2000,841,0.547685
+Total Spend,all rows,2000,842,0.547648
+Total Spend,all rows,2000,843,0.547647
+Total Spend,all rows,2000,844,0.547627
+Total Spend,all rows,2000,845,0.547702
+Total Spend,all rows,2000,846,0.547667
+Total Spend,all rows,2000,847,0.547609
+Total Spend,all rows,2000,848,0.547609
+Total Spend,all rows,2000,849,0.547602
+Total Spend,all rows,2000,850,0.547599
+Total Spend,all rows,2000,851,0.547663
+Total Spend,all rows,2000,852,0.547605
+Total Spend,all rows,2000,853,0.547636
+Total Spend,all rows,2000,854,0.547604
+Total Spend,all rows,2000,855,0.547641
+Total Spend,all rows,2000,856,0.547665
+Total Spend,all rows,2000,857,0.547616
+Total Spend,all rows,2000,858,0.547698
+Total Spend,all rows,2000,859,0.547667
+Total Spend,all rows,2000,860,0.547615
+Total Spend,all rows,2000,861,0.547611
+Total Spend,all rows,2000,862,0.547612
+Total Spend,all rows,2000,863,0.547648
+Total Spend,all rows,2000,864,0.547610
+Total Spend,all rows,2000,865,0.547608
+Total Spend,all rows,2000,866,0.547610
+Total Spend,all rows,2000,867,0.547613
+Total Spend,all rows,2000,868,0.547613
+Total Spend,all rows,2000,869,0.547615
+Total Spend,all rows,2000,870,0.547617
+Total Spend,all rows,2000,871,0.547617
+Total Spend,all rows,2000,872,0.547610
+Total Spend,all rows,2000,873,0.547626
+Total Spend,all rows,2000,874,0.547620
+Total Spend,all rows,2000,875,0.547680
+Total Spend,all rows,2000,876,0.547608
+Total Spend,all rows,2000,877,0.547604
+Total Spend,all rows,2000,878,0.547604
+Total Spend,all rows,2000,879,0.547613
+Total Spend,all rows,2000,880,0.547615
+Total Spend,all rows,2000,881,0.547612
+Total Spend,all rows,2000,882,0.547638
+Total Spend,all rows,2000,883,0.547616
+Total Spend,all rows,2000,884,0.547616
+Total Spend,all rows,2000,885,0.547617
+Total Spend,all rows,2000,886,0.547618
+Total Spend,all rows,2000,887,0.547621
+Total Spend,all rows,2000,888,0.547645
+Total Spend,all rows,2000,889,0.547630
+Total Spend,all rows,2000,890,0.547672
+Total Spend,all rows,2000,891,0.547632
+Total Spend,all rows,2000,892,0.547634
+Total Spend,all rows,2000,893,0.547635
+Total Spend,all rows,2000,894,0.547647
+Total Spend,all rows,2000,895,0.547630
+Total Spend,all rows,2000,896,0.547630
+Total Spend,all rows,2000,897,0.547632
+Total Spend,all rows,2000,898,0.547630
+Total Spend,all rows,2000,899,0.547630
+Total Spend,all rows,2000,900,0.547637
+Total Spend,all rows,2000,901,0.547768
+Total Spend,all rows,2000,902,0.547644
+Total Spend,all rows,2000,903,0.547664
+Total Spend,all rows,2000,904,0.547704
+Total Spend,all rows,2000,905,0.547760
+Total Spend,all rows,2000,906,0.547748
+Total Spend,all rows,2000,907,0.547647
+Total Spend,all rows,2000,908,0.547686
+Total Spend,all rows,2000,909,0.547652
+Total Spend,all rows,2000,910,0.547659
+Total Spend,all rows,2000,911,0.547658
+Total Spend,all rows,2000,912,0.547728
+Total Spend,all rows,2000,913,0.547647
+Total Spend,all rows,2000,914,0.547660
+Total Spend,all rows,2000,915,0.547657
+Total Spend,all rows,2000,916,0.547665
+Total Spend,all rows,2000,917,0.547662
+Total Spend,all rows,2000,918,0.547855
+Total Spend,all rows,2000,919,0.547720
+Total Spend,all rows,2000,920,0.547654
+Total Spend,all rows,2000,921,0.547685
+Total Spend,all rows,2000,922,0.547681
+Total Spend,all rows,2000,923,0.547690
+Total Spend,all rows,2000,924,0.547816
+Total Spend,all rows,2000,925,0.547737
+Total Spend,all rows,2000,926,0.547759
+Total Spend,all rows,2000,927,0.547673
+Total Spend,all rows,2000,928,0.547705
+Total Spend,all rows,2000,929,0.547692
+Total Spend,all rows,2000,930,0.547705
+Total Spend,all rows,2000,931,0.547712
+Total Spend,all rows,2000,932,0.547708
+Total Spend,all rows,2000,933,0.547691
+Total Spend,all rows,2000,934,0.547694
+Total Spend,all rows,2000,935,0.547690
+Total Spend,all rows,2000,936,0.547684
+Total Spend,all rows,2000,937,0.547717
+Total Spend,all rows,2000,938,0.547711
+Total Spend,all rows,2000,939,0.547691
+Total Spend,all rows,2000,940,0.547705
+Total Spend,all rows,2000,941,0.547880
+Total Spend,all rows,2000,942,0.547970
+Total Spend,all rows,2000,943,0.547728
+Total Spend,all rows,2000,944,0.547751
+Total Spend,all rows,2000,945,0.548044
+Total Spend,all rows,2000,946,0.547761
+Total Spend,all rows,2000,947,0.547726
+Total Spend,all rows,2000,948,0.547719
+Total Spend,all rows,2000,949,0.547697
+Total Spend,all rows,2000,950,0.547688
+Total Spend,all rows,2000,951,0.547691
+Total Spend,all rows,2000,952,0.547773
+Total Spend,all rows,2000,953,0.547706
+Total Spend,all rows,2000,954,0.547729
+Total Spend,all rows,2000,955,0.547750
+Total Spend,all rows,2000,956,0.547756
+Total Spend,all rows,2000,957,0.547714
+Total Spend,all rows,2000,958,0.547705
+Total Spend,all rows,2000,959,0.547709
+Total Spend,all rows,2000,960,0.547692
+Total Spend,all rows,2000,961,0.547684
+Total Spend,all rows,2000,962,0.547702
+Total Spend,all rows,2000,963,0.547701
+Total Spend,all rows,2000,964,0.547737
+Total Spend,all rows,2000,965,0.547801
+Total Spend,all rows,2000,966,0.547735
+Total Spend,all rows,2000,967,0.547949
+Total Spend,all rows,2000,968,0.547802
+Total Spend,all rows,2000,969,0.547727
+Total Spend,all rows,2000,970,0.547757
+Total Spend,all rows,2000,971,0.547895
+Total Spend,all rows,2000,972,0.547738
+Total Spend,all rows,2000,973,0.547763
+Total Spend,all rows,2000,974,0.547745
+Total Spend,all rows,2000,975,0.547748
+Total Spend,all rows,2000,976,0.547750
+Total Spend,all rows,2000,977,0.547886
+Total Spend,all rows,2000,978,0.547763
+Total Spend,all rows,2000,979,0.547865
+Total Spend,all rows,2000,980,0.547712
+Total Spend,all rows,2000,981,0.547962
+Total Spend,all rows,2000,982,0.547806
+Total Spend,all rows,2000,983,0.547913
+Total Spend,all rows,2000,984,0.547788
+Total Spend,all rows,2000,985,0.547801
+Total Spend,all rows,2000,986,0.547939
+Total Spend,all rows,2000,987,0.547945
+Total Spend,all rows,2000,988,0.547807
+Total Spend,all rows,2000,989,0.547844
+Total Spend,all rows,2000,990,0.548468
+Total Spend,all rows,2000,991,0.548116
+Total Spend,all rows,2000,992,0.548171
+Total Spend,all rows,2000,993,0.547925
+Total Spend,all rows,2000,994,0.548138
+Total Spend,all rows,2000,995,0.548288
+Total Spend,all rows,2000,996,0.548231
+Total Spend,all rows,2000,997,0.548177
+Total Spend,all rows,2000,998,0.549180
+Total Spend,all rows,2000,999,0.550305
+Total Spend,all rows,2000,1000,0.560184
+Total Spend,Support Calls < 4.5,1346,100,0.999971
+Total Spend,Support Calls < 4.5,1346,101,0.999971
+Total Spend,Support Calls < 4.5,1346,102,0.999971
+Total Spend,Support Calls < 4.5,1346,103,0.999971
+Total Spend,Support Calls < 4.5,1346,104,0.999971
+Total Spend,Support Calls < 4.5,1346,105,0.999971
+Total Spend,Support Calls < 4.5,1346,106,0.999971
+Total Spend,Support Calls < 4.5,1346,107,0.999971
+Total Spend,Support Calls < 4.5,1346,108,0.999971
+Total Spend,Support Calls < 4.5,1346,109,0.999971
+Total Spend,Support Calls < 4.5,1346,110,0.999971
+Total Spend,Support Calls < 4.5,1346,111,0.999971
+Total Spend,Support Calls < 4.5,1346,112,0.999971
+Total Spend,Support Calls < 4.5,1346,113,0.999971
+Total Spend,Support Calls < 4.5,1346,114,0.999971
+Total Spend,Support Calls < 4.5,1346,115,0.999971
+Total Spend,Support Calls < 4.5,1346,116,0.999971
+Total Spend,Support Calls < 4.5,1346,117,0.999971
+Total Spend,Support Calls < 4.5,1346,118,0.999971
+Total Spend,Support Calls < 4.5,1346,119,0.999971
+Total Spend,Support Calls < 4.5,1346,120,0.999971
+Total Spend,Support Calls < 4.5,1346,121,0.999971
+Total Spend,Support Calls < 4.5,1346,122,0.999971
+Total Spend,Support Calls < 4.5,1346,123,0.999971
+Total Spend,Support Calls < 4.5,1346,124,0.999971
+Total Spend,Support Calls < 4.5,1346,125,0.999971
+Total Spend,Support Calls < 4.5,1346,126,0.999971
+Total Spend,Support Calls < 4.5,1346,127,0.999971
+Total Spend,Support Calls < 4.5,1346,128,0.999971
+Total Spend,Support Calls < 4.5,1346,129,0.999971
+Total Spend,Support Calls < 4.5,1346,130,0.999971
+Total Spend,Support Calls < 4.5,1346,131,0.999971
+Total Spend,Support Calls < 4.5,1346,132,0.999971
+Total Spend,Support Calls < 4.5,1346,133,0.999971
+Total Spend,Support Calls < 4.5,1346,134,0.999971
+Total Spend,Support Calls < 4.5,1346,135,0.999971
+Total Spend,Support Calls < 4.5,1346,136,0.999971
+Total Spend,Support Calls < 4.5,1346,137,0.999971
+Total Spend,Support Calls < 4.5,1346,138,0.999971
+Total Spend,Support Calls < 4.5,1346,139,0.999971
+Total Spend,Support Calls < 4.5,1346,140,0.999971
+Total Spend,Support Calls < 4.5,1346,141,0.999971
+Total Spend,Support Calls < 4.5,1346,142,0.999971
+Total Spend,Support Calls < 4.5,1346,143,0.999971
+Total Spend,Support Calls < 4.5,1346,144,0.999971
+Total Spend,Support Calls < 4.5,1346,145,0.999971
+Total Spend,Support Calls < 4.5,1346,146,0.999971
+Total Spend,Support Calls < 4.5,1346,147,0.999971
+Total Spend,Support Calls < 4.5,1346,148,0.999971
+Total Spend,Support Calls < 4.5,1346,149,0.999971
+Total Spend,Support Calls < 4.5,1346,150,0.999971
+Total Spend,Support Calls < 4.5,1346,151,0.999971
+Total Spend,Support Calls < 4.5,1346,152,0.999971
+Total Spend,Support Calls < 4.5,1346,153,0.999971
+Total Spend,Support Calls < 4.5,1346,154,0.999971
+Total Spend,Support Calls < 4.5,1346,155,0.999971
+Total Spend,Support Calls < 4.5,1346,156,0.999971
+Total Spend,Support Calls < 4.5,1346,157,0.999971
+Total Spend,Support Calls < 4.5,1346,158,0.999971
+Total Spend,Support Calls < 4.5,1346,159,0.999971
+Total Spend,Support Calls < 4.5,1346,160,0.999971
+Total Spend,Support Calls < 4.5,1346,161,0.999971
+Total Spend,Support Calls < 4.5,1346,162,0.999971
+Total Spend,Support Calls < 4.5,1346,163,0.999971
+Total Spend,Support Calls < 4.5,1346,164,0.999971
+Total Spend,Support Calls < 4.5,1346,165,0.999971
+Total Spend,Support Calls < 4.5,1346,166,0.999971
+Total Spend,Support Calls < 4.5,1346,167,0.999971
+Total Spend,Support Calls < 4.5,1346,168,0.999971
+Total Spend,Support Calls < 4.5,1346,169,0.999971
+Total Spend,Support Calls < 4.5,1346,170,0.999971
+Total Spend,Support Calls < 4.5,1346,171,0.999971
+Total Spend,Support Calls < 4.5,1346,172,0.999971
+Total Spend,Support Calls < 4.5,1346,173,0.999971
+Total Spend,Support Calls < 4.5,1346,174,0.999971
+Total Spend,Support Calls < 4.5,1346,175,0.999971
+Total Spend,Support Calls < 4.5,1346,176,0.999971
+Total Spend,Support Calls < 4.5,1346,177,0.999971
+Total Spend,Support Calls < 4.5,1346,178,0.999971
+Total Spend,Support Calls < 4.5,1346,179,0.999971
+Total Spend,Support Calls < 4.5,1346,180,0.999971
+Total Spend,Support Calls < 4.5,1346,181,0.999971
+Total Spend,Support Calls < 4.5,1346,182,0.999971
+Total Spend,Support Calls < 4.5,1346,183,0.999971
+Total Spend,Support Calls < 4.5,1346,184,0.999971
+Total Spend,Support Calls < 4.5,1346,185,0.999971
+Total Spend,Support Calls < 4.5,1346,186,0.999971
+Total Spend,Support Calls < 4.5,1346,187,0.999971
+Total Spend,Support Calls < 4.5,1346,188,0.999971
+Total Spend,Support Calls < 4.5,1346,189,0.999971
+Total Spend,Support Calls < 4.5,1346,190,0.999971
+Total Spend,Support Calls < 4.5,1346,191,0.999971
+Total Spend,Support Calls < 4.5,1346,192,0.999971
+Total Spend,Support Calls < 4.5,1346,193,0.999971
+Total Spend,Support Calls < 4.5,1346,194,0.999971
+Total Spend,Support Calls < 4.5,1346,195,0.999971
+Total Spend,Support Calls < 4.5,1346,196,0.999971
+Total Spend,Support Calls < 4.5,1346,197,0.999971
+Total Spend,Support Calls < 4.5,1346,198,0.999971
+Total Spend,Support Calls < 4.5,1346,199,0.999971
+Total Spend,Support Calls < 4.5,1346,200,0.999971
+Total Spend,Support Calls < 4.5,1346,201,0.999971
+Total Spend,Support Calls < 4.5,1346,202,0.999971
+Total Spend,Support Calls < 4.5,1346,203,0.999971
+Total Spend,Support Calls < 4.5,1346,204,0.999971
+Total Spend,Support Calls < 4.5,1346,205,0.999971
+Total Spend,Support Calls < 4.5,1346,206,0.999971
+Total Spend,Support Calls < 4.5,1346,207,0.999971
+Total Spend,Support Calls < 4.5,1346,208,0.999971
+Total Spend,Support Calls < 4.5,1346,209,0.999971
+Total Spend,Support Calls < 4.5,1346,210,0.999971
+Total Spend,Support Calls < 4.5,1346,211,0.999971
+Total Spend,Support Calls < 4.5,1346,212,0.999971
+Total Spend,Support Calls < 4.5,1346,213,0.999971
+Total Spend,Support Calls < 4.5,1346,214,0.999971
+Total Spend,Support Calls < 4.5,1346,215,0.999971
+Total Spend,Support Calls < 4.5,1346,216,0.999971
+Total Spend,Support Calls < 4.5,1346,217,0.999971
+Total Spend,Support Calls < 4.5,1346,218,0.999971
+Total Spend,Support Calls < 4.5,1346,219,0.999971
+Total Spend,Support Calls < 4.5,1346,220,0.999971
+Total Spend,Support Calls < 4.5,1346,221,0.999971
+Total Spend,Support Calls < 4.5,1346,222,0.999971
+Total Spend,Support Calls < 4.5,1346,223,0.999971
+Total Spend,Support Calls < 4.5,1346,224,0.999971
+Total Spend,Support Calls < 4.5,1346,225,0.999971
+Total Spend,Support Calls < 4.5,1346,226,0.999971
+Total Spend,Support Calls < 4.5,1346,227,0.999971
+Total Spend,Support Calls < 4.5,1346,228,0.999971
+Total Spend,Support Calls < 4.5,1346,229,0.999971
+Total Spend,Support Calls < 4.5,1346,230,0.999971
+Total Spend,Support Calls < 4.5,1346,231,0.999971
+Total Spend,Support Calls < 4.5,1346,232,0.999971
+Total Spend,Support Calls < 4.5,1346,233,0.999971
+Total Spend,Support Calls < 4.5,1346,234,0.999971
+Total Spend,Support Calls < 4.5,1346,235,0.999971
+Total Spend,Support Calls < 4.5,1346,236,0.999971
+Total Spend,Support Calls < 4.5,1346,237,0.999971
+Total Spend,Support Calls < 4.5,1346,238,0.999971
+Total Spend,Support Calls < 4.5,1346,239,0.999971
+Total Spend,Support Calls < 4.5,1346,240,0.999971
+Total Spend,Support Calls < 4.5,1346,241,0.999971
+Total Spend,Support Calls < 4.5,1346,242,0.999971
+Total Spend,Support Calls < 4.5,1346,243,0.999971
+Total Spend,Support Calls < 4.5,1346,244,0.999971
+Total Spend,Support Calls < 4.5,1346,245,0.999971
+Total Spend,Support Calls < 4.5,1346,246,0.999971
+Total Spend,Support Calls < 4.5,1346,247,0.999971
+Total Spend,Support Calls < 4.5,1346,248,0.999971
+Total Spend,Support Calls < 4.5,1346,249,0.999971
+Total Spend,Support Calls < 4.5,1346,250,0.999971
+Total Spend,Support Calls < 4.5,1346,251,0.999971
+Total Spend,Support Calls < 4.5,1346,252,0.999971
+Total Spend,Support Calls < 4.5,1346,253,0.999971
+Total Spend,Support Calls < 4.5,1346,254,0.999971
+Total Spend,Support Calls < 4.5,1346,255,0.999971
+Total Spend,Support Calls < 4.5,1346,256,0.999971
+Total Spend,Support Calls < 4.5,1346,257,0.999971
+Total Spend,Support Calls < 4.5,1346,258,0.999971
+Total Spend,Support Calls < 4.5,1346,259,0.999971
+Total Spend,Support Calls < 4.5,1346,260,0.999971
+Total Spend,Support Calls < 4.5,1346,261,0.999971
+Total Spend,Support Calls < 4.5,1346,262,0.999971
+Total Spend,Support Calls < 4.5,1346,263,0.999971
+Total Spend,Support Calls < 4.5,1346,264,0.999971
+Total Spend,Support Calls < 4.5,1346,265,0.999971
+Total Spend,Support Calls < 4.5,1346,266,0.999971
+Total Spend,Support Calls < 4.5,1346,267,0.999971
+Total Spend,Support Calls < 4.5,1346,268,0.999971
+Total Spend,Support Calls < 4.5,1346,269,0.999971
+Total Spend,Support Calls < 4.5,1346,270,0.999971
+Total Spend,Support Calls < 4.5,1346,271,0.999971
+Total Spend,Support Calls < 4.5,1346,272,0.999971
+Total Spend,Support Calls < 4.5,1346,273,0.999971
+Total Spend,Support Calls < 4.5,1346,274,0.999971
+Total Spend,Support Calls < 4.5,1346,275,0.999971
+Total Spend,Support Calls < 4.5,1346,276,0.999971
+Total Spend,Support Calls < 4.5,1346,277,0.999971
+Total Spend,Support Calls < 4.5,1346,278,0.999971
+Total Spend,Support Calls < 4.5,1346,279,0.999971
+Total Spend,Support Calls < 4.5,1346,280,0.999971
+Total Spend,Support Calls < 4.5,1346,281,0.999971
+Total Spend,Support Calls < 4.5,1346,282,0.999971
+Total Spend,Support Calls < 4.5,1346,283,0.999971
+Total Spend,Support Calls < 4.5,1346,284,0.999971
+Total Spend,Support Calls < 4.5,1346,285,0.999971
+Total Spend,Support Calls < 4.5,1346,286,0.999971
+Total Spend,Support Calls < 4.5,1346,287,0.999971
+Total Spend,Support Calls < 4.5,1346,288,0.999971
+Total Spend,Support Calls < 4.5,1346,289,0.999971
+Total Spend,Support Calls < 4.5,1346,290,0.999971
+Total Spend,Support Calls < 4.5,1346,291,0.999971
+Total Spend,Support Calls < 4.5,1346,292,0.999971
+Total Spend,Support Calls < 4.5,1346,293,0.999971
+Total Spend,Support Calls < 4.5,1346,294,0.999971
+Total Spend,Support Calls < 4.5,1346,295,0.999971
+Total Spend,Support Calls < 4.5,1346,296,0.999971
+Total Spend,Support Calls < 4.5,1346,297,0.999971
+Total Spend,Support Calls < 4.5,1346,298,0.999971
+Total Spend,Support Calls < 4.5,1346,299,0.999971
+Total Spend,Support Calls < 4.5,1346,300,0.999971
+Total Spend,Support Calls < 4.5,1346,301,0.999971
+Total Spend,Support Calls < 4.5,1346,302,0.999971
+Total Spend,Support Calls < 4.5,1346,303,0.999971
+Total Spend,Support Calls < 4.5,1346,304,0.999971
+Total Spend,Support Calls < 4.5,1346,305,0.999971
+Total Spend,Support Calls < 4.5,1346,306,0.999971
+Total Spend,Support Calls < 4.5,1346,307,0.999971
+Total Spend,Support Calls < 4.5,1346,308,0.999971
+Total Spend,Support Calls < 4.5,1346,309,0.999971
+Total Spend,Support Calls < 4.5,1346,310,0.999971
+Total Spend,Support Calls < 4.5,1346,311,0.999971
+Total Spend,Support Calls < 4.5,1346,312,0.999971
+Total Spend,Support Calls < 4.5,1346,313,0.999971
+Total Spend,Support Calls < 4.5,1346,314,0.999971
+Total Spend,Support Calls < 4.5,1346,315,0.999971
+Total Spend,Support Calls < 4.5,1346,316,0.999971
+Total Spend,Support Calls < 4.5,1346,317,0.999971
+Total Spend,Support Calls < 4.5,1346,318,0.999971
+Total Spend,Support Calls < 4.5,1346,319,0.999971
+Total Spend,Support Calls < 4.5,1346,320,0.999971
+Total Spend,Support Calls < 4.5,1346,321,0.999971
+Total Spend,Support Calls < 4.5,1346,322,0.999971
+Total Spend,Support Calls < 4.5,1346,323,0.999971
+Total Spend,Support Calls < 4.5,1346,324,0.999971
+Total Spend,Support Calls < 4.5,1346,325,0.999971
+Total Spend,Support Calls < 4.5,1346,326,0.999971
+Total Spend,Support Calls < 4.5,1346,327,0.999971
+Total Spend,Support Calls < 4.5,1346,328,0.999971
+Total Spend,Support Calls < 4.5,1346,329,0.999971
+Total Spend,Support Calls < 4.5,1346,330,0.999971
+Total Spend,Support Calls < 4.5,1346,331,0.999971
+Total Spend,Support Calls < 4.5,1346,332,0.999971
+Total Spend,Support Calls < 4.5,1346,333,0.999971
+Total Spend,Support Calls < 4.5,1346,334,0.999971
+Total Spend,Support Calls < 4.5,1346,335,0.999971
+Total Spend,Support Calls < 4.5,1346,336,0.999971
+Total Spend,Support Calls < 4.5,1346,337,0.999971
+Total Spend,Support Calls < 4.5,1346,338,0.999971
+Total Spend,Support Calls < 4.5,1346,339,0.999971
+Total Spend,Support Calls < 4.5,1346,340,0.999971
+Total Spend,Support Calls < 4.5,1346,341,0.999971
+Total Spend,Support Calls < 4.5,1346,342,0.999971
+Total Spend,Support Calls < 4.5,1346,343,0.999971
+Total Spend,Support Calls < 4.5,1346,344,0.999971
+Total Spend,Support Calls < 4.5,1346,345,0.999971
+Total Spend,Support Calls < 4.5,1346,346,0.999971
+Total Spend,Support Calls < 4.5,1346,347,0.999971
+Total Spend,Support Calls < 4.5,1346,348,0.999971
+Total Spend,Support Calls < 4.5,1346,349,0.999971
+Total Spend,Support Calls < 4.5,1346,350,0.999971
+Total Spend,Support Calls < 4.5,1346,351,0.999971
+Total Spend,Support Calls < 4.5,1346,352,0.999971
+Total Spend,Support Calls < 4.5,1346,353,0.999971
+Total Spend,Support Calls < 4.5,1346,354,0.999971
+Total Spend,Support Calls < 4.5,1346,355,0.999971
+Total Spend,Support Calls < 4.5,1346,356,0.999971
+Total Spend,Support Calls < 4.5,1346,357,0.999971
+Total Spend,Support Calls < 4.5,1346,358,0.999971
+Total Spend,Support Calls < 4.5,1346,359,0.999971
+Total Spend,Support Calls < 4.5,1346,360,0.999971
+Total Spend,Support Calls < 4.5,1346,361,0.999971
+Total Spend,Support Calls < 4.5,1346,362,0.999971
+Total Spend,Support Calls < 4.5,1346,363,0.999971
+Total Spend,Support Calls < 4.5,1346,364,0.999971
+Total Spend,Support Calls < 4.5,1346,365,0.999971
+Total Spend,Support Calls < 4.5,1346,366,0.999971
+Total Spend,Support Calls < 4.5,1346,367,0.999971
+Total Spend,Support Calls < 4.5,1346,368,0.999971
+Total Spend,Support Calls < 4.5,1346,369,0.999971
+Total Spend,Support Calls < 4.5,1346,370,0.999971
+Total Spend,Support Calls < 4.5,1346,371,0.999971
+Total Spend,Support Calls < 4.5,1346,372,0.999971
+Total Spend,Support Calls < 4.5,1346,373,0.999971
+Total Spend,Support Calls < 4.5,1346,374,0.999971
+Total Spend,Support Calls < 4.5,1346,375,0.999971
+Total Spend,Support Calls < 4.5,1346,376,0.999971
+Total Spend,Support Calls < 4.5,1346,377,0.999971
+Total Spend,Support Calls < 4.5,1346,378,0.999971
+Total Spend,Support Calls < 4.5,1346,379,0.999971
+Total Spend,Support Calls < 4.5,1346,380,0.999971
+Total Spend,Support Calls < 4.5,1346,381,0.999971
+Total Spend,Support Calls < 4.5,1346,382,0.999971
+Total Spend,Support Calls < 4.5,1346,383,0.999971
+Total Spend,Support Calls < 4.5,1346,384,0.999971
+Total Spend,Support Calls < 4.5,1346,385,0.999971
+Total Spend,Support Calls < 4.5,1346,386,0.999971
+Total Spend,Support Calls < 4.5,1346,387,0.999971
+Total Spend,Support Calls < 4.5,1346,388,0.999971
+Total Spend,Support Calls < 4.5,1346,389,0.999971
+Total Spend,Support Calls < 4.5,1346,390,0.999971
+Total Spend,Support Calls < 4.5,1346,391,0.999971
+Total Spend,Support Calls < 4.5,1346,392,0.999971
+Total Spend,Support Calls < 4.5,1346,393,0.999971
+Total Spend,Support Calls < 4.5,1346,394,0.999971
+Total Spend,Support Calls < 4.5,1346,395,0.999971
+Total Spend,Support Calls < 4.5,1346,396,0.999971
+Total Spend,Support Calls < 4.5,1346,397,0.999971
+Total Spend,Support Calls < 4.5,1346,398,0.999971
+Total Spend,Support Calls < 4.5,1346,399,0.999971
+Total Spend,Support Calls < 4.5,1346,400,0.999971
+Total Spend,Support Calls < 4.5,1346,401,0.999971
+Total Spend,Support Calls < 4.5,1346,402,0.999971
+Total Spend,Support Calls < 4.5,1346,403,0.999971
+Total Spend,Support Calls < 4.5,1346,404,0.999971
+Total Spend,Support Calls < 4.5,1346,405,0.999971
+Total Spend,Support Calls < 4.5,1346,406,0.999971
+Total Spend,Support Calls < 4.5,1346,407,0.999971
+Total Spend,Support Calls < 4.5,1346,408,0.999971
+Total Spend,Support Calls < 4.5,1346,409,0.999971
+Total Spend,Support Calls < 4.5,1346,410,0.999971
+Total Spend,Support Calls < 4.5,1346,411,0.999971
+Total Spend,Support Calls < 4.5,1346,412,0.999971
+Total Spend,Support Calls < 4.5,1346,413,0.999971
+Total Spend,Support Calls < 4.5,1346,414,0.999971
+Total Spend,Support Calls < 4.5,1346,415,0.999971
+Total Spend,Support Calls < 4.5,1346,416,0.999971
+Total Spend,Support Calls < 4.5,1346,417,0.999971
+Total Spend,Support Calls < 4.5,1346,418,0.999971
+Total Spend,Support Calls < 4.5,1346,419,0.999971
+Total Spend,Support Calls < 4.5,1346,420,0.999971
+Total Spend,Support Calls < 4.5,1346,421,0.999971
+Total Spend,Support Calls < 4.5,1346,422,0.999971
+Total Spend,Support Calls < 4.5,1346,423,0.999971
+Total Spend,Support Calls < 4.5,1346,424,0.999971
+Total Spend,Support Calls < 4.5,1346,425,0.999971
+Total Spend,Support Calls < 4.5,1346,426,0.999971
+Total Spend,Support Calls < 4.5,1346,427,0.999971
+Total Spend,Support Calls < 4.5,1346,428,0.999971
+Total Spend,Support Calls < 4.5,1346,429,0.999971
+Total Spend,Support Calls < 4.5,1346,430,0.999971
+Total Spend,Support Calls < 4.5,1346,431,0.999971
+Total Spend,Support Calls < 4.5,1346,432,0.999971
+Total Spend,Support Calls < 4.5,1346,433,0.999971
+Total Spend,Support Calls < 4.5,1346,434,0.999971
+Total Spend,Support Calls < 4.5,1346,435,0.999971
+Total Spend,Support Calls < 4.5,1346,436,0.999971
+Total Spend,Support Calls < 4.5,1346,437,0.999971
+Total Spend,Support Calls < 4.5,1346,438,0.999971
+Total Spend,Support Calls < 4.5,1346,439,0.999971
+Total Spend,Support Calls < 4.5,1346,440,0.999971
+Total Spend,Support Calls < 4.5,1346,441,0.999971
+Total Spend,Support Calls < 4.5,1346,442,0.999971
+Total Spend,Support Calls < 4.5,1346,443,0.999971
+Total Spend,Support Calls < 4.5,1346,444,0.999971
+Total Spend,Support Calls < 4.5,1346,445,0.999971
+Total Spend,Support Calls < 4.5,1346,446,0.999971
+Total Spend,Support Calls < 4.5,1346,447,0.999967
+Total Spend,Support Calls < 4.5,1346,448,0.999962
+Total Spend,Support Calls < 4.5,1346,449,0.999962
+Total Spend,Support Calls < 4.5,1346,450,0.999962
+Total Spend,Support Calls < 4.5,1346,451,0.999962
+Total Spend,Support Calls < 4.5,1346,452,0.999962
+Total Spend,Support Calls < 4.5,1346,453,0.999962
+Total Spend,Support Calls < 4.5,1346,454,0.999962
+Total Spend,Support Calls < 4.5,1346,455,0.999962
+Total Spend,Support Calls < 4.5,1346,456,0.999962
+Total Spend,Support Calls < 4.5,1346,457,0.999956
+Total Spend,Support Calls < 4.5,1346,458,0.999956
+Total Spend,Support Calls < 4.5,1346,459,0.999956
+Total Spend,Support Calls < 4.5,1346,460,0.999956
+Total Spend,Support Calls < 4.5,1346,461,0.999956
+Total Spend,Support Calls < 4.5,1346,462,0.999956
+Total Spend,Support Calls < 4.5,1346,463,0.999949
+Total Spend,Support Calls < 4.5,1346,464,0.999949
+Total Spend,Support Calls < 4.5,1346,465,0.999949
+Total Spend,Support Calls < 4.5,1346,466,0.999949
+Total Spend,Support Calls < 4.5,1346,467,0.999945
+Total Spend,Support Calls < 4.5,1346,468,0.999943
+Total Spend,Support Calls < 4.5,1346,469,0.999943
+Total Spend,Support Calls < 4.5,1346,470,0.999932
+Total Spend,Support Calls < 4.5,1346,471,0.999932
+Total Spend,Support Calls < 4.5,1346,472,0.999927
+Total Spend,Support Calls < 4.5,1346,473,0.999911
+Total Spend,Support Calls < 4.5,1346,474,0.999911
+Total Spend,Support Calls < 4.5,1346,475,0.999911
+Total Spend,Support Calls < 4.5,1346,476,0.999911
+Total Spend,Support Calls < 4.5,1346,477,0.999894
+Total Spend,Support Calls < 4.5,1346,478,0.999875
+Total Spend,Support Calls < 4.5,1346,479,0.999871
+Total Spend,Support Calls < 4.5,1346,480,0.999871
+Total Spend,Support Calls < 4.5,1346,481,0.999864
+Total Spend,Support Calls < 4.5,1346,482,0.999838
+Total Spend,Support Calls < 4.5,1346,483,0.999838
+Total Spend,Support Calls < 4.5,1346,484,0.999830
+Total Spend,Support Calls < 4.5,1346,485,0.999830
+Total Spend,Support Calls < 4.5,1346,486,0.999812
+Total Spend,Support Calls < 4.5,1346,487,0.999804
+Total Spend,Support Calls < 4.5,1346,488,0.999790
+Total Spend,Support Calls < 4.5,1346,489,0.999790
+Total Spend,Support Calls < 4.5,1346,490,0.999790
+Total Spend,Support Calls < 4.5,1346,491,0.999786
+Total Spend,Support Calls < 4.5,1346,492,0.999757
+Total Spend,Support Calls < 4.5,1346,493,0.999755
+Total Spend,Support Calls < 4.5,1346,494,0.999722
+Total Spend,Support Calls < 4.5,1346,495,0.999700
+Total Spend,Support Calls < 4.5,1346,496,0.999630
+Total Spend,Support Calls < 4.5,1346,497,0.999464
+Total Spend,Support Calls < 4.5,1346,498,0.999306
+Total Spend,Support Calls < 4.5,1346,499,0.998889
+Total Spend,Support Calls < 4.5,1346,500,0.958277
+Total Spend,Support Calls < 4.5,1346,501,0.335858
+Total Spend,Support Calls < 4.5,1346,502,0.334516
+Total Spend,Support Calls < 4.5,1346,503,0.334211
+Total Spend,Support Calls < 4.5,1346,504,0.334440
+Total Spend,Support Calls < 4.5,1346,505,0.333846
+Total Spend,Support Calls < 4.5,1346,506,0.334902
+Total Spend,Support Calls < 4.5,1346,507,0.333977
+Total Spend,Support Calls < 4.5,1346,508,0.333980
+Total Spend,Support Calls < 4.5,1346,509,0.333911
+Total Spend,Support Calls < 4.5,1346,510,0.333542
+Total Spend,Support Calls < 4.5,1346,511,0.333488
+Total Spend,Support Calls < 4.5,1346,512,0.333643
+Total Spend,Support Calls < 4.5,1346,513,0.333427
+Total Spend,Support Calls < 4.5,1346,514,0.333513
+Total Spend,Support Calls < 4.5,1346,515,0.333592
+Total Spend,Support Calls < 4.5,1346,516,0.333435
+Total Spend,Support Calls < 4.5,1346,517,0.333337
+Total Spend,Support Calls < 4.5,1346,518,0.333429
+Total Spend,Support Calls < 4.5,1346,519,0.333441
+Total Spend,Support Calls < 4.5,1346,520,0.333341
+Total Spend,Support Calls < 4.5,1346,521,0.334143
+Total Spend,Support Calls < 4.5,1346,522,0.333401
+Total Spend,Support Calls < 4.5,1346,523,0.333376
+Total Spend,Support Calls < 4.5,1346,524,0.333415
+Total Spend,Support Calls < 4.5,1346,525,0.333468
+Total Spend,Support Calls < 4.5,1346,526,0.333529
+Total Spend,Support Calls < 4.5,1346,527,0.333951
+Total Spend,Support Calls < 4.5,1346,528,0.333537
+Total Spend,Support Calls < 4.5,1346,529,0.333454
+Total Spend,Support Calls < 4.5,1346,530,0.333506
+Total Spend,Support Calls < 4.5,1346,531,0.333527
+Total Spend,Support Calls < 4.5,1346,532,0.333460
+Total Spend,Support Calls < 4.5,1346,533,0.333340
+Total Spend,Support Calls < 4.5,1346,534,0.333520
+Total Spend,Support Calls < 4.5,1346,535,0.333360
+Total Spend,Support Calls < 4.5,1346,536,0.333358
+Total Spend,Support Calls < 4.5,1346,537,0.333286
+Total Spend,Support Calls < 4.5,1346,538,0.333293
+Total Spend,Support Calls < 4.5,1346,539,0.334190
+Total Spend,Support Calls < 4.5,1346,540,0.333312
+Total Spend,Support Calls < 4.5,1346,541,0.333322
+Total Spend,Support Calls < 4.5,1346,542,0.333284
+Total Spend,Support Calls < 4.5,1346,543,0.333272
+Total Spend,Support Calls < 4.5,1346,544,0.333267
+Total Spend,Support Calls < 4.5,1346,545,0.333286
+Total Spend,Support Calls < 4.5,1346,546,0.333299
+Total Spend,Support Calls < 4.5,1346,547,0.333341
+Total Spend,Support Calls < 4.5,1346,548,0.333350
+Total Spend,Support Calls < 4.5,1346,549,0.333354
+Total Spend,Support Calls < 4.5,1346,550,0.333537
+Total Spend,Support Calls < 4.5,1346,551,0.333689
+Total Spend,Support Calls < 4.5,1346,552,0.333403
+Total Spend,Support Calls < 4.5,1346,553,0.333275
+Total Spend,Support Calls < 4.5,1346,554,0.333434
+Total Spend,Support Calls < 4.5,1346,555,0.333313
+Total Spend,Support Calls < 4.5,1346,556,0.333277
+Total Spend,Support Calls < 4.5,1346,557,0.333315
+Total Spend,Support Calls < 4.5,1346,558,0.333364
+Total Spend,Support Calls < 4.5,1346,559,0.333283
+Total Spend,Support Calls < 4.5,1346,560,0.333296
+Total Spend,Support Calls < 4.5,1346,561,0.333285
+Total Spend,Support Calls < 4.5,1346,562,0.333266
+Total Spend,Support Calls < 4.5,1346,563,0.333262
+Total Spend,Support Calls < 4.5,1346,564,0.333257
+Total Spend,Support Calls < 4.5,1346,565,0.333263
+Total Spend,Support Calls < 4.5,1346,566,0.333256
+Total Spend,Support Calls < 4.5,1346,567,0.333235
+Total Spend,Support Calls < 4.5,1346,568,0.333234
+Total Spend,Support Calls < 4.5,1346,569,0.333261
+Total Spend,Support Calls < 4.5,1346,570,0.333241
+Total Spend,Support Calls < 4.5,1346,571,0.333378
+Total Spend,Support Calls < 4.5,1346,572,0.333237
+Total Spend,Support Calls < 4.5,1346,573,0.333433
+Total Spend,Support Calls < 4.5,1346,574,0.333299
+Total Spend,Support Calls < 4.5,1346,575,0.333307
+Total Spend,Support Calls < 4.5,1346,576,0.333293
+Total Spend,Support Calls < 4.5,1346,577,0.333278
+Total Spend,Support Calls < 4.5,1346,578,0.333309
+Total Spend,Support Calls < 4.5,1346,579,0.333299
+Total Spend,Support Calls < 4.5,1346,580,0.333505
+Total Spend,Support Calls < 4.5,1346,581,0.333257
+Total Spend,Support Calls < 4.5,1346,582,0.333257
+Total Spend,Support Calls < 4.5,1346,583,0.333244
+Total Spend,Support Calls < 4.5,1346,584,0.333249
+Total Spend,Support Calls < 4.5,1346,585,0.333242
+Total Spend,Support Calls < 4.5,1346,586,0.333266
+Total Spend,Support Calls < 4.5,1346,587,0.333255
+Total Spend,Support Calls < 4.5,1346,588,0.333246
+Total Spend,Support Calls < 4.5,1346,589,0.333234
+Total Spend,Support Calls < 4.5,1346,590,0.333240
+Total Spend,Support Calls < 4.5,1346,591,0.333236
+Total Spend,Support Calls < 4.5,1346,592,0.333233
+Total Spend,Support Calls < 4.5,1346,593,0.333233
+Total Spend,Support Calls < 4.5,1346,594,0.333265
+Total Spend,Support Calls < 4.5,1346,595,0.333289
+Total Spend,Support Calls < 4.5,1346,596,0.333360
+Total Spend,Support Calls < 4.5,1346,597,0.333242
+Total Spend,Support Calls < 4.5,1346,598,0.333249
+Total Spend,Support Calls < 4.5,1346,599,0.333246
+Total Spend,Support Calls < 4.5,1346,600,0.333334
+Total Spend,Support Calls < 4.5,1346,601,0.333290
+Total Spend,Support Calls < 4.5,1346,602,0.333241
+Total Spend,Support Calls < 4.5,1346,603,0.333246
+Total Spend,Support Calls < 4.5,1346,604,0.333231
+Total Spend,Support Calls < 4.5,1346,605,0.333240
+Total Spend,Support Calls < 4.5,1346,606,0.333257
+Total Spend,Support Calls < 4.5,1346,607,0.333233
+Total Spend,Support Calls < 4.5,1346,608,0.333302
+Total Spend,Support Calls < 4.5,1346,609,0.333217
+Total Spend,Support Calls < 4.5,1346,610,0.333222
+Total Spend,Support Calls < 4.5,1346,611,0.333234
+Total Spend,Support Calls < 4.5,1346,612,0.333254
+Total Spend,Support Calls < 4.5,1346,613,0.333253
+Total Spend,Support Calls < 4.5,1346,614,0.333254
+Total Spend,Support Calls < 4.5,1346,615,0.333318
+Total Spend,Support Calls < 4.5,1346,616,0.333267
+Total Spend,Support Calls < 4.5,1346,617,0.333226
+Total Spend,Support Calls < 4.5,1346,618,0.333240
+Total Spend,Support Calls < 4.5,1346,619,0.333296
+Total Spend,Support Calls < 4.5,1346,620,0.333244
+Total Spend,Support Calls < 4.5,1346,621,0.333235
+Total Spend,Support Calls < 4.5,1346,622,0.333320
+Total Spend,Support Calls < 4.5,1346,623,0.333264
+Total Spend,Support Calls < 4.5,1346,624,0.333283
+Total Spend,Support Calls < 4.5,1346,625,0.333254
+Total Spend,Support Calls < 4.5,1346,626,0.333264
+Total Spend,Support Calls < 4.5,1346,627,0.333241
+Total Spend,Support Calls < 4.5,1346,628,0.333276
+Total Spend,Support Calls < 4.5,1346,629,0.333276
+Total Spend,Support Calls < 4.5,1346,630,0.333267
+Total Spend,Support Calls < 4.5,1346,631,0.333454
+Total Spend,Support Calls < 4.5,1346,632,0.333310
+Total Spend,Support Calls < 4.5,1346,633,0.333259
+Total Spend,Support Calls < 4.5,1346,634,0.333326
+Total Spend,Support Calls < 4.5,1346,635,0.333269
+Total Spend,Support Calls < 4.5,1346,636,0.333231
+Total Spend,Support Calls < 4.5,1346,637,0.333255
+Total Spend,Support Calls < 4.5,1346,638,0.333255
+Total Spend,Support Calls < 4.5,1346,639,0.333275
+Total Spend,Support Calls < 4.5,1346,640,0.333288
+Total Spend,Support Calls < 4.5,1346,641,0.333263
+Total Spend,Support Calls < 4.5,1346,642,0.333296
+Total Spend,Support Calls < 4.5,1346,643,0.333237
+Total Spend,Support Calls < 4.5,1346,644,0.333219
+Total Spend,Support Calls < 4.5,1346,645,0.333254
+Total Spend,Support Calls < 4.5,1346,646,0.333226
+Total Spend,Support Calls < 4.5,1346,647,0.333271
+Total Spend,Support Calls < 4.5,1346,648,0.333228
+Total Spend,Support Calls < 4.5,1346,649,0.333292
+Total Spend,Support Calls < 4.5,1346,650,0.333243
+Total Spend,Support Calls < 4.5,1346,651,0.333278
+Total Spend,Support Calls < 4.5,1346,652,0.333225
+Total Spend,Support Calls < 4.5,1346,653,0.333225
+Total Spend,Support Calls < 4.5,1346,654,0.333220
+Total Spend,Support Calls < 4.5,1346,655,0.333222
+Total Spend,Support Calls < 4.5,1346,656,0.333226
+Total Spend,Support Calls < 4.5,1346,657,0.333225
+Total Spend,Support Calls < 4.5,1346,658,0.333334
+Total Spend,Support Calls < 4.5,1346,659,0.333222
+Total Spend,Support Calls < 4.5,1346,660,0.333230
+Total Spend,Support Calls < 4.5,1346,661,0.333229
+Total Spend,Support Calls < 4.5,1346,662,0.333227
+Total Spend,Support Calls < 4.5,1346,663,0.333356
+Total Spend,Support Calls < 4.5,1346,664,0.333251
+Total Spend,Support Calls < 4.5,1346,665,0.333225
+Total Spend,Support Calls < 4.5,1346,666,0.333236
+Total Spend,Support Calls < 4.5,1346,667,0.333245
+Total Spend,Support Calls < 4.5,1346,668,0.333252
+Total Spend,Support Calls < 4.5,1346,669,0.333313
+Total Spend,Support Calls < 4.5,1346,670,0.333204
+Total Spend,Support Calls < 4.5,1346,671,0.333216
+Total Spend,Support Calls < 4.5,1346,672,0.333214
+Total Spend,Support Calls < 4.5,1346,673,0.333236
+Total Spend,Support Calls < 4.5,1346,674,0.333219
+Total Spend,Support Calls < 4.5,1346,675,0.333275
+Total Spend,Support Calls < 4.5,1346,676,0.333292
+Total Spend,Support Calls < 4.5,1346,677,0.333222
+Total Spend,Support Calls < 4.5,1346,678,0.333221
+Total Spend,Support Calls < 4.5,1346,679,0.333220
+Total Spend,Support Calls < 4.5,1346,680,0.333233
+Total Spend,Support Calls < 4.5,1346,681,0.333254
+Total Spend,Support Calls < 4.5,1346,682,0.333248
+Total Spend,Support Calls < 4.5,1346,683,0.333254
+Total Spend,Support Calls < 4.5,1346,684,0.333254
+Total Spend,Support Calls < 4.5,1346,685,0.333227
+Total Spend,Support Calls < 4.5,1346,686,0.333235
+Total Spend,Support Calls < 4.5,1346,687,0.333210
+Total Spend,Support Calls < 4.5,1346,688,0.333205
+Total Spend,Support Calls < 4.5,1346,689,0.333209
+Total Spend,Support Calls < 4.5,1346,690,0.333215
+Total Spend,Support Calls < 4.5,1346,691,0.333215
+Total Spend,Support Calls < 4.5,1346,692,0.333208
+Total Spend,Support Calls < 4.5,1346,693,0.333215
+Total Spend,Support Calls < 4.5,1346,694,0.333215
+Total Spend,Support Calls < 4.5,1346,695,0.333240
+Total Spend,Support Calls < 4.5,1346,696,0.333249
+Total Spend,Support Calls < 4.5,1346,697,0.333209
+Total Spend,Support Calls < 4.5,1346,698,0.333203
+Total Spend,Support Calls < 4.5,1346,699,0.333208
+Total Spend,Support Calls < 4.5,1346,700,0.333235
+Total Spend,Support Calls < 4.5,1346,701,0.333289
+Total Spend,Support Calls < 4.5,1346,702,0.333252
+Total Spend,Support Calls < 4.5,1346,703,0.333247
+Total Spend,Support Calls < 4.5,1346,704,0.333252
+Total Spend,Support Calls < 4.5,1346,705,0.333243
+Total Spend,Support Calls < 4.5,1346,706,0.333225
+Total Spend,Support Calls < 4.5,1346,707,0.333213
+Total Spend,Support Calls < 4.5,1346,708,0.333209
+Total Spend,Support Calls < 4.5,1346,709,0.333214
+Total Spend,Support Calls < 4.5,1346,710,0.333293
+Total Spend,Support Calls < 4.5,1346,711,0.333205
+Total Spend,Support Calls < 4.5,1346,712,0.333222
+Total Spend,Support Calls < 4.5,1346,713,0.333242
+Total Spend,Support Calls < 4.5,1346,714,0.333211
+Total Spend,Support Calls < 4.5,1346,715,0.333214
+Total Spend,Support Calls < 4.5,1346,716,0.333186
+Total Spend,Support Calls < 4.5,1346,717,0.333184
+Total Spend,Support Calls < 4.5,1346,718,0.333184
+Total Spend,Support Calls < 4.5,1346,719,0.333188
+Total Spend,Support Calls < 4.5,1346,720,0.333190
+Total Spend,Support Calls < 4.5,1346,721,0.333190
+Total Spend,Support Calls < 4.5,1346,722,0.333200
+Total Spend,Support Calls < 4.5,1346,723,0.333200
+Total Spend,Support Calls < 4.5,1346,724,0.333206
+Total Spend,Support Calls < 4.5,1346,725,0.333210
+Total Spend,Support Calls < 4.5,1346,726,0.333243
+Total Spend,Support Calls < 4.5,1346,727,0.333230
+Total Spend,Support Calls < 4.5,1346,728,0.333248
+Total Spend,Support Calls < 4.5,1346,729,0.333187
+Total Spend,Support Calls < 4.5,1346,730,0.333191
+Total Spend,Support Calls < 4.5,1346,731,0.333186
+Total Spend,Support Calls < 4.5,1346,732,0.333188
+Total Spend,Support Calls < 4.5,1346,733,0.333188
+Total Spend,Support Calls < 4.5,1346,734,0.333194
+Total Spend,Support Calls < 4.5,1346,735,0.333232
+Total Spend,Support Calls < 4.5,1346,736,0.333281
+Total Spend,Support Calls < 4.5,1346,737,0.333223
+Total Spend,Support Calls < 4.5,1346,738,0.333270
+Total Spend,Support Calls < 4.5,1346,739,0.333218
+Total Spend,Support Calls < 4.5,1346,740,0.333217
+Total Spend,Support Calls < 4.5,1346,741,0.333223
+Total Spend,Support Calls < 4.5,1346,742,0.333197
+Total Spend,Support Calls < 4.5,1346,743,0.333184
+Total Spend,Support Calls < 4.5,1346,744,0.333175
+Total Spend,Support Calls < 4.5,1346,745,0.333218
+Total Spend,Support Calls < 4.5,1346,746,0.333176
+Total Spend,Support Calls < 4.5,1346,747,0.333210
+Total Spend,Support Calls < 4.5,1346,748,0.333188
+Total Spend,Support Calls < 4.5,1346,749,0.333188
+Total Spend,Support Calls < 4.5,1346,750,0.333256
+Total Spend,Support Calls < 4.5,1346,751,0.333210
+Total Spend,Support Calls < 4.5,1346,752,0.333202
+Total Spend,Support Calls < 4.5,1346,753,0.333187
+Total Spend,Support Calls < 4.5,1346,754,0.333277
+Total Spend,Support Calls < 4.5,1346,755,0.333193
+Total Spend,Support Calls < 4.5,1346,756,0.333229
+Total Spend,Support Calls < 4.5,1346,757,0.333186
+Total Spend,Support Calls < 4.5,1346,758,0.333223
+Total Spend,Support Calls < 4.5,1346,759,0.333177
+Total Spend,Support Calls < 4.5,1346,760,0.333284
+Total Spend,Support Calls < 4.5,1346,761,0.333160
+Total Spend,Support Calls < 4.5,1346,762,0.333162
+Total Spend,Support Calls < 4.5,1346,763,0.333164
+Total Spend,Support Calls < 4.5,1346,764,0.333167
+Total Spend,Support Calls < 4.5,1346,765,0.333169
+Total Spend,Support Calls < 4.5,1346,766,0.333169
+Total Spend,Support Calls < 4.5,1346,767,0.333169
+Total Spend,Support Calls < 4.5,1346,768,0.333227
+Total Spend,Support Calls < 4.5,1346,769,0.333176
+Total Spend,Support Calls < 4.5,1346,770,0.333219
+Total Spend,Support Calls < 4.5,1346,771,0.333219
+Total Spend,Support Calls < 4.5,1346,772,0.333201
+Total Spend,Support Calls < 4.5,1346,773,0.333201
+Total Spend,Support Calls < 4.5,1346,774,0.333167
+Total Spend,Support Calls < 4.5,1346,775,0.333153
+Total Spend,Support Calls < 4.5,1346,776,0.333160
+Total Spend,Support Calls < 4.5,1346,777,0.333185
+Total Spend,Support Calls < 4.5,1346,778,0.333188
+Total Spend,Support Calls < 4.5,1346,779,0.333217
+Total Spend,Support Calls < 4.5,1346,780,0.333176
+Total Spend,Support Calls < 4.5,1346,781,0.333178
+Total Spend,Support Calls < 4.5,1346,782,0.333190
+Total Spend,Support Calls < 4.5,1346,783,0.333199
+Total Spend,Support Calls < 4.5,1346,784,0.333194
+Total Spend,Support Calls < 4.5,1346,785,0.333202
+Total Spend,Support Calls < 4.5,1346,786,0.333185
+Total Spend,Support Calls < 4.5,1346,787,0.333186
+Total Spend,Support Calls < 4.5,1346,788,0.333186
+Total Spend,Support Calls < 4.5,1346,789,0.333189
+Total Spend,Support Calls < 4.5,1346,790,0.333194
+Total Spend,Support Calls < 4.5,1346,791,0.333195
+Total Spend,Support Calls < 4.5,1346,792,0.333218
+Total Spend,Support Calls < 4.5,1346,793,0.333227
+Total Spend,Support Calls < 4.5,1346,794,0.333241
+Total Spend,Support Calls < 4.5,1346,795,0.333195
+Total Spend,Support Calls < 4.5,1346,796,0.333191
+Total Spend,Support Calls < 4.5,1346,797,0.333244
+Total Spend,Support Calls < 4.5,1346,798,0.333202
+Total Spend,Support Calls < 4.5,1346,799,0.333194
+Total Spend,Support Calls < 4.5,1346,800,0.333224
+Total Spend,Support Calls < 4.5,1346,801,0.333198
+Total Spend,Support Calls < 4.5,1346,802,0.333226
+Total Spend,Support Calls < 4.5,1346,803,0.333231
+Total Spend,Support Calls < 4.5,1346,804,0.333234
+Total Spend,Support Calls < 4.5,1346,805,0.333225
+Total Spend,Support Calls < 4.5,1346,806,0.333224
+Total Spend,Support Calls < 4.5,1346,807,0.333222
+Total Spend,Support Calls < 4.5,1346,808,0.333236
+Total Spend,Support Calls < 4.5,1346,809,0.333212
+Total Spend,Support Calls < 4.5,1346,810,0.333579
+Total Spend,Support Calls < 4.5,1346,811,0.333205
+Total Spend,Support Calls < 4.5,1346,812,0.333199
+Total Spend,Support Calls < 4.5,1346,813,0.333200
+Total Spend,Support Calls < 4.5,1346,814,0.333198
+Total Spend,Support Calls < 4.5,1346,815,0.333199
+Total Spend,Support Calls < 4.5,1346,816,0.333215
+Total Spend,Support Calls < 4.5,1346,817,0.333195
+Total Spend,Support Calls < 4.5,1346,818,0.333235
+Total Spend,Support Calls < 4.5,1346,819,0.333216
+Total Spend,Support Calls < 4.5,1346,820,0.333214
+Total Spend,Support Calls < 4.5,1346,821,0.333206
+Total Spend,Support Calls < 4.5,1346,822,0.333214
+Total Spend,Support Calls < 4.5,1346,823,0.333214
+Total Spend,Support Calls < 4.5,1346,824,0.333215
+Total Spend,Support Calls < 4.5,1346,825,0.333206
+Total Spend,Support Calls < 4.5,1346,826,0.333289
+Total Spend,Support Calls < 4.5,1346,827,0.333191
+Total Spend,Support Calls < 4.5,1346,828,0.333189
+Total Spend,Support Calls < 4.5,1346,829,0.333186
+Total Spend,Support Calls < 4.5,1346,830,0.333180
+Total Spend,Support Calls < 4.5,1346,831,0.333179
+Total Spend,Support Calls < 4.5,1346,832,0.333223
+Total Spend,Support Calls < 4.5,1346,833,0.333210
+Total Spend,Support Calls < 4.5,1346,834,0.333188
+Total Spend,Support Calls < 4.5,1346,835,0.333182
+Total Spend,Support Calls < 4.5,1346,836,0.333189
+Total Spend,Support Calls < 4.5,1346,837,0.333208
+Total Spend,Support Calls < 4.5,1346,838,0.333213
+Total Spend,Support Calls < 4.5,1346,839,0.333185
+Total Spend,Support Calls < 4.5,1346,840,0.333179
+Total Spend,Support Calls < 4.5,1346,841,0.333265
+Total Spend,Support Calls < 4.5,1346,842,0.333209
+Total Spend,Support Calls < 4.5,1346,843,0.333207
+Total Spend,Support Calls < 4.5,1346,844,0.333178
+Total Spend,Support Calls < 4.5,1346,845,0.333293
+Total Spend,Support Calls < 4.5,1346,846,0.333247
+Total Spend,Support Calls < 4.5,1346,847,0.333159
+Total Spend,Support Calls < 4.5,1346,848,0.333159
+Total Spend,Support Calls < 4.5,1346,849,0.333150
+Total Spend,Support Calls < 4.5,1346,850,0.333145
+Total Spend,Support Calls < 4.5,1346,851,0.333238
+Total Spend,Support Calls < 4.5,1346,852,0.333152
+Total Spend,Support Calls < 4.5,1346,853,0.333198
+Total Spend,Support Calls < 4.5,1346,854,0.333151
+Total Spend,Support Calls < 4.5,1346,855,0.333205
+Total Spend,Support Calls < 4.5,1346,856,0.333242
+Total Spend,Support Calls < 4.5,1346,857,0.333169
+Total Spend,Support Calls < 4.5,1346,858,0.333290
+Total Spend,Support Calls < 4.5,1346,859,0.333244
+Total Spend,Support Calls < 4.5,1346,860,0.333169
+Total Spend,Support Calls < 4.5,1346,861,0.333162
+Total Spend,Support Calls < 4.5,1346,862,0.333165
+Total Spend,Support Calls < 4.5,1346,863,0.333219
+Total Spend,Support Calls < 4.5,1346,864,0.333161
+Total Spend,Support Calls < 4.5,1346,865,0.333161
+Total Spend,Support Calls < 4.5,1346,866,0.333164
+Total Spend,Support Calls < 4.5,1346,867,0.333168
+Total Spend,Support Calls < 4.5,1346,868,0.333168
+Total Spend,Support Calls < 4.5,1346,869,0.333172
+Total Spend,Support Calls < 4.5,1346,870,0.333174
+Total Spend,Support Calls < 4.5,1346,871,0.333174
+Total Spend,Support Calls < 4.5,1346,872,0.333165
+Total Spend,Support Calls < 4.5,1346,873,0.333189
+Total Spend,Support Calls < 4.5,1346,874,0.333179
+Total Spend,Support Calls < 4.5,1346,875,0.333269
+Total Spend,Support Calls < 4.5,1346,876,0.333161
+Total Spend,Support Calls < 4.5,1346,877,0.333155
+Total Spend,Support Calls < 4.5,1346,878,0.333155
+Total Spend,Support Calls < 4.5,1346,879,0.333168
+Total Spend,Support Calls < 4.5,1346,880,0.333172
+Total Spend,Support Calls < 4.5,1346,881,0.333167
+Total Spend,Support Calls < 4.5,1346,882,0.333206
+Total Spend,Support Calls < 4.5,1346,883,0.333173
+Total Spend,Support Calls < 4.5,1346,884,0.333173
+Total Spend,Support Calls < 4.5,1346,885,0.333175
+Total Spend,Support Calls < 4.5,1346,886,0.333177
+Total Spend,Support Calls < 4.5,1346,887,0.333173
+Total Spend,Support Calls < 4.5,1346,888,0.333209
+Total Spend,Support Calls < 4.5,1346,889,0.333183
+Total Spend,Support Calls < 4.5,1346,890,0.333244
+Total Spend,Support Calls < 4.5,1346,891,0.333186
+Total Spend,Support Calls < 4.5,1346,892,0.333187
+Total Spend,Support Calls < 4.5,1346,893,0.333187
+Total Spend,Support Calls < 4.5,1346,894,0.333206
+Total Spend,Support Calls < 4.5,1346,895,0.333187
+Total Spend,Support Calls < 4.5,1346,896,0.333188
+Total Spend,Support Calls < 4.5,1346,897,0.333190
+Total Spend,Support Calls < 4.5,1346,898,0.333187
+Total Spend,Support Calls < 4.5,1346,899,0.333187
+Total Spend,Support Calls < 4.5,1346,900,0.333195
+Total Spend,Support Calls < 4.5,1346,901,0.333390
+Total Spend,Support Calls < 4.5,1346,902,0.333206
+Total Spend,Support Calls < 4.5,1346,903,0.333235
+Total Spend,Support Calls < 4.5,1346,904,0.333295
+Total Spend,Support Calls < 4.5,1346,905,0.333378
+Total Spend,Support Calls < 4.5,1346,906,0.333360
+Total Spend,Support Calls < 4.5,1346,907,0.333260
+Total Spend,Support Calls < 4.5,1346,908,0.333273
+Total Spend,Support Calls < 4.5,1346,909,0.333222
+Total Spend,Support Calls < 4.5,1346,910,0.333233
+Total Spend,Support Calls < 4.5,1346,911,0.333232
+Total Spend,Support Calls < 4.5,1346,912,0.333335
+Total Spend,Support Calls < 4.5,1346,913,0.333215
+Total Spend,Support Calls < 4.5,1346,914,0.333232
+Total Spend,Support Calls < 4.5,1346,915,0.333228
+Total Spend,Support Calls < 4.5,1346,916,0.333235
+Total Spend,Support Calls < 4.5,1346,917,0.333231
+Total Spend,Support Calls < 4.5,1346,918,0.333518
+Total Spend,Support Calls < 4.5,1346,919,0.333317
+Total Spend,Support Calls < 4.5,1346,920,0.333219
+Total Spend,Support Calls < 4.5,1346,921,0.333261
+Total Spend,Support Calls < 4.5,1346,922,0.333255
+Total Spend,Support Calls < 4.5,1346,923,0.333241
+Total Spend,Support Calls < 4.5,1346,924,0.333446
+Total Spend,Support Calls < 4.5,1346,925,0.333334
+Total Spend,Support Calls < 4.5,1346,926,0.333366
+Total Spend,Support Calls < 4.5,1346,927,0.333240
+Total Spend,Support Calls < 4.5,1346,928,0.333286
+Total Spend,Support Calls < 4.5,1346,929,0.333267
+Total Spend,Support Calls < 4.5,1346,930,0.333287
+Total Spend,Support Calls < 4.5,1346,931,0.333297
+Total Spend,Support Calls < 4.5,1346,932,0.333291
+Total Spend,Support Calls < 4.5,1346,933,0.333266
+Total Spend,Support Calls < 4.5,1346,934,0.333270
+Total Spend,Support Calls < 4.5,1346,935,0.333265
+Total Spend,Support Calls < 4.5,1346,936,0.333255
+Total Spend,Support Calls < 4.5,1346,937,0.333305
+Total Spend,Support Calls < 4.5,1346,938,0.333296
+Total Spend,Support Calls < 4.5,1346,939,0.333267
+Total Spend,Support Calls < 4.5,1346,940,0.333302
+Total Spend,Support Calls < 4.5,1346,941,0.333562
+Total Spend,Support Calls < 4.5,1346,942,0.333696
+Total Spend,Support Calls < 4.5,1346,943,0.333336
+Total Spend,Support Calls < 4.5,1346,944,0.333355
+Total Spend,Support Calls < 4.5,1346,945,0.333791
+Total Spend,Support Calls < 4.5,1346,946,0.333371
+Total Spend,Support Calls < 4.5,1346,947,0.333319
+Total Spend,Support Calls < 4.5,1346,948,0.333303
+Total Spend,Support Calls < 4.5,1346,949,0.333271
+Total Spend,Support Calls < 4.5,1346,950,0.333256
+Total Spend,Support Calls < 4.5,1346,951,0.333260
+Total Spend,Support Calls < 4.5,1346,952,0.333381
+Total Spend,Support Calls < 4.5,1346,953,0.333282
+Total Spend,Support Calls < 4.5,1346,954,0.333316
+Total Spend,Support Calls < 4.5,1346,955,0.333347
+Total Spend,Support Calls < 4.5,1346,956,0.333356
+Total Spend,Support Calls < 4.5,1346,957,0.333295
+Total Spend,Support Calls < 4.5,1346,958,0.333277
+Total Spend,Support Calls < 4.5,1346,959,0.333282
+Total Spend,Support Calls < 4.5,1346,960,0.333257
+Total Spend,Support Calls < 4.5,1346,961,0.333245
+Total Spend,Support Calls < 4.5,1346,962,0.333264
+Total Spend,Support Calls < 4.5,1346,963,0.333250
+Total Spend,Support Calls < 4.5,1346,964,0.333300
+Total Spend,Support Calls < 4.5,1346,965,0.333393
+Total Spend,Support Calls < 4.5,1346,966,0.333294
+Total Spend,Support Calls < 4.5,1346,967,0.333612
+Total Spend,Support Calls < 4.5,1346,968,0.333396
+Total Spend,Support Calls < 4.5,1346,969,0.333273
+Total Spend,Support Calls < 4.5,1346,970,0.333321
+Total Spend,Support Calls < 4.5,1346,971,0.333513
+Total Spend,Support Calls < 4.5,1346,972,0.333287
+Total Spend,Support Calls < 4.5,1346,973,0.333322
+Total Spend,Support Calls < 4.5,1346,974,0.333297
+Total Spend,Support Calls < 4.5,1346,975,0.333301
+Total Spend,Support Calls < 4.5,1346,976,0.333304
+Total Spend,Support Calls < 4.5,1346,977,0.333517
+Total Spend,Support Calls < 4.5,1346,978,0.333322
+Total Spend,Support Calls < 4.5,1346,979,0.333475
+Total Spend,Support Calls < 4.5,1346,980,0.333247
+Total Spend,Support Calls < 4.5,1346,981,0.333610
+Total Spend,Support Calls < 4.5,1346,982,0.333369
+Total Spend,Support Calls < 4.5,1346,983,0.333528
+Total Spend,Support Calls < 4.5,1346,984,0.333314
+Total Spend,Support Calls < 4.5,1346,985,0.333346
+Total Spend,Support Calls < 4.5,1346,986,0.333551
+Total Spend,Support Calls < 4.5,1346,987,0.333557
+Total Spend,Support Calls < 4.5,1346,988,0.333353
+Total Spend,Support Calls < 4.5,1346,989,0.333407
+Total Spend,Support Calls < 4.5,1346,990,0.334342
+Total Spend,Support Calls < 4.5,1346,991,0.333757
+Total Spend,Support Calls < 4.5,1346,992,0.333846
+Total Spend,Support Calls < 4.5,1346,993,0.333508
+Total Spend,Support Calls < 4.5,1346,994,0.333826
+Total Spend,Support Calls < 4.5,1346,995,0.334049
+Total Spend,Support Calls < 4.5,1346,996,0.333964
+Total Spend,Support Calls < 4.5,1346,997,0.333884
+Total Spend,Support Calls < 4.5,1346,998,0.335375
+Total Spend,Support Calls < 4.5,1346,999,0.337043
+Total Spend,Support Calls < 4.5,1346,1000,0.351847
+Total Spend,Support Calls >= 4.5,654,100,0.999946
+Total Spend,Support Calls >= 4.5,654,101,0.999946
+Total Spend,Support Calls >= 4.5,654,102,0.999946
+Total Spend,Support Calls >= 4.5,654,103,0.999946
+Total Spend,Support Calls >= 4.5,654,104,0.999946
+Total Spend,Support Calls >= 4.5,654,105,0.999946
+Total Spend,Support Calls >= 4.5,654,106,0.999946
+Total Spend,Support Calls >= 4.5,654,107,0.999946
+Total Spend,Support Calls >= 4.5,654,108,0.999946
+Total Spend,Support Calls >= 4.5,654,109,0.999946
+Total Spend,Support Calls >= 4.5,654,110,0.999946
+Total Spend,Support Calls >= 4.5,654,111,0.999946
+Total Spend,Support Calls >= 4.5,654,112,0.999946
+Total Spend,Support Calls >= 4.5,654,113,0.999946
+Total Spend,Support Calls >= 4.5,654,114,0.999946
+Total Spend,Support Calls >= 4.5,654,115,0.999946
+Total Spend,Support Calls >= 4.5,654,116,0.999946
+Total Spend,Support Calls >= 4.5,654,117,0.999946
+Total Spend,Support Calls >= 4.5,654,118,0.999946
+Total Spend,Support Calls >= 4.5,654,119,0.999946
+Total Spend,Support Calls >= 4.5,654,120,0.999946
+Total Spend,Support Calls >= 4.5,654,121,0.999946
+Total Spend,Support Calls >= 4.5,654,122,0.999946
+Total Spend,Support Calls >= 4.5,654,123,0.999946
+Total Spend,Support Calls >= 4.5,654,124,0.999946
+Total Spend,Support Calls >= 4.5,654,125,0.999946
+Total Spend,Support Calls >= 4.5,654,126,0.999946
+Total Spend,Support Calls >= 4.5,654,127,0.999946
+Total Spend,Support Calls >= 4.5,654,128,0.999946
+Total Spend,Support Calls >= 4.5,654,129,0.999946
+Total Spend,Support Calls >= 4.5,654,130,0.999946
+Total Spend,Support Calls >= 4.5,654,131,0.999946
+Total Spend,Support Calls >= 4.5,654,132,0.999946
+Total Spend,Support Calls >= 4.5,654,133,0.999946
+Total Spend,Support Calls >= 4.5,654,134,0.999946
+Total Spend,Support Calls >= 4.5,654,135,0.999946
+Total Spend,Support Calls >= 4.5,654,136,0.999946
+Total Spend,Support Calls >= 4.5,654,137,0.999946
+Total Spend,Support Calls >= 4.5,654,138,0.999946
+Total Spend,Support Calls >= 4.5,654,139,0.999946
+Total Spend,Support Calls >= 4.5,654,140,0.999946
+Total Spend,Support Calls >= 4.5,654,141,0.999946
+Total Spend,Support Calls >= 4.5,654,142,0.999946
+Total Spend,Support Calls >= 4.5,654,143,0.999946
+Total Spend,Support Calls >= 4.5,654,144,0.999946
+Total Spend,Support Calls >= 4.5,654,145,0.999946
+Total Spend,Support Calls >= 4.5,654,146,0.999946
+Total Spend,Support Calls >= 4.5,654,147,0.999946
+Total Spend,Support Calls >= 4.5,654,148,0.999946
+Total Spend,Support Calls >= 4.5,654,149,0.999946
+Total Spend,Support Calls >= 4.5,654,150,0.999946
+Total Spend,Support Calls >= 4.5,654,151,0.999946
+Total Spend,Support Calls >= 4.5,654,152,0.999946
+Total Spend,Support Calls >= 4.5,654,153,0.999946
+Total Spend,Support Calls >= 4.5,654,154,0.999946
+Total Spend,Support Calls >= 4.5,654,155,0.999946
+Total Spend,Support Calls >= 4.5,654,156,0.999946
+Total Spend,Support Calls >= 4.5,654,157,0.999946
+Total Spend,Support Calls >= 4.5,654,158,0.999946
+Total Spend,Support Calls >= 4.5,654,159,0.999946
+Total Spend,Support Calls >= 4.5,654,160,0.999946
+Total Spend,Support Calls >= 4.5,654,161,0.999946
+Total Spend,Support Calls >= 4.5,654,162,0.999946
+Total Spend,Support Calls >= 4.5,654,163,0.999946
+Total Spend,Support Calls >= 4.5,654,164,0.999946
+Total Spend,Support Calls >= 4.5,654,165,0.999946
+Total Spend,Support Calls >= 4.5,654,166,0.999946
+Total Spend,Support Calls >= 4.5,654,167,0.999946
+Total Spend,Support Calls >= 4.5,654,168,0.999946
+Total Spend,Support Calls >= 4.5,654,169,0.999946
+Total Spend,Support Calls >= 4.5,654,170,0.999946
+Total Spend,Support Calls >= 4.5,654,171,0.999946
+Total Spend,Support Calls >= 4.5,654,172,0.999946
+Total Spend,Support Calls >= 4.5,654,173,0.999946
+Total Spend,Support Calls >= 4.5,654,174,0.999946
+Total Spend,Support Calls >= 4.5,654,175,0.999946
+Total Spend,Support Calls >= 4.5,654,176,0.999946
+Total Spend,Support Calls >= 4.5,654,177,0.999946
+Total Spend,Support Calls >= 4.5,654,178,0.999946
+Total Spend,Support Calls >= 4.5,654,179,0.999946
+Total Spend,Support Calls >= 4.5,654,180,0.999946
+Total Spend,Support Calls >= 4.5,654,181,0.999946
+Total Spend,Support Calls >= 4.5,654,182,0.999946
+Total Spend,Support Calls >= 4.5,654,183,0.999946
+Total Spend,Support Calls >= 4.5,654,184,0.999946
+Total Spend,Support Calls >= 4.5,654,185,0.999946
+Total Spend,Support Calls >= 4.5,654,186,0.999946
+Total Spend,Support Calls >= 4.5,654,187,0.999946
+Total Spend,Support Calls >= 4.5,654,188,0.999946
+Total Spend,Support Calls >= 4.5,654,189,0.999946
+Total Spend,Support Calls >= 4.5,654,190,0.999946
+Total Spend,Support Calls >= 4.5,654,191,0.999946
+Total Spend,Support Calls >= 4.5,654,192,0.999946
+Total Spend,Support Calls >= 4.5,654,193,0.999946
+Total Spend,Support Calls >= 4.5,654,194,0.999946
+Total Spend,Support Calls >= 4.5,654,195,0.999946
+Total Spend,Support Calls >= 4.5,654,196,0.999946
+Total Spend,Support Calls >= 4.5,654,197,0.999946
+Total Spend,Support Calls >= 4.5,654,198,0.999946
+Total Spend,Support Calls >= 4.5,654,199,0.999946
+Total Spend,Support Calls >= 4.5,654,200,0.999946
+Total Spend,Support Calls >= 4.5,654,201,0.999946
+Total Spend,Support Calls >= 4.5,654,202,0.999946
+Total Spend,Support Calls >= 4.5,654,203,0.999946
+Total Spend,Support Calls >= 4.5,654,204,0.999946
+Total Spend,Support Calls >= 4.5,654,205,0.999946
+Total Spend,Support Calls >= 4.5,654,206,0.999946
+Total Spend,Support Calls >= 4.5,654,207,0.999946
+Total Spend,Support Calls >= 4.5,654,208,0.999946
+Total Spend,Support Calls >= 4.5,654,209,0.999946
+Total Spend,Support Calls >= 4.5,654,210,0.999946
+Total Spend,Support Calls >= 4.5,654,211,0.999946
+Total Spend,Support Calls >= 4.5,654,212,0.999946
+Total Spend,Support Calls >= 4.5,654,213,0.999946
+Total Spend,Support Calls >= 4.5,654,214,0.999946
+Total Spend,Support Calls >= 4.5,654,215,0.999946
+Total Spend,Support Calls >= 4.5,654,216,0.999946
+Total Spend,Support Calls >= 4.5,654,217,0.999946
+Total Spend,Support Calls >= 4.5,654,218,0.999946
+Total Spend,Support Calls >= 4.5,654,219,0.999946
+Total Spend,Support Calls >= 4.5,654,220,0.999946
+Total Spend,Support Calls >= 4.5,654,221,0.999946
+Total Spend,Support Calls >= 4.5,654,222,0.999946
+Total Spend,Support Calls >= 4.5,654,223,0.999946
+Total Spend,Support Calls >= 4.5,654,224,0.999946
+Total Spend,Support Calls >= 4.5,654,225,0.999946
+Total Spend,Support Calls >= 4.5,654,226,0.999946
+Total Spend,Support Calls >= 4.5,654,227,0.999946
+Total Spend,Support Calls >= 4.5,654,228,0.999946
+Total Spend,Support Calls >= 4.5,654,229,0.999946
+Total Spend,Support Calls >= 4.5,654,230,0.999946
+Total Spend,Support Calls >= 4.5,654,231,0.999946
+Total Spend,Support Calls >= 4.5,654,232,0.999946
+Total Spend,Support Calls >= 4.5,654,233,0.999946
+Total Spend,Support Calls >= 4.5,654,234,0.999946
+Total Spend,Support Calls >= 4.5,654,235,0.999946
+Total Spend,Support Calls >= 4.5,654,236,0.999946
+Total Spend,Support Calls >= 4.5,654,237,0.999946
+Total Spend,Support Calls >= 4.5,654,238,0.999946
+Total Spend,Support Calls >= 4.5,654,239,0.999946
+Total Spend,Support Calls >= 4.5,654,240,0.999946
+Total Spend,Support Calls >= 4.5,654,241,0.999946
+Total Spend,Support Calls >= 4.5,654,242,0.999946
+Total Spend,Support Calls >= 4.5,654,243,0.999946
+Total Spend,Support Calls >= 4.5,654,244,0.999946
+Total Spend,Support Calls >= 4.5,654,245,0.999946
+Total Spend,Support Calls >= 4.5,654,246,0.999946
+Total Spend,Support Calls >= 4.5,654,247,0.999946
+Total Spend,Support Calls >= 4.5,654,248,0.999946
+Total Spend,Support Calls >= 4.5,654,249,0.999946
+Total Spend,Support Calls >= 4.5,654,250,0.999946
+Total Spend,Support Calls >= 4.5,654,251,0.999946
+Total Spend,Support Calls >= 4.5,654,252,0.999946
+Total Spend,Support Calls >= 4.5,654,253,0.999946
+Total Spend,Support Calls >= 4.5,654,254,0.999946
+Total Spend,Support Calls >= 4.5,654,255,0.999946
+Total Spend,Support Calls >= 4.5,654,256,0.999946
+Total Spend,Support Calls >= 4.5,654,257,0.999946
+Total Spend,Support Calls >= 4.5,654,258,0.999946
+Total Spend,Support Calls >= 4.5,654,259,0.999946
+Total Spend,Support Calls >= 4.5,654,260,0.999946
+Total Spend,Support Calls >= 4.5,654,261,0.999946
+Total Spend,Support Calls >= 4.5,654,262,0.999946
+Total Spend,Support Calls >= 4.5,654,263,0.999946
+Total Spend,Support Calls >= 4.5,654,264,0.999946
+Total Spend,Support Calls >= 4.5,654,265,0.999946
+Total Spend,Support Calls >= 4.5,654,266,0.999946
+Total Spend,Support Calls >= 4.5,654,267,0.999946
+Total Spend,Support Calls >= 4.5,654,268,0.999946
+Total Spend,Support Calls >= 4.5,654,269,0.999946
+Total Spend,Support Calls >= 4.5,654,270,0.999946
+Total Spend,Support Calls >= 4.5,654,271,0.999946
+Total Spend,Support Calls >= 4.5,654,272,0.999946
+Total Spend,Support Calls >= 4.5,654,273,0.999946
+Total Spend,Support Calls >= 4.5,654,274,0.999946
+Total Spend,Support Calls >= 4.5,654,275,0.999946
+Total Spend,Support Calls >= 4.5,654,276,0.999946
+Total Spend,Support Calls >= 4.5,654,277,0.999946
+Total Spend,Support Calls >= 4.5,654,278,0.999946
+Total Spend,Support Calls >= 4.5,654,279,0.999946
+Total Spend,Support Calls >= 4.5,654,280,0.999946
+Total Spend,Support Calls >= 4.5,654,281,0.999946
+Total Spend,Support Calls >= 4.5,654,282,0.999946
+Total Spend,Support Calls >= 4.5,654,283,0.999946
+Total Spend,Support Calls >= 4.5,654,284,0.999946
+Total Spend,Support Calls >= 4.5,654,285,0.999946
+Total Spend,Support Calls >= 4.5,654,286,0.999946
+Total Spend,Support Calls >= 4.5,654,287,0.999946
+Total Spend,Support Calls >= 4.5,654,288,0.999946
+Total Spend,Support Calls >= 4.5,654,289,0.999946
+Total Spend,Support Calls >= 4.5,654,290,0.999946
+Total Spend,Support Calls >= 4.5,654,291,0.999946
+Total Spend,Support Calls >= 4.5,654,292,0.999946
+Total Spend,Support Calls >= 4.5,654,293,0.999946
+Total Spend,Support Calls >= 4.5,654,294,0.999946
+Total Spend,Support Calls >= 4.5,654,295,0.999946
+Total Spend,Support Calls >= 4.5,654,296,0.999946
+Total Spend,Support Calls >= 4.5,654,297,0.999946
+Total Spend,Support Calls >= 4.5,654,298,0.999946
+Total Spend,Support Calls >= 4.5,654,299,0.999946
+Total Spend,Support Calls >= 4.5,654,300,0.999946
+Total Spend,Support Calls >= 4.5,654,301,0.999946
+Total Spend,Support Calls >= 4.5,654,302,0.999946
+Total Spend,Support Calls >= 4.5,654,303,0.999946
+Total Spend,Support Calls >= 4.5,654,304,0.999946
+Total Spend,Support Calls >= 4.5,654,305,0.999946
+Total Spend,Support Calls >= 4.5,654,306,0.999946
+Total Spend,Support Calls >= 4.5,654,307,0.999946
+Total Spend,Support Calls >= 4.5,654,308,0.999946
+Total Spend,Support Calls >= 4.5,654,309,0.999946
+Total Spend,Support Calls >= 4.5,654,310,0.999946
+Total Spend,Support Calls >= 4.5,654,311,0.999946
+Total Spend,Support Calls >= 4.5,654,312,0.999946
+Total Spend,Support Calls >= 4.5,654,313,0.999946
+Total Spend,Support Calls >= 4.5,654,314,0.999946
+Total Spend,Support Calls >= 4.5,654,315,0.999946
+Total Spend,Support Calls >= 4.5,654,316,0.999946
+Total Spend,Support Calls >= 4.5,654,317,0.999946
+Total Spend,Support Calls >= 4.5,654,318,0.999946
+Total Spend,Support Calls >= 4.5,654,319,0.999946
+Total Spend,Support Calls >= 4.5,654,320,0.999946
+Total Spend,Support Calls >= 4.5,654,321,0.999946
+Total Spend,Support Calls >= 4.5,654,322,0.999946
+Total Spend,Support Calls >= 4.5,654,323,0.999946
+Total Spend,Support Calls >= 4.5,654,324,0.999946
+Total Spend,Support Calls >= 4.5,654,325,0.999946
+Total Spend,Support Calls >= 4.5,654,326,0.999946
+Total Spend,Support Calls >= 4.5,654,327,0.999946
+Total Spend,Support Calls >= 4.5,654,328,0.999946
+Total Spend,Support Calls >= 4.5,654,329,0.999946
+Total Spend,Support Calls >= 4.5,654,330,0.999946
+Total Spend,Support Calls >= 4.5,654,331,0.999946
+Total Spend,Support Calls >= 4.5,654,332,0.999946
+Total Spend,Support Calls >= 4.5,654,333,0.999946
+Total Spend,Support Calls >= 4.5,654,334,0.999946
+Total Spend,Support Calls >= 4.5,654,335,0.999946
+Total Spend,Support Calls >= 4.5,654,336,0.999946
+Total Spend,Support Calls >= 4.5,654,337,0.999946
+Total Spend,Support Calls >= 4.5,654,338,0.999946
+Total Spend,Support Calls >= 4.5,654,339,0.999946
+Total Spend,Support Calls >= 4.5,654,340,0.999946
+Total Spend,Support Calls >= 4.5,654,341,0.999946
+Total Spend,Support Calls >= 4.5,654,342,0.999946
+Total Spend,Support Calls >= 4.5,654,343,0.999946
+Total Spend,Support Calls >= 4.5,654,344,0.999946
+Total Spend,Support Calls >= 4.5,654,345,0.999946
+Total Spend,Support Calls >= 4.5,654,346,0.999946
+Total Spend,Support Calls >= 4.5,654,347,0.999946
+Total Spend,Support Calls >= 4.5,654,348,0.999946
+Total Spend,Support Calls >= 4.5,654,349,0.999946
+Total Spend,Support Calls >= 4.5,654,350,0.999946
+Total Spend,Support Calls >= 4.5,654,351,0.999946
+Total Spend,Support Calls >= 4.5,654,352,0.999946
+Total Spend,Support Calls >= 4.5,654,353,0.999946
+Total Spend,Support Calls >= 4.5,654,354,0.999946
+Total Spend,Support Calls >= 4.5,654,355,0.999946
+Total Spend,Support Calls >= 4.5,654,356,0.999946
+Total Spend,Support Calls >= 4.5,654,357,0.999946
+Total Spend,Support Calls >= 4.5,654,358,0.999946
+Total Spend,Support Calls >= 4.5,654,359,0.999946
+Total Spend,Support Calls >= 4.5,654,360,0.999931
+Total Spend,Support Calls >= 4.5,654,361,0.999931
+Total Spend,Support Calls >= 4.5,654,362,0.999931
+Total Spend,Support Calls >= 4.5,654,363,0.999931
+Total Spend,Support Calls >= 4.5,654,364,0.999931
+Total Spend,Support Calls >= 4.5,654,365,0.999931
+Total Spend,Support Calls >= 4.5,654,366,0.999931
+Total Spend,Support Calls >= 4.5,654,367,0.999931
+Total Spend,Support Calls >= 4.5,654,368,0.999931
+Total Spend,Support Calls >= 4.5,654,369,0.999931
+Total Spend,Support Calls >= 4.5,654,370,0.999931
+Total Spend,Support Calls >= 4.5,654,371,0.999931
+Total Spend,Support Calls >= 4.5,654,372,0.999931
+Total Spend,Support Calls >= 4.5,654,373,0.999931
+Total Spend,Support Calls >= 4.5,654,374,0.999931
+Total Spend,Support Calls >= 4.5,654,375,0.999931
+Total Spend,Support Calls >= 4.5,654,376,0.999931
+Total Spend,Support Calls >= 4.5,654,377,0.999931
+Total Spend,Support Calls >= 4.5,654,378,0.999931
+Total Spend,Support Calls >= 4.5,654,379,0.999931
+Total Spend,Support Calls >= 4.5,654,380,0.999931
+Total Spend,Support Calls >= 4.5,654,381,0.999931
+Total Spend,Support Calls >= 4.5,654,382,0.999931
+Total Spend,Support Calls >= 4.5,654,383,0.999931
+Total Spend,Support Calls >= 4.5,654,384,0.999931
+Total Spend,Support Calls >= 4.5,654,385,0.999931
+Total Spend,Support Calls >= 4.5,654,386,0.999931
+Total Spend,Support Calls >= 4.5,654,387,0.999931
+Total Spend,Support Calls >= 4.5,654,388,0.999931
+Total Spend,Support Calls >= 4.5,654,389,0.999931
+Total Spend,Support Calls >= 4.5,654,390,0.999931
+Total Spend,Support Calls >= 4.5,654,391,0.999931
+Total Spend,Support Calls >= 4.5,654,392,0.999931
+Total Spend,Support Calls >= 4.5,654,393,0.999931
+Total Spend,Support Calls >= 4.5,654,394,0.999931
+Total Spend,Support Calls >= 4.5,654,395,0.999931
+Total Spend,Support Calls >= 4.5,654,396,0.999931
+Total Spend,Support Calls >= 4.5,654,397,0.999931
+Total Spend,Support Calls >= 4.5,654,398,0.999931
+Total Spend,Support Calls >= 4.5,654,399,0.999931
+Total Spend,Support Calls >= 4.5,654,400,0.999931
+Total Spend,Support Calls >= 4.5,654,401,0.999931
+Total Spend,Support Calls >= 4.5,654,402,0.999931
+Total Spend,Support Calls >= 4.5,654,403,0.999931
+Total Spend,Support Calls >= 4.5,654,404,0.999931
+Total Spend,Support Calls >= 4.5,654,405,0.999931
+Total Spend,Support Calls >= 4.5,654,406,0.999931
+Total Spend,Support Calls >= 4.5,654,407,0.999931
+Total Spend,Support Calls >= 4.5,654,408,0.999931
+Total Spend,Support Calls >= 4.5,654,409,0.999931
+Total Spend,Support Calls >= 4.5,654,410,0.999931
+Total Spend,Support Calls >= 4.5,654,411,0.999931
+Total Spend,Support Calls >= 4.5,654,412,0.999924
+Total Spend,Support Calls >= 4.5,654,413,0.999924
+Total Spend,Support Calls >= 4.5,654,414,0.999924
+Total Spend,Support Calls >= 4.5,654,415,0.999924
+Total Spend,Support Calls >= 4.5,654,416,0.999924
+Total Spend,Support Calls >= 4.5,654,417,0.999924
+Total Spend,Support Calls >= 4.5,654,418,0.999924
+Total Spend,Support Calls >= 4.5,654,419,0.999924
+Total Spend,Support Calls >= 4.5,654,420,0.999916
+Total Spend,Support Calls >= 4.5,654,421,0.999916
+Total Spend,Support Calls >= 4.5,654,422,0.999916
+Total Spend,Support Calls >= 4.5,654,423,0.999916
+Total Spend,Support Calls >= 4.5,654,424,0.999916
+Total Spend,Support Calls >= 4.5,654,425,0.999916
+Total Spend,Support Calls >= 4.5,654,426,0.999901
+Total Spend,Support Calls >= 4.5,654,427,0.999901
+Total Spend,Support Calls >= 4.5,654,428,0.999901
+Total Spend,Support Calls >= 4.5,654,429,0.999901
+Total Spend,Support Calls >= 4.5,654,430,0.999901
+Total Spend,Support Calls >= 4.5,654,431,0.999901
+Total Spend,Support Calls >= 4.5,654,432,0.999901
+Total Spend,Support Calls >= 4.5,654,433,0.999901
+Total Spend,Support Calls >= 4.5,654,434,0.999901
+Total Spend,Support Calls >= 4.5,654,435,0.999901
+Total Spend,Support Calls >= 4.5,654,436,0.999893
+Total Spend,Support Calls >= 4.5,654,437,0.999893
+Total Spend,Support Calls >= 4.5,654,438,0.999885
+Total Spend,Support Calls >= 4.5,654,439,0.999885
+Total Spend,Support Calls >= 4.5,654,440,0.999885
+Total Spend,Support Calls >= 4.5,654,441,0.999885
+Total Spend,Support Calls >= 4.5,654,442,0.999885
+Total Spend,Support Calls >= 4.5,654,443,0.999885
+Total Spend,Support Calls >= 4.5,654,444,0.999885
+Total Spend,Support Calls >= 4.5,654,445,0.999878
+Total Spend,Support Calls >= 4.5,654,446,0.999878
+Total Spend,Support Calls >= 4.5,654,447,0.999870
+Total Spend,Support Calls >= 4.5,654,448,0.999870
+Total Spend,Support Calls >= 4.5,654,449,0.999855
+Total Spend,Support Calls >= 4.5,654,450,0.999855
+Total Spend,Support Calls >= 4.5,654,451,0.999824
+Total Spend,Support Calls >= 4.5,654,452,0.999755
+Total Spend,Support Calls >= 4.5,654,453,0.999755
+Total Spend,Support Calls >= 4.5,654,454,0.999755
+Total Spend,Support Calls >= 4.5,654,455,0.999755
+Total Spend,Support Calls >= 4.5,654,456,0.999755
+Total Spend,Support Calls >= 4.5,654,457,0.999755
+Total Spend,Support Calls >= 4.5,654,458,0.999740
+Total Spend,Support Calls >= 4.5,654,459,0.999740
+Total Spend,Support Calls >= 4.5,654,460,0.999740
+Total Spend,Support Calls >= 4.5,654,461,0.999740
+Total Spend,Support Calls >= 4.5,654,462,0.999740
+Total Spend,Support Calls >= 4.5,654,463,0.999740
+Total Spend,Support Calls >= 4.5,654,464,0.999740
+Total Spend,Support Calls >= 4.5,654,465,0.999740
+Total Spend,Support Calls >= 4.5,654,466,0.999740
+Total Spend,Support Calls >= 4.5,654,467,0.999740
+Total Spend,Support Calls >= 4.5,654,468,0.999740
+Total Spend,Support Calls >= 4.5,654,469,0.999740
+Total Spend,Support Calls >= 4.5,654,470,0.999740
+Total Spend,Support Calls >= 4.5,654,471,0.999740
+Total Spend,Support Calls >= 4.5,654,472,0.999740
+Total Spend,Support Calls >= 4.5,654,473,0.999740
+Total Spend,Support Calls >= 4.5,654,474,0.999740
+Total Spend,Support Calls >= 4.5,654,475,0.999740
+Total Spend,Support Calls >= 4.5,654,476,0.999740
+Total Spend,Support Calls >= 4.5,654,477,0.999740
+Total Spend,Support Calls >= 4.5,654,478,0.999740
+Total Spend,Support Calls >= 4.5,654,479,0.999740
+Total Spend,Support Calls >= 4.5,654,480,0.999740
+Total Spend,Support Calls >= 4.5,654,481,0.999434
+Total Spend,Support Calls >= 4.5,654,482,0.999354
+Total Spend,Support Calls >= 4.5,654,483,0.999346
+Total Spend,Support Calls >= 4.5,654,484,0.999346
+Total Spend,Support Calls >= 4.5,654,485,0.999288
+Total Spend,Support Calls >= 4.5,654,486,0.999288
+Total Spend,Support Calls >= 4.5,654,487,0.999288
+Total Spend,Support Calls >= 4.5,654,488,0.999288
+Total Spend,Support Calls >= 4.5,654,489,0.999281
+Total Spend,Support Calls >= 4.5,654,490,0.999281
+Total Spend,Support Calls >= 4.5,654,491,0.999281
+Total Spend,Support Calls >= 4.5,654,492,0.999281
+Total Spend,Support Calls >= 4.5,654,493,0.999281
+Total Spend,Support Calls >= 4.5,654,494,0.999036
+Total Spend,Support Calls >= 4.5,654,495,0.998738
+Total Spend,Support Calls >= 4.5,654,496,0.998608
+Total Spend,Support Calls >= 4.5,654,497,0.998608
+Total Spend,Support Calls >= 4.5,654,498,0.997989
+Total Spend,Support Calls >= 4.5,654,499,0.997743
+Total Spend,Support Calls >= 4.5,654,500,0.991745
+Total Spend,Support Calls >= 4.5,654,501,0.989550
+Total Spend,Support Calls >= 4.5,654,502,0.989100
+Total Spend,Support Calls >= 4.5,654,503,0.989117
+Total Spend,Support Calls >= 4.5,654,504,0.989192
+Total Spend,Support Calls >= 4.5,654,505,0.988910
+Total Spend,Support Calls >= 4.5,654,506,0.988938
+Total Spend,Support Calls >= 4.5,654,507,0.988953
+Total Spend,Support Calls >= 4.5,654,508,0.988949
+Total Spend,Support Calls >= 4.5,654,509,0.988949
+Total Spend,Support Calls >= 4.5,654,510,0.988884
+Total Spend,Support Calls >= 4.5,654,511,0.988890
+Total Spend,Support Calls >= 4.5,654,512,0.988930
+Total Spend,Support Calls >= 4.5,654,513,0.988938
+Total Spend,Support Calls >= 4.5,654,514,0.988938
+Total Spend,Support Calls >= 4.5,654,515,0.988929
+Total Spend,Support Calls >= 4.5,654,516,0.988929
+Total Spend,Support Calls >= 4.5,654,517,0.988929
+Total Spend,Support Calls >= 4.5,654,518,0.988917
+Total Spend,Support Calls >= 4.5,654,519,0.988912
+Total Spend,Support Calls >= 4.5,654,520,0.988912
+Total Spend,Support Calls >= 4.5,654,521,0.988912
+Total Spend,Support Calls >= 4.5,654,522,0.988912
+Total Spend,Support Calls >= 4.5,654,523,0.988912
+Total Spend,Support Calls >= 4.5,654,524,0.988912
+Total Spend,Support Calls >= 4.5,654,525,0.988912
+Total Spend,Support Calls >= 4.5,654,526,0.988912
+Total Spend,Support Calls >= 4.5,654,527,0.988912
+Total Spend,Support Calls >= 4.5,654,528,0.988912
+Total Spend,Support Calls >= 4.5,654,529,0.988912
+Total Spend,Support Calls >= 4.5,654,530,0.988920
+Total Spend,Support Calls >= 4.5,654,531,0.988920
+Total Spend,Support Calls >= 4.5,654,532,0.988920
+Total Spend,Support Calls >= 4.5,654,533,0.988915
+Total Spend,Support Calls >= 4.5,654,534,0.988934
+Total Spend,Support Calls >= 4.5,654,535,0.988934
+Total Spend,Support Calls >= 4.5,654,536,0.988931
+Total Spend,Support Calls >= 4.5,654,537,0.988931
+Total Spend,Support Calls >= 4.5,654,538,0.988931
+Total Spend,Support Calls >= 4.5,654,539,0.988931
+Total Spend,Support Calls >= 4.5,654,540,0.988931
+Total Spend,Support Calls >= 4.5,654,541,0.988931
+Total Spend,Support Calls >= 4.5,654,542,0.988931
+Total Spend,Support Calls >= 4.5,654,543,0.988933
+Total Spend,Support Calls >= 4.5,654,544,0.988933
+Total Spend,Support Calls >= 4.5,654,545,0.988933
+Total Spend,Support Calls >= 4.5,654,546,0.988933
+Total Spend,Support Calls >= 4.5,654,547,0.988933
+Total Spend,Support Calls >= 4.5,654,548,0.988933
+Total Spend,Support Calls >= 4.5,654,549,0.988933
+Total Spend,Support Calls >= 4.5,654,550,0.988933
+Total Spend,Support Calls >= 4.5,654,551,0.988933
+Total Spend,Support Calls >= 4.5,654,552,0.988933
+Total Spend,Support Calls >= 4.5,654,553,0.988933
+Total Spend,Support Calls >= 4.5,654,554,0.988933
+Total Spend,Support Calls >= 4.5,654,555,0.988933
+Total Spend,Support Calls >= 4.5,654,556,0.988933
+Total Spend,Support Calls >= 4.5,654,557,0.988935
+Total Spend,Support Calls >= 4.5,654,558,0.988935
+Total Spend,Support Calls >= 4.5,654,559,0.988935
+Total Spend,Support Calls >= 4.5,654,560,0.988935
+Total Spend,Support Calls >= 4.5,654,561,0.988935
+Total Spend,Support Calls >= 4.5,654,562,0.988940
+Total Spend,Support Calls >= 4.5,654,563,0.988940
+Total Spend,Support Calls >= 4.5,654,564,0.988940
+Total Spend,Support Calls >= 4.5,654,565,0.988940
+Total Spend,Support Calls >= 4.5,654,566,0.988940
+Total Spend,Support Calls >= 4.5,654,567,0.988940
+Total Spend,Support Calls >= 4.5,654,568,0.988940
+Total Spend,Support Calls >= 4.5,654,569,0.988940
+Total Spend,Support Calls >= 4.5,654,570,0.988940
+Total Spend,Support Calls >= 4.5,654,571,0.988940
+Total Spend,Support Calls >= 4.5,654,572,0.988940
+Total Spend,Support Calls >= 4.5,654,573,0.988976
+Total Spend,Support Calls >= 4.5,654,574,0.988976
+Total Spend,Support Calls >= 4.5,654,575,0.988971
+Total Spend,Support Calls >= 4.5,654,576,0.988971
+Total Spend,Support Calls >= 4.5,654,577,0.988935
+Total Spend,Support Calls >= 4.5,654,578,0.988935
+Total Spend,Support Calls >= 4.5,654,579,0.988935
+Total Spend,Support Calls >= 4.5,654,580,0.988935
+Total Spend,Support Calls >= 4.5,654,581,0.988935
+Total Spend,Support Calls >= 4.5,654,582,0.988935
+Total Spend,Support Calls >= 4.5,654,583,0.988935
+Total Spend,Support Calls >= 4.5,654,584,0.988935
+Total Spend,Support Calls >= 4.5,654,585,0.988935
+Total Spend,Support Calls >= 4.5,654,586,0.988935
+Total Spend,Support Calls >= 4.5,654,587,0.988935
+Total Spend,Support Calls >= 4.5,654,588,0.988935
+Total Spend,Support Calls >= 4.5,654,589,0.988963
+Total Spend,Support Calls >= 4.5,654,590,0.988963
+Total Spend,Support Calls >= 4.5,654,591,0.988963
+Total Spend,Support Calls >= 4.5,654,592,0.988963
+Total Spend,Support Calls >= 4.5,654,593,0.988935
+Total Spend,Support Calls >= 4.5,654,594,0.988935
+Total Spend,Support Calls >= 4.5,654,595,0.988935
+Total Spend,Support Calls >= 4.5,654,596,0.988935
+Total Spend,Support Calls >= 4.5,654,597,0.988935
+Total Spend,Support Calls >= 4.5,654,598,0.988935
+Total Spend,Support Calls >= 4.5,654,599,0.988935
+Total Spend,Support Calls >= 4.5,654,600,0.988984
+Total Spend,Support Calls >= 4.5,654,601,0.988984
+Total Spend,Support Calls >= 4.5,654,602,0.988984
+Total Spend,Support Calls >= 4.5,654,603,0.988984
+Total Spend,Support Calls >= 4.5,654,604,0.988938
+Total Spend,Support Calls >= 4.5,654,605,0.988938
+Total Spend,Support Calls >= 4.5,654,606,0.988938
+Total Spend,Support Calls >= 4.5,654,607,0.988938
+Total Spend,Support Calls >= 4.5,654,608,0.988938
+Total Spend,Support Calls >= 4.5,654,609,0.988946
+Total Spend,Support Calls >= 4.5,654,610,0.988946
+Total Spend,Support Calls >= 4.5,654,611,0.988946
+Total Spend,Support Calls >= 4.5,654,612,0.988946
+Total Spend,Support Calls >= 4.5,654,613,0.988946
+Total Spend,Support Calls >= 4.5,654,614,0.988946
+Total Spend,Support Calls >= 4.5,654,615,0.988946
+Total Spend,Support Calls >= 4.5,654,616,0.988946
+Total Spend,Support Calls >= 4.5,654,617,0.988946
+Total Spend,Support Calls >= 4.5,654,618,0.988946
+Total Spend,Support Calls >= 4.5,654,619,0.988949
+Total Spend,Support Calls >= 4.5,654,620,0.988949
+Total Spend,Support Calls >= 4.5,654,621,0.988949
+Total Spend,Support Calls >= 4.5,654,622,0.988949
+Total Spend,Support Calls >= 4.5,654,623,0.988949
+Total Spend,Support Calls >= 4.5,654,624,0.988949
+Total Spend,Support Calls >= 4.5,654,625,0.988946
+Total Spend,Support Calls >= 4.5,654,626,0.988946
+Total Spend,Support Calls >= 4.5,654,627,0.988946
+Total Spend,Support Calls >= 4.5,654,628,0.988946
+Total Spend,Support Calls >= 4.5,654,629,0.988946
+Total Spend,Support Calls >= 4.5,654,630,0.988946
+Total Spend,Support Calls >= 4.5,654,631,0.988946
+Total Spend,Support Calls >= 4.5,654,632,0.988946
+Total Spend,Support Calls >= 4.5,654,633,0.988946
+Total Spend,Support Calls >= 4.5,654,634,0.988946
+Total Spend,Support Calls >= 4.5,654,635,0.988946
+Total Spend,Support Calls >= 4.5,654,636,0.988946
+Total Spend,Support Calls >= 4.5,654,637,0.988946
+Total Spend,Support Calls >= 4.5,654,638,0.988946
+Total Spend,Support Calls >= 4.5,654,639,0.988946
+Total Spend,Support Calls >= 4.5,654,640,0.988946
+Total Spend,Support Calls >= 4.5,654,641,0.988946
+Total Spend,Support Calls >= 4.5,654,642,0.988946
+Total Spend,Support Calls >= 4.5,654,643,0.988946
+Total Spend,Support Calls >= 4.5,654,644,0.988946
+Total Spend,Support Calls >= 4.5,654,645,0.988946
+Total Spend,Support Calls >= 4.5,654,646,0.988946
+Total Spend,Support Calls >= 4.5,654,647,0.988946
+Total Spend,Support Calls >= 4.5,654,648,0.988946
+Total Spend,Support Calls >= 4.5,654,649,0.988946
+Total Spend,Support Calls >= 4.5,654,650,0.988946
+Total Spend,Support Calls >= 4.5,654,651,0.988946
+Total Spend,Support Calls >= 4.5,654,652,0.988893
+Total Spend,Support Calls >= 4.5,654,653,0.988893
+Total Spend,Support Calls >= 4.5,654,654,0.988893
+Total Spend,Support Calls >= 4.5,654,655,0.988893
+Total Spend,Support Calls >= 4.5,654,656,0.988893
+Total Spend,Support Calls >= 4.5,654,657,0.988898
+Total Spend,Support Calls >= 4.5,654,658,0.988891
+Total Spend,Support Calls >= 4.5,654,659,0.988891
+Total Spend,Support Calls >= 4.5,654,660,0.988883
+Total Spend,Support Calls >= 4.5,654,661,0.988937
+Total Spend,Support Calls >= 4.5,654,662,0.988937
+Total Spend,Support Calls >= 4.5,654,663,0.988937
+Total Spend,Support Calls >= 4.5,654,664,0.988937
+Total Spend,Support Calls >= 4.5,654,665,0.988937
+Total Spend,Support Calls >= 4.5,654,666,0.988937
+Total Spend,Support Calls >= 4.5,654,667,0.988937
+Total Spend,Support Calls >= 4.5,654,668,0.988937
+Total Spend,Support Calls >= 4.5,654,669,0.988942
+Total Spend,Support Calls >= 4.5,654,670,0.988957
+Total Spend,Support Calls >= 4.5,654,671,0.988957
+Total Spend,Support Calls >= 4.5,654,672,0.988942
+Total Spend,Support Calls >= 4.5,654,673,0.988942
+Total Spend,Support Calls >= 4.5,654,674,0.988940
+Total Spend,Support Calls >= 4.5,654,675,0.988940
+Total Spend,Support Calls >= 4.5,654,676,0.988940
+Total Spend,Support Calls >= 4.5,654,677,0.988940
+Total Spend,Support Calls >= 4.5,654,678,0.988940
+Total Spend,Support Calls >= 4.5,654,679,0.988940
+Total Spend,Support Calls >= 4.5,654,680,0.988940
+Total Spend,Support Calls >= 4.5,654,681,0.988940
+Total Spend,Support Calls >= 4.5,654,682,0.988940
+Total Spend,Support Calls >= 4.5,654,683,0.988940
+Total Spend,Support Calls >= 4.5,654,684,0.988948
+Total Spend,Support Calls >= 4.5,654,685,0.988956
+Total Spend,Support Calls >= 4.5,654,686,0.988956
+Total Spend,Support Calls >= 4.5,654,687,0.988956
+Total Spend,Support Calls >= 4.5,654,688,0.988956
+Total Spend,Support Calls >= 4.5,654,689,0.988956
+Total Spend,Support Calls >= 4.5,654,690,0.988956
+Total Spend,Support Calls >= 4.5,654,691,0.988956
+Total Spend,Support Calls >= 4.5,654,692,0.988956
+Total Spend,Support Calls >= 4.5,654,693,0.988956
+Total Spend,Support Calls >= 4.5,654,694,0.988956
+Total Spend,Support Calls >= 4.5,654,695,0.988956
+Total Spend,Support Calls >= 4.5,654,696,0.988956
+Total Spend,Support Calls >= 4.5,654,697,0.988956
+Total Spend,Support Calls >= 4.5,654,698,0.988956
+Total Spend,Support Calls >= 4.5,654,699,0.988956
+Total Spend,Support Calls >= 4.5,654,700,0.988956
+Total Spend,Support Calls >= 4.5,654,701,0.988956
+Total Spend,Support Calls >= 4.5,654,702,0.988956
+Total Spend,Support Calls >= 4.5,654,703,0.988956
+Total Spend,Support Calls >= 4.5,654,704,0.988956
+Total Spend,Support Calls >= 4.5,654,705,0.988956
+Total Spend,Support Calls >= 4.5,654,706,0.988956
+Total Spend,Support Calls >= 4.5,654,707,0.988963
+Total Spend,Support Calls >= 4.5,654,708,0.988963
+Total Spend,Support Calls >= 4.5,654,709,0.988963
+Total Spend,Support Calls >= 4.5,654,710,0.988971
+Total Spend,Support Calls >= 4.5,654,711,0.988971
+Total Spend,Support Calls >= 4.5,654,712,0.988971
+Total Spend,Support Calls >= 4.5,654,713,0.988971
+Total Spend,Support Calls >= 4.5,654,714,0.988979
+Total Spend,Support Calls >= 4.5,654,715,0.988979
+Total Spend,Support Calls >= 4.5,654,716,0.988984
+Total Spend,Support Calls >= 4.5,654,717,0.989018
+Total Spend,Support Calls >= 4.5,654,718,0.989018
+Total Spend,Support Calls >= 4.5,654,719,0.989018
+Total Spend,Support Calls >= 4.5,654,720,0.989010
+Total Spend,Support Calls >= 4.5,654,721,0.988976
+Total Spend,Support Calls >= 4.5,654,722,0.988976
+Total Spend,Support Calls >= 4.5,654,723,0.988988
+Total Spend,Support Calls >= 4.5,654,724,0.988988
+Total Spend,Support Calls >= 4.5,654,725,0.988982
+Total Spend,Support Calls >= 4.5,654,726,0.988982
+Total Spend,Support Calls >= 4.5,654,727,0.988989
+Total Spend,Support Calls >= 4.5,654,728,0.988989
+Total Spend,Support Calls >= 4.5,654,729,0.988989
+Total Spend,Support Calls >= 4.5,654,730,0.988996
+Total Spend,Support Calls >= 4.5,654,731,0.988996
+Total Spend,Support Calls >= 4.5,654,732,0.988996
+Total Spend,Support Calls >= 4.5,654,733,0.988996
+Total Spend,Support Calls >= 4.5,654,734,0.988980
+Total Spend,Support Calls >= 4.5,654,735,0.988988
+Total Spend,Support Calls >= 4.5,654,736,0.989015
+Total Spend,Support Calls >= 4.5,654,737,0.989015
+Total Spend,Support Calls >= 4.5,654,738,0.989022
+Total Spend,Support Calls >= 4.5,654,739,0.989022
+Total Spend,Support Calls >= 4.5,654,740,0.989022
+Total Spend,Support Calls >= 4.5,654,741,0.989022
+Total Spend,Support Calls >= 4.5,654,742,0.989003
+Total Spend,Support Calls >= 4.5,654,743,0.989003
+Total Spend,Support Calls >= 4.5,654,744,0.989003
+Total Spend,Support Calls >= 4.5,654,745,0.989003
+Total Spend,Support Calls >= 4.5,654,746,0.989003
+Total Spend,Support Calls >= 4.5,654,747,0.989003
+Total Spend,Support Calls >= 4.5,654,748,0.989003
+Total Spend,Support Calls >= 4.5,654,749,0.989003
+Total Spend,Support Calls >= 4.5,654,750,0.989011
+Total Spend,Support Calls >= 4.5,654,751,0.989011
+Total Spend,Support Calls >= 4.5,654,752,0.988951
+Total Spend,Support Calls >= 4.5,654,753,0.988951
+Total Spend,Support Calls >= 4.5,654,754,0.988951
+Total Spend,Support Calls >= 4.5,654,755,0.988951
+Total Spend,Support Calls >= 4.5,654,756,0.988951
+Total Spend,Support Calls >= 4.5,654,757,0.988951
+Total Spend,Support Calls >= 4.5,654,758,0.988951
+Total Spend,Support Calls >= 4.5,654,759,0.988951
+Total Spend,Support Calls >= 4.5,654,760,0.988951
+Total Spend,Support Calls >= 4.5,654,761,0.988951
+Total Spend,Support Calls >= 4.5,654,762,0.988951
+Total Spend,Support Calls >= 4.5,654,763,0.988951
+Total Spend,Support Calls >= 4.5,654,764,0.988951
+Total Spend,Support Calls >= 4.5,654,765,0.988951
+Total Spend,Support Calls >= 4.5,654,766,0.988951
+Total Spend,Support Calls >= 4.5,654,767,0.988951
+Total Spend,Support Calls >= 4.5,654,768,0.988951
+Total Spend,Support Calls >= 4.5,654,769,0.988951
+Total Spend,Support Calls >= 4.5,654,770,0.988951
+Total Spend,Support Calls >= 4.5,654,771,0.988951
+Total Spend,Support Calls >= 4.5,654,772,0.988951
+Total Spend,Support Calls >= 4.5,654,773,0.988959
+Total Spend,Support Calls >= 4.5,654,774,0.988959
+Total Spend,Support Calls >= 4.5,654,775,0.988959
+Total Spend,Support Calls >= 4.5,654,776,0.988966
+Total Spend,Support Calls >= 4.5,654,777,0.988966
+Total Spend,Support Calls >= 4.5,654,778,0.988966
+Total Spend,Support Calls >= 4.5,654,779,0.988966
+Total Spend,Support Calls >= 4.5,654,780,0.988966
+Total Spend,Support Calls >= 4.5,654,781,0.988964
+Total Spend,Support Calls >= 4.5,654,782,0.988964
+Total Spend,Support Calls >= 4.5,654,783,0.988964
+Total Spend,Support Calls >= 4.5,654,784,0.988964
+Total Spend,Support Calls >= 4.5,654,785,0.988956
+Total Spend,Support Calls >= 4.5,654,786,0.988956
+Total Spend,Support Calls >= 4.5,654,787,0.988956
+Total Spend,Support Calls >= 4.5,654,788,0.988956
+Total Spend,Support Calls >= 4.5,654,789,0.988956
+Total Spend,Support Calls >= 4.5,654,790,0.988956
+Total Spend,Support Calls >= 4.5,654,791,0.988956
+Total Spend,Support Calls >= 4.5,654,792,0.988956
+Total Spend,Support Calls >= 4.5,654,793,0.988956
+Total Spend,Support Calls >= 4.5,654,794,0.988956
+Total Spend,Support Calls >= 4.5,654,795,0.988956
+Total Spend,Support Calls >= 4.5,654,796,0.988962
+Total Spend,Support Calls >= 4.5,654,797,0.988962
+Total Spend,Support Calls >= 4.5,654,798,0.988962
+Total Spend,Support Calls >= 4.5,654,799,0.988962
+Total Spend,Support Calls >= 4.5,654,800,0.988962
+Total Spend,Support Calls >= 4.5,654,801,0.988962
+Total Spend,Support Calls >= 4.5,654,802,0.988977
+Total Spend,Support Calls >= 4.5,654,803,0.988977
+Total Spend,Support Calls >= 4.5,654,804,0.988977
+Total Spend,Support Calls >= 4.5,654,805,0.988977
+Total Spend,Support Calls >= 4.5,654,806,0.988977
+Total Spend,Support Calls >= 4.5,654,807,0.988977
+Total Spend,Support Calls >= 4.5,654,808,0.988977
+Total Spend,Support Calls >= 4.5,654,809,0.988977
+Total Spend,Support Calls >= 4.5,654,810,0.988977
+Total Spend,Support Calls >= 4.5,654,811,0.988977
+Total Spend,Support Calls >= 4.5,654,812,0.988970
+Total Spend,Support Calls >= 4.5,654,813,0.988970
+Total Spend,Support Calls >= 4.5,654,814,0.988970
+Total Spend,Support Calls >= 4.5,654,815,0.988970
+Total Spend,Support Calls >= 4.5,654,816,0.988970
+Total Spend,Support Calls >= 4.5,654,817,0.988970
+Total Spend,Support Calls >= 4.5,654,818,0.988970
+Total Spend,Support Calls >= 4.5,654,819,0.988970
+Total Spend,Support Calls >= 4.5,654,820,0.988970
+Total Spend,Support Calls >= 4.5,654,821,0.988970
+Total Spend,Support Calls >= 4.5,654,822,0.988970
+Total Spend,Support Calls >= 4.5,654,823,0.988970
+Total Spend,Support Calls >= 4.5,654,824,0.988970
+Total Spend,Support Calls >= 4.5,654,825,0.988970
+Total Spend,Support Calls >= 4.5,654,826,0.988970
+Total Spend,Support Calls >= 4.5,654,827,0.988970
+Total Spend,Support Calls >= 4.5,654,828,0.988970
+Total Spend,Support Calls >= 4.5,654,829,0.988970
+Total Spend,Support Calls >= 4.5,654,830,0.988970
+Total Spend,Support Calls >= 4.5,654,831,0.988970
+Total Spend,Support Calls >= 4.5,654,832,0.988970
+Total Spend,Support Calls >= 4.5,654,833,0.988970
+Total Spend,Support Calls >= 4.5,654,834,0.988970
+Total Spend,Support Calls >= 4.5,654,835,0.988970
+Total Spend,Support Calls >= 4.5,654,836,0.988970
+Total Spend,Support Calls >= 4.5,654,837,0.988977
+Total Spend,Support Calls >= 4.5,654,838,0.988977
+Total Spend,Support Calls >= 4.5,654,839,0.988977
+Total Spend,Support Calls >= 4.5,654,840,0.988977
+Total Spend,Support Calls >= 4.5,654,841,0.988985
+Total Spend,Support Calls >= 4.5,654,842,0.988985
+Total Spend,Support Calls >= 4.5,654,843,0.988985
+Total Spend,Support Calls >= 4.5,654,844,0.988985
+Total Spend,Support Calls >= 4.5,654,845,0.988977
+Total Spend,Support Calls >= 4.5,654,846,0.988967
+Total Spend,Support Calls >= 4.5,654,847,0.988967
+Total Spend,Support Calls >= 4.5,654,848,0.988967
+Total Spend,Support Calls >= 4.5,654,849,0.988967
+Total Spend,Support Calls >= 4.5,654,850,0.988967
+Total Spend,Support Calls >= 4.5,654,851,0.988971
+Total Spend,Support Calls >= 4.5,654,852,0.988971
+Total Spend,Support Calls >= 4.5,654,853,0.988971
+Total Spend,Support Calls >= 4.5,654,854,0.988971
+Total Spend,Support Calls >= 4.5,654,855,0.988971
+Total Spend,Support Calls >= 4.5,654,856,0.988971
+Total Spend,Support Calls >= 4.5,654,857,0.988971
+Total Spend,Support Calls >= 4.5,654,858,0.988971
+Total Spend,Support Calls >= 4.5,654,859,0.988971
+Total Spend,Support Calls >= 4.5,654,860,0.988967
+Total Spend,Support Calls >= 4.5,654,861,0.988967
+Total Spend,Support Calls >= 4.5,654,862,0.988967
+Total Spend,Support Calls >= 4.5,654,863,0.988967
+Total Spend,Support Calls >= 4.5,654,864,0.988967
+Total Spend,Support Calls >= 4.5,654,865,0.988962
+Total Spend,Support Calls >= 4.5,654,866,0.988962
+Total Spend,Support Calls >= 4.5,654,867,0.988962
+Total Spend,Support Calls >= 4.5,654,868,0.988962
+Total Spend,Support Calls >= 4.5,654,869,0.988962
+Total Spend,Support Calls >= 4.5,654,870,0.988962
+Total Spend,Support Calls >= 4.5,654,871,0.988962
+Total Spend,Support Calls >= 4.5,654,872,0.988962
+Total Spend,Support Calls >= 4.5,654,873,0.988962
+Total Spend,Support Calls >= 4.5,654,874,0.988962
+Total Spend,Support Calls >= 4.5,654,875,0.988962
+Total Spend,Support Calls >= 4.5,654,876,0.988962
+Total Spend,Support Calls >= 4.5,654,877,0.988962
+Total Spend,Support Calls >= 4.5,654,878,0.988962
+Total Spend,Support Calls >= 4.5,654,879,0.988962
+Total Spend,Support Calls >= 4.5,654,880,0.988962
+Total Spend,Support Calls >= 4.5,654,881,0.988962
+Total Spend,Support Calls >= 4.5,654,882,0.988962
+Total Spend,Support Calls >= 4.5,654,883,0.988962
+Total Spend,Support Calls >= 4.5,654,884,0.988962
+Total Spend,Support Calls >= 4.5,654,885,0.988962
+Total Spend,Support Calls >= 4.5,654,886,0.988962
+Total Spend,Support Calls >= 4.5,654,887,0.988977
+Total Spend,Support Calls >= 4.5,654,888,0.988977
+Total Spend,Support Calls >= 4.5,654,889,0.988986
+Total Spend,Support Calls >= 4.5,654,890,0.988986
+Total Spend,Support Calls >= 4.5,654,891,0.988986
+Total Spend,Support Calls >= 4.5,654,892,0.988986
+Total Spend,Support Calls >= 4.5,654,893,0.988990
+Total Spend,Support Calls >= 4.5,654,894,0.988990
+Total Spend,Support Calls >= 4.5,654,895,0.988975
+Total Spend,Support Calls >= 4.5,654,896,0.988975
+Total Spend,Support Calls >= 4.5,654,897,0.988975
+Total Spend,Support Calls >= 4.5,654,898,0.988975
+Total Spend,Support Calls >= 4.5,654,899,0.988975
+Total Spend,Support Calls >= 4.5,654,900,0.988980
+Total Spend,Support Calls >= 4.5,654,901,0.988980
+Total Spend,Support Calls >= 4.5,654,902,0.988980
+Total Spend,Support Calls >= 4.5,654,903,0.988980
+Total Spend,Support Calls >= 4.5,654,904,0.988980
+Total Spend,Support Calls >= 4.5,654,905,0.988980
+Total Spend,Support Calls >= 4.5,654,906,0.988980
+Total Spend,Support Calls >= 4.5,654,907,0.988879
+Total Spend,Support Calls >= 4.5,654,908,0.988970
+Total Spend,Support Calls >= 4.5,654,909,0.988970
+Total Spend,Support Calls >= 4.5,654,910,0.988970
+Total Spend,Support Calls >= 4.5,654,911,0.988970
+Total Spend,Support Calls >= 4.5,654,912,0.988970
+Total Spend,Support Calls >= 4.5,654,913,0.988970
+Total Spend,Support Calls >= 4.5,654,914,0.988976
+Total Spend,Support Calls >= 4.5,654,915,0.988976
+Total Spend,Support Calls >= 4.5,654,916,0.988983
+Total Spend,Support Calls >= 4.5,654,917,0.988983
+Total Spend,Support Calls >= 4.5,654,918,0.988983
+Total Spend,Support Calls >= 4.5,654,919,0.988983
+Total Spend,Support Calls >= 4.5,654,920,0.988983
+Total Spend,Support Calls >= 4.5,654,921,0.988991
+Total Spend,Support Calls >= 4.5,654,922,0.988991
+Total Spend,Support Calls >= 4.5,654,923,0.989049
+Total Spend,Support Calls >= 4.5,654,924,0.989011
+Total Spend,Support Calls >= 4.5,654,925,0.989000
+Total Spend,Support Calls >= 4.5,654,926,0.989000
+Total Spend,Support Calls >= 4.5,654,927,0.989000
+Total Spend,Support Calls >= 4.5,654,928,0.989000
+Total Spend,Support Calls >= 4.5,654,929,0.989000
+Total Spend,Support Calls >= 4.5,654,930,0.989000
+Total Spend,Support Calls >= 4.5,654,931,0.989000
+Total Spend,Support Calls >= 4.5,654,932,0.989000
+Total Spend,Support Calls >= 4.5,654,933,0.989000
+Total Spend,Support Calls >= 4.5,654,934,0.989000
+Total Spend,Support Calls >= 4.5,654,935,0.989000
+Total Spend,Support Calls >= 4.5,654,936,0.989000
+Total Spend,Support Calls >= 4.5,654,937,0.988999
+Total Spend,Support Calls >= 4.5,654,938,0.988999
+Total Spend,Support Calls >= 4.5,654,939,0.988999
+Total Spend,Support Calls >= 4.5,654,940,0.988968
+Total Spend,Support Calls >= 4.5,654,941,0.988968
+Total Spend,Support Calls >= 4.5,654,942,0.988968
+Total Spend,Support Calls >= 4.5,654,943,0.988968
+Total Spend,Support Calls >= 4.5,654,944,0.988999
+Total Spend,Support Calls >= 4.5,654,945,0.988999
+Total Spend,Support Calls >= 4.5,654,946,0.988999
+Total Spend,Support Calls >= 4.5,654,947,0.988999
+Total Spend,Support Calls >= 4.5,654,948,0.989008
+Total Spend,Support Calls >= 4.5,654,949,0.989008
+Total Spend,Support Calls >= 4.5,654,950,0.989011
+Total Spend,Support Calls >= 4.5,654,951,0.989011
+Total Spend,Support Calls >= 4.5,654,952,0.989013
+Total Spend,Support Calls >= 4.5,654,953,0.989013
+Total Spend,Support Calls >= 4.5,654,954,0.989013
+Total Spend,Support Calls >= 4.5,654,955,0.989013
+Total Spend,Support Calls >= 4.5,654,956,0.989013
+Total Spend,Support Calls >= 4.5,654,957,0.989010
+Total Spend,Support Calls >= 4.5,654,958,0.989021
+Total Spend,Support Calls >= 4.5,654,959,0.989021
+Total Spend,Support Calls >= 4.5,654,960,0.989021
+Total Spend,Support Calls >= 4.5,654,961,0.989021
+Total Spend,Support Calls >= 4.5,654,962,0.989037
+Total Spend,Support Calls >= 4.5,654,963,0.989064
+Total Spend,Support Calls >= 4.5,654,964,0.989072
+Total Spend,Support Calls >= 4.5,654,965,0.989075
+Total Spend,Support Calls >= 4.5,654,966,0.989075
+Total Spend,Support Calls >= 4.5,654,967,0.989075
+Total Spend,Support Calls >= 4.5,654,968,0.989072
+Total Spend,Support Calls >= 4.5,654,969,0.989095
+Total Spend,Support Calls >= 4.5,654,970,0.989089
+Total Spend,Support Calls >= 4.5,654,971,0.989116
+Total Spend,Support Calls >= 4.5,654,972,0.989101
+Total Spend,Support Calls >= 4.5,654,973,0.989106
+Total Spend,Support Calls >= 4.5,654,974,0.989102
+Total Spend,Support Calls >= 4.5,654,975,0.989102
+Total Spend,Support Calls >= 4.5,654,976,0.989102
+Total Spend,Support Calls >= 4.5,654,977,0.989079
+Total Spend,Support Calls >= 4.5,654,978,0.989104
+Total Spend,Support Calls >= 4.5,654,979,0.989104
+Total Spend,Support Calls >= 4.5,654,980,0.989104
+Total Spend,Support Calls >= 4.5,654,981,0.989119
+Total Spend,Support Calls >= 4.5,654,982,0.989139
+Total Spend,Support Calls >= 4.5,654,983,0.989139
+Total Spend,Support Calls >= 4.5,654,984,0.989200
+Total Spend,Support Calls >= 4.5,654,985,0.989172
+Total Spend,Support Calls >= 4.5,654,986,0.989172
+Total Spend,Support Calls >= 4.5,654,987,0.989177
+Total Spend,Support Calls >= 4.5,654,988,0.989177
+Total Spend,Support Calls >= 4.5,654,989,0.989177
+Total Spend,Support Calls >= 4.5,654,990,0.989162
+Total Spend,Support Calls >= 4.5,654,991,0.989290
+Total Spend,Support Calls >= 4.5,654,992,0.989274
+Total Spend,Support Calls >= 4.5,654,993,0.989218
+Total Spend,Support Calls >= 4.5,654,994,0.989214
+Total Spend,Support Calls >= 4.5,654,995,0.989214
+Total Spend,Support Calls >= 4.5,654,996,0.989214
+Total Spend,Support Calls >= 4.5,654,997,0.989214
+Total Spend,Support Calls >= 4.5,654,998,0.989214
+Total Spend,Support Calls >= 4.5,654,999,0.989222
+Total Spend,Support Calls >= 4.5,654,1000,0.988965
+Last Interaction,all rows,2000,1,0.560039
+Last Interaction,all rows,2000,2,0.559846
+Last Interaction,all rows,2000,3,0.559839
+Last Interaction,all rows,2000,4,0.559864
+Last Interaction,all rows,2000,5,0.559884
+Last Interaction,all rows,2000,6,0.559885
+Last Interaction,all rows,2000,7,0.559865
+Last Interaction,all rows,2000,8,0.559854
+Last Interaction,all rows,2000,9,0.559856
+Last Interaction,all rows,2000,10,0.559870
+Last Interaction,all rows,2000,11,0.559860
+Last Interaction,all rows,2000,12,0.559867
+Last Interaction,all rows,2000,13,0.559876
+Last Interaction,all rows,2000,14,0.559903
+Last Interaction,all rows,2000,15,0.559932
+Last Interaction,all rows,2000,16,0.706067
+Last Interaction,all rows,2000,17,0.706635
+Last Interaction,all rows,2000,18,0.706870
+Last Interaction,all rows,2000,19,0.706927
+Last Interaction,all rows,2000,20,0.706966
+Last Interaction,all rows,2000,21,0.707052
+Last Interaction,all rows,2000,22,0.707077
+Last Interaction,all rows,2000,23,0.707086
+Last Interaction,all rows,2000,24,0.707097
+Last Interaction,all rows,2000,25,0.707092
+Last Interaction,all rows,2000,26,0.707106
+Last Interaction,all rows,2000,27,0.707114
+Last Interaction,all rows,2000,28,0.707127
+Last Interaction,all rows,2000,29,0.707190
+Last Interaction,all rows,2000,30,0.707299
+Last Interaction,Female,853,1,0.654023
+Last Interaction,Female,853,2,0.653887
+Last Interaction,Female,853,3,0.653914
+Last Interaction,Female,853,4,0.653944
+Last Interaction,Female,853,5,0.653957
+Last Interaction,Female,853,6,0.653948
+Last Interaction,Female,853,7,0.653942
+Last Interaction,Female,853,8,0.653947
+Last Interaction,Female,853,9,0.653954
+Last Interaction,Female,853,10,0.653956
+Last Interaction,Female,853,11,0.653945
+Last Interaction,Female,853,12,0.653948
+Last Interaction,Female,853,13,0.653983
+Last Interaction,Female,853,14,0.654050
+Last Interaction,Female,853,15,0.654101
+Last Interaction,Female,853,16,0.996678
+Last Interaction,Female,853,17,0.998049
+Last Interaction,Female,853,18,0.998622
+Last Interaction,Female,853,19,0.998774
+Last Interaction,Female,853,20,0.998897
+Last Interaction,Female,853,21,0.999055
+Last Interaction,Female,853,22,0.999149
+Last Interaction,Female,853,23,0.999182
+Last Interaction,Female,853,24,0.999212
+Last Interaction,Female,853,25,0.999194
+Last Interaction,Female,853,26,0.999194
+Last Interaction,Female,853,27,0.999194
+Last Interaction,Female,853,28,0.999194
+Last Interaction,Female,853,29,0.999194
+Last Interaction,Female,853,30,0.999193
+Last Interaction,Male,1147,1,0.490145
+Last Interaction,Male,1147,2,0.489910
+Last Interaction,Male,1147,3,0.489878
+Last Interaction,Male,1147,4,0.489899
+Last Interaction,Male,1147,5,0.489924
+Last Interaction,Male,1147,6,0.489933
+Last Interaction,Male,1147,7,0.489901
+Last Interaction,Male,1147,8,0.489879
+Last Interaction,Male,1147,9,0.489878
+Last Interaction,Male,1147,10,0.489900
+Last Interaction,Male,1147,11,0.489891
+Last Interaction,Male,1147,12,0.489900
+Last Interaction,Male,1147,13,0.489890
+Last Interaction,Male,1147,14,0.489888
+Last Interaction,Male,1147,15,0.489900
+Last Interaction,Male,1147,16,0.489946
+Last Interaction,Male,1147,17,0.489918
+Last Interaction,Male,1147,18,0.489900
+Last Interaction,Male,1147,19,0.489886
+Last Interaction,Male,1147,20,0.489862
+Last Interaction,Male,1147,21,0.489895
+Last Interaction,Male,1147,22,0.489870
+Last Interaction,Male,1147,23,0.489860
+Last Interaction,Male,1147,24,0.489857
+Last Interaction,Male,1147,25,0.489862
+Last Interaction,Male,1147,26,0.489886
+Last Interaction,Male,1147,27,0.489900
+Last Interaction,Male,1147,28,0.489922
+Last Interaction,Male,1147,29,0.490033
+Last Interaction,Male,1147,30,0.490224
+Gender,all rows,2000,Female,0.719557
+Gender,all rows,2000,Male,0.559880
+Gender,Last Interaction <= 15,1139,Female,0.508199
+Gender,Last Interaction <= 15,1139,Male,0.508259
+Gender,Last Interaction > 15,861,Female,0.999158
+Gender,Last Interaction > 15,861,Male,0.628168
+Subscription Type,all rows,2000,Basic,0.588748
+Subscription Type,all rows,2000,Standard,0.566370
+Subscription Type,all rows,2000,Premium,0.566391
+Subscription Type,Tenure <= 5,141,Basic,0.941149
+Subscription Type,Tenure <= 5,141,Standard,0.625308
+Subscription Type,Tenure <= 5,141,Premium,0.625421
+Subscription Type,Tenure > 5,1859,Basic,0.562019
+Subscription Type,Tenure > 5,1859,Standard,0.561899
+Subscription Type,Tenure > 5,1859,Premium,0.561914
+Contract Length,all rows,2000,Monthly,0.999970
+Contract Length,all rows,2000,Quarterly,0.552187
+Contract Length,all rows,2000,Annual,0.552168
+Contract Length,Support Calls < 4.5,1346,Monthly,0.999974
+Contract Length,Support Calls < 4.5,1346,Quarterly,0.339298
+Contract Length,Support Calls < 4.5,1346,Annual,0.339235
+Contract Length,Support Calls >= 4.5,654,Monthly,0.999962
+Contract Length,Support Calls >= 4.5,654,Quarterly,0.990334
+Contract Length,Support Calls >= 4.5,654,Annual,0.990408

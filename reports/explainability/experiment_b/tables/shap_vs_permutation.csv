@@ -1,0 +1,11 @@
+feature,mean_abs_shap,shap_rank,permutation_pr_auc_drop,permutation_rank,rank_difference
+Payment Delay,0.275682,1,0.365265,1,0
+Support Calls,0.143370,2,0.178643,2,0
+Tenure,0.098586,3,0.130886,3,0
+Gender,0.079117,4,0.091781,4,0
+Usage Frequency,0.069306,5,0.051704,5,0
+Total Spend,0.042411,6,0.034928,6,0
+Age,0.035215,7,0.017503,8,1
+Contract Length,0.031033,8,0.029751,7,-1
+Subscription Type,0.002216,9,0.000078,9,0
+Last Interaction,0.000371,10,-0.000000,10,0

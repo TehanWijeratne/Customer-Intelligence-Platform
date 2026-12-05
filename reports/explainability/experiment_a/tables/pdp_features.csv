@@ -1,0 +1,11 @@
+feature,stage2_mean_abs_shap,included,reason
+Age,0.075014,True,Stage 2 mean |SHAP| 0.075 >= 0.01; in a Phase 2 pair rule (suspected interaction)
+Tenure,0.014550,True,Stage 2 mean |SHAP| 0.015 >= 0.01; in a Phase 2 pair rule (suspected interaction)
+Usage Frequency,0.010432,True,Stage 2 mean |SHAP| 0.010 >= 0.01; in a Phase 2 pair rule (suspected interaction)
+Support Calls,0.179313,True,Stage 2 mean |SHAP| 0.179 >= 0.01; in a Phase 2 pair rule (suspected interaction)
+Payment Delay,0.068868,True,Stage 2 mean |SHAP| 0.069 >= 0.01
+Total Spend,0.121696,True,Stage 2 mean |SHAP| 0.122 >= 0.01
+Last Interaction,0.043371,True,Stage 2 mean |SHAP| 0.043 >= 0.01; in a Phase 2 pair rule (suspected interaction)
+Gender,0.042215,True,Stage 2 mean |SHAP| 0.042 >= 0.01; in a Phase 2 pair rule (suspected interaction)
+Subscription Type,0.004003,True,in a Phase 2 pair rule (suspected interaction)
+Contract Length,0.079866,True,Stage 2 mean |SHAP| 0.080 >= 0.01

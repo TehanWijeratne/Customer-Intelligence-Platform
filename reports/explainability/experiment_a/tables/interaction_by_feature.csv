@@ -1,0 +1,11 @@
+feature,mean_abs_shap,mean_abs_main_effect,mean_abs_interaction_part,mean_sum_abs_interaction_terms,interaction_share,strongest_partner,strongest_partner_mean_abs,mean_abs_within_feature_onehot_terms,stage2_methods_disagree,stage2_method_row_correlation
+Age,0.075014,0.103978,0.074220,0.105936,0.504663,Support Calls,0.091487,0.000000,False,0.962453
+Tenure,0.014550,0.021887,0.014664,0.030530,0.582451,Usage Frequency,0.020469,0.000000,True,0.869739
+Usage Frequency,0.010432,0.009360,0.010275,0.020858,0.690250,Tenure,0.020469,0.000000,True,0.940892
+Support Calls,0.179313,0.209073,0.120391,0.163741,0.439203,Age,0.091487,0.000000,False,0.989173
+Payment Delay,0.068868,0.102110,0.056428,0.076641,0.428759,Support Calls,0.045794,0.000000,False,0.993280
+Total Spend,0.121696,0.165571,0.086686,0.112219,0.403969,Support Calls,0.073016,0.000000,False,0.997499
+Last Interaction,0.043371,0.056922,0.040031,0.076717,0.574062,Gender,0.069356,0.000000,False,0.945430
+Gender,0.042215,0.041415,0.039717,0.072461,0.636314,Last Interaction,0.069356,0.000000,True,0.981741
+Subscription Type,0.004003,0.004735,0.004217,0.008523,0.642880,Tenure,0.008451,0.001034,True,0.969502
+Contract Length,0.079866,0.113025,0.062974,0.082984,0.423367,Support Calls,0.051287,0.004004,False,0.991238

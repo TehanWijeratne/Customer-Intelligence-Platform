@@ -1,0 +1,9 @@
+feature,level,rows,mean_shap,sd_shap,share_positive
+Gender,Female,1064,0.075447,0.067448,0.999060
+Gender,Male,936,-0.083288,0.074324,0.000000
+Subscription Type,Basic,660,0.002854,0.008414,0.998485
+Subscription Type,Premium,666,-0.001963,0.005087,0.007508
+Subscription Type,Standard,674,-0.001803,0.006971,0.016320
+Contract Length,Annual,674,-0.013483,0.044802,0.148368
+Contract Length,Monthly,670,0.033166,0.060551,0.923881
+Contract Length,Quarterly,656,-0.030920,0.034346,0.000000

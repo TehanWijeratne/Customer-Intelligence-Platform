@@ -1,0 +1,31 @@
+feature,outcome_at_threshold,rows,share_can_cross,median_abs_change_when_crossing,p25_abs_change,p75_abs_change,median_change_share_of_training_range
+Age,"non-churner, predicted stay",1053,0.064577,19.500000,11.500000,27.000000,0.414894
+Age,"churner, predicted churn",946,0.071882,7.500000,4.000000,11.000000,0.159574
+Age,"churner, predicted stay (FN)",1,0.000000,,,,
+Tenure,"non-churner, predicted stay",1053,0.139601,13.000000,7.000000,19.500000,0.220339
+Tenure,"churner, predicted churn",946,0.476744,19.000000,9.000000,28.000000,0.322034
+Tenure,"churner, predicted stay (FN)",1,1.000000,1.000000,1.000000,1.000000,0.016949
+Usage Frequency,"non-churner, predicted stay",1053,0.265907,12.000000,7.000000,19.000000,0.413793
+Usage Frequency,"churner, predicted churn",946,0.104651,2.000000,1.000000,4.000000,0.068966
+Usage Frequency,"churner, predicted stay (FN)",1,1.000000,1.000000,1.000000,1.000000,0.034483
+Support Calls,"non-churner, predicted stay",1053,0.148148,3.000000,2.000000,4.000000,0.300000
+Support Calls,"churner, predicted churn",946,0.568710,3.000000,2.000000,5.000000,0.300000
+Support Calls,"churner, predicted stay (FN)",1,1.000000,2.000000,2.000000,2.000000,0.200000
+Payment Delay,"non-churner, predicted stay",1053,0.401709,10.000000,5.500000,14.000000,0.333333
+Payment Delay,"churner, predicted churn",946,0.857294,7.000000,4.000000,11.000000,0.233333
+Payment Delay,"churner, predicted stay (FN)",1,1.000000,9.000000,9.000000,9.000000,0.300000
+Total Spend,"non-churner, predicted stay",1053,0.059829,203.000000,95.000000,354.000000,0.225556
+Total Spend,"churner, predicted churn",946,0.143763,191.000000,110.000000,299.500000,0.212222
+Total Spend,"churner, predicted stay (FN)",1,1.000000,151.000000,151.000000,151.000000,0.167778
+Last Interaction,"non-churner, predicted stay",1053,0.000000,,,,
+Last Interaction,"churner, predicted churn",946,0.000000,,,,
+Last Interaction,"churner, predicted stay (FN)",1,1.000000,15.000000,15.000000,15.000000,0.517241
+Gender,"non-churner, predicted stay",1053,0.088319,,,,
+Gender,"churner, predicted churn",946,0.250529,,,,
+Gender,"churner, predicted stay (FN)",1,1.000000,,,,
+Subscription Type,"non-churner, predicted stay",1053,0.006648,,,,
+Subscription Type,"churner, predicted churn",946,0.005285,,,,
+Subscription Type,"churner, predicted stay (FN)",1,0.000000,,,,
+Contract Length,"non-churner, predicted stay",1053,0.062678,,,,
+Contract Length,"churner, predicted churn",946,0.096195,,,,
+Contract Length,"churner, predicted stay (FN)",1,1.000000,,,,

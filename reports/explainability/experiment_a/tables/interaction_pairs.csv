@@ -1,0 +1,46 @@
+pair,feature_1,feature_2,mean_abs_interaction,ci_low,ci_high,rank,rank_ci_low,rank_ci_high,share_resamples_same_rank,mean_interaction,share_of_all_pair_interaction,strength
+Age x Support Calls,Age,Support Calls,0.091487,0.087292,0.095921,1,1,1,1.000000,-0.050243,0.121884,clear
+Support Calls x Total Spend,Support Calls,Total Spend,0.073016,0.069699,0.076425,2,2,3,0.948000,-0.034084,0.097276,clear
+Last Interaction x Gender,Last Interaction,Gender,0.069356,0.066956,0.071778,3,2,3,0.948000,-0.026614,0.092399,clear
+Support Calls x Contract Length,Support Calls,Contract Length,0.051287,0.047725,0.055017,4,4,5,0.970000,-0.025195,0.068327,clear
+Support Calls x Payment Delay,Support Calls,Payment Delay,0.045794,0.042432,0.049530,5,4,5,0.970000,-0.021911,0.061009,clear
+Age x Total Spend,Age,Total Spend,0.037752,0.034589,0.041045,6,6,7,0.765000,-0.018740,0.050295,clear
+Total Spend x Contract Length,Total Spend,Contract Length,0.036073,0.033238,0.039019,7,6,8,0.687000,-0.014856,0.048058,clear
+Payment Delay x Total Spend,Payment Delay,Total Spend,0.033120,0.030431,0.036181,8,7,8,0.905000,-0.014714,0.044124,clear
+Support Calls x Last Interaction,Support Calls,Last Interaction,0.025698,0.023935,0.027430,9,9,11,0.489000,-0.008636,0.034236,clear
+Age x Contract Length,Age,Contract Length,0.025529,0.022859,0.028445,10,9,12,0.356000,-0.013221,0.034011,clear
+Payment Delay x Contract Length,Payment Delay,Contract Length,0.023492,0.020691,0.026465,11,9,14,0.302000,-0.011207,0.031297,clear
+Support Calls x Gender,Support Calls,Gender,0.023044,0.021582,0.024477,12,10,13,0.396000,-0.008585,0.030701,clear
+Age x Payment Delay,Age,Payment Delay,0.022482,0.020083,0.025348,13,10,14,0.393000,-0.012642,0.029951,clear
+Tenure x Usage Frequency,Tenure,Usage Frequency,0.020469,0.018702,0.022234,14,12,14,0.849000,-0.007100,0.027270,clear
+Total Spend x Last Interaction,Total Spend,Last Interaction,0.017784,0.016445,0.019195,15,15,15,0.989000,-0.004622,0.023693,clear
+Total Spend x Gender,Total Spend,Gender,0.015875,0.014763,0.017065,16,16,16,0.998000,-0.005440,0.021149,clear
+Age x Last Interaction,Age,Last Interaction,0.012984,0.011518,0.014542,17,17,19,0.829000,-0.006520,0.017298,clear
+Last Interaction x Contract Length,Last Interaction,Contract Length,0.011957,0.010889,0.013194,18,17,20,0.423000,-0.003634,0.015930,clear
+Age x Gender,Age,Gender,0.011508,0.010302,0.012779,19,18,21,0.346000,-0.005265,0.015332,clear
+Payment Delay x Last Interaction,Payment Delay,Last Interaction,0.011391,0.010015,0.012927,20,17,21,0.412000,-0.004849,0.015175,clear
+Payment Delay x Gender,Payment Delay,Gender,0.010246,0.009138,0.011527,21,20,23,0.408000,-0.004768,0.013650,weak
+Gender x Contract Length,Gender,Contract Length,0.010233,0.009288,0.011289,22,20,23,0.427000,-0.003618,0.013633,weak
+Tenure x Support Calls,Tenure,Support Calls,0.009065,0.008098,0.010212,23,21,24,0.719000,-0.002460,0.012077,weak
+Tenure x Subscription Type,Tenure,Subscription Type,0.008451,0.007499,0.009548,24,23,24,0.836000,-0.003917,0.011259,weak
+Tenure x Total Spend,Tenure,Total Spend,0.005749,0.005136,0.006433,25,25,27,0.615000,-0.001162,0.007659,weak
+Usage Frequency x Support Calls,Usage Frequency,Support Calls,0.005483,0.004853,0.006215,26,25,27,0.463000,-0.001941,0.007305,weak
+Age x Tenure,Age,Tenure,0.005301,0.004368,0.006416,27,25,27,0.606000,-0.002874,0.007062,weak
+Tenure x Contract Length,Tenure,Contract Length,0.003923,0.003316,0.004567,28,28,31,0.496000,-0.001097,0.005226,weak
+Usage Frequency x Total Spend,Usage Frequency,Total Spend,0.003760,0.003338,0.004271,29,28,31,0.389000,-0.001162,0.005009,weak
+Tenure x Payment Delay,Tenure,Payment Delay,0.003592,0.002958,0.004296,30,28,31,0.286000,-0.001333,0.004786,weak
+Age x Usage Frequency,Age,Usage Frequency,0.003541,0.002920,0.004256,31,28,31,0.451000,-0.001610,0.004718,weak
+Support Calls x Subscription Type,Support Calls,Subscription Type,0.002607,0.002094,0.003233,32,31,36,0.535000,-0.000900,0.003474,weak
+Usage Frequency x Contract Length,Usage Frequency,Contract Length,0.002474,0.002115,0.002859,33,32,36,0.356000,-0.000697,0.003297,weak
+Tenure x Gender,Tenure,Gender,0.002340,0.001982,0.002777,34,32,35,0.369000,-0.000737,0.003117,negligible
+Usage Frequency x Payment Delay,Usage Frequency,Payment Delay,0.002332,0.001870,0.002862,35,32,36,0.200000,-0.000722,0.003107,negligible
+Tenure x Last Interaction,Tenure,Last Interaction,0.002170,0.001776,0.002686,36,33,36,0.615000,-0.001120,0.002891,negligible
+Usage Frequency x Gender,Usage Frequency,Gender,0.001716,0.001456,0.002044,37,37,38,0.926000,-0.000547,0.002287,negligible
+Usage Frequency x Last Interaction,Usage Frequency,Last Interaction,0.001541,0.001248,0.001960,38,38,40,0.772000,-0.000554,0.002052,negligible
+Total Spend x Subscription Type,Total Spend,Subscription Type,0.001308,0.001131,0.001519,39,38,40,0.527000,-0.000306,0.001743,negligible
+Age x Subscription Type,Age,Subscription Type,0.001287,0.000966,0.001696,40,37,41,0.459000,-0.000439,0.001715,negligible
+Subscription Type x Contract Length,Subscription Type,Contract Length,0.000999,0.000755,0.001345,41,40,42,0.699000,-0.000383,0.001331,negligible
+Payment Delay x Subscription Type,Payment Delay,Subscription Type,0.000834,0.000635,0.001101,42,41,42,0.787000,-0.000236,0.001111,negligible
+Gender x Subscription Type,Gender,Subscription Type,0.000604,0.000466,0.000747,43,43,44,0.897000,-0.000102,0.000805,negligible
+Last Interaction x Subscription Type,Last Interaction,Subscription Type,0.000555,0.000442,0.000677,44,43,44,0.911000,-0.000129,0.000739,negligible
+Usage Frequency x Subscription Type,Usage Frequency,Subscription Type,0.000400,0.000362,0.000439,45,45,45,0.999000,-0.000031,0.000533,negligible

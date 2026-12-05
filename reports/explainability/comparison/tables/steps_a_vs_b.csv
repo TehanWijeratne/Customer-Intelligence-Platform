@@ -1,0 +1,13 @@
+experiment,feature,phase2_churn_rate_step,phase2_churn_rate_jump,phase2_jump_ci_low,phase2_jump_ci_high,stage3_shap_step,stage3_shap_step_size,stage4_pdp_step,stage4_pdp_jump,shap_step_matches_phase2,pdp_step_matches_phase2
+A,Age,50 -> 51,0.642419,0.634272,0.650454,50 -> 51,0.322602,50 -> 51,0.470264,True,True
+A,Tenure,5 -> 6,-0.109768,-0.125714,-0.093727,5 -> 6,-0.040839,5 -> 6,-0.108512,True,True
+A,Usage Frequency,9 -> 10,-0.065487,-0.076843,-0.054103,9 -> 10,-0.016318,9 -> 10,-0.068708,True,True
+A,Support Calls,4 -> 5,0.362166,0.356501,0.367778,4 -> 5,0.256852,4 -> 5,0.180984,True,True
+A,Payment Delay,20 -> 21,0.534440,0.526960,0.541891,20 -> 21,0.291113,20 -> 21,0.444035,True,True
+A,Last Interaction,15 -> 16,0.168685,0.157503,0.179793,15 -> 16,0.085027,15 -> 16,0.146135,True,True
+B,Age,50 -> 51,0.073912,0.035648,0.111865,50 -> 51,0.090831,50 -> 51,0.060905,True,True
+B,Tenure,23 -> 24,0.282528,0.241446,0.322055,23 -> 24,0.223369,23 -> 24,0.276356,True,True
+B,Usage Frequency,5 -> 6,-0.153038,-0.182015,-0.123698,5 -> 6,-0.171361,5 -> 6,-0.114428,True,True
+B,Support Calls,4 -> 5,0.286251,0.268798,0.303422,4 -> 5,0.270305,4 -> 5,0.285801,True,True
+B,Payment Delay,15 -> 16,0.477835,0.452309,0.502002,15 -> 16,0.396361,15 -> 16,0.403592,True,True
+B,Last Interaction,9 -> 10,-0.028430,-0.058493,0.001705,1 -> 2,-0.000442,not included,,False,False

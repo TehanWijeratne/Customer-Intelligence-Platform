@@ -1,0 +1,40 @@
+{
+  "experiment": "experiment_a",
+  "label": "Experiment A (training file)",
+  "model": "random_forest_tuned",
+  "threshold": 0.18,
+  "rule": "predicted churn when probability >= threshold",
+  "sample_rows": 2000,
+  "cases": 14,
+  "cases_match_stage3": true,
+  "candidate_values_per_feature": {
+    "Age": 48,
+    "Tenure": 60,
+    "Usage Frequency": 30,
+    "Support Calls": 11,
+    "Payment Delay": 31,
+    "Total Spend": 11594,
+    "Last Interaction": 30,
+    "Gender": 2,
+    "Subscription Type": 3,
+    "Contract Length": 3
+  },
+  "total_spend_resolution": 0.01,
+  "own_prediction_reproduced_max_gap": "0.0e+00",
+  "cases_no_single_feature_crosses": [
+    "CC-1",
+    "CC-2"
+  ],
+  "sample_no_single_feature_crosses": [
+    {
+      "outcome_at_threshold": "churner, predicted churn",
+      "rows": 1134,
+      "rows_no_single_feature_crosses": 886
+    },
+    {
+      "outcome_at_threshold": "non-churner, predicted stay",
+      "rows": 866,
+      "rows_no_single_feature_crosses": 0
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "a": {
+    "model": "random_forest_tuned",
+    "checks": {
+      "model": "random_forest_tuned",
+      "model_class": "RandomForestClassifier",
+      "tuned_params": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "spend_mode": "original",
+      "features": [
+        "Age",
+        "Tenure",
+        "Usage Frequency",
+        "Support Calls",
+        "Payment Delay",
+        "Total Spend",
+        "Last Interaction",
+        "Gender",
+        "Subscription Type",
+        "Contract Length"
+      ],
+      "customer_id_excluded": true,
+      "holdout_id_md5": "4c45c6678f59d9ee0ee169a128e72e0d",
+      "holdout_rows": 88167,
+      "holdout_fp_fn_at_0.5": [
+        3,
+        5
+      ],
+      "holdout_reproduces_phase3": true
+    },
+    "load_and_verify_s": 1.5439878999968641,
+    "explained_rows": 100,
+    "shap": {
+      "path_dependent": {
+        "background_rows": 0,
+        "background_rows_used": 0,
+        "init_s": 0.03734670000267215,
+        "explain_s": 3.3113744000002043,
+        "s_per_row": 0.03311374400000204,
+        "base_value": 0.5671215034097511,
+        "max_additivity_error": 7.327471962526033e-15,
+        "est_s_2000_rows": 66.22748800000409,
+        "est_s_500_rows": 16.55687200000102
+      },
+      "interventional_bg100": {
+        "background_rows": 100,
+        "background_rows_used": 100,
+        "init_s": 0.05215930000122171,
+        "explain_s": 3.887033099999826,
+        "s_per_row": 0.03887033099999826,
+        "base_value": 0.5700594894677761,
+        "max_additivity_error": 2.30689397584527e-08,
+        "est_s_2000_rows": 77.74066199999652,
+        "est_s_500_rows": 19.43516549999913
+      },
+      "interventional_bg500": {
+        "background_rows": 500,
+        "background_rows_used": 500,
+        "init_s": 0.07090210000023944,
+        "explain_s": 20.13715979999688,
+        "s_per_row": 0.2013715979999688,
+        "base_value": 0.5680500686629616,
+        "max_additivity_error": 2.1734685384799945e-08,
+        "est_s_2000_rows": 402.7431959999376,
+        "est_s_500_rows": 100.6857989999844
+      }
+    },
+    "repeat_identical": true,
+    "interaction_values": {
+      "rows": 20,
+      "s": 14.300652699996135,
+      "est_s_500_rows": 357.5163174999034
+    },
+    "predict_proba": {
+      "rows": 20000,
+      "s": 0.14146890000120038,
+      "est_s_per_100k_predictions": 0.7073445000060019
+    }
+  },
+  "b": {
+    "model": "random_forest_tuned",
+    "checks": {
+      "model": "random_forest_tuned",
+      "model_class": "RandomForestClassifier",
+      "tuned_params": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "spend_mode": "original",
+      "features": [
+        "Age",
+        "Tenure",
+        "Usage Frequency",
+        "Support Calls",
+        "Payment Delay",
+        "Total Spend",
+        "Last Interaction",
+        "Gender",
+        "Subscription Type",
+        "Contract Length"
+      ],
+      "customer_id_excluded": true,
+      "holdout_id_md5": "f9c29b2fa3d39a4cd7e0180b03056d83",
+      "holdout_rows": 12875,
+      "holdout_fp_fn_at_0.5": [
+        2,
+        2
+      ],
+      "holdout_reproduces_phase3": true
+    },
+    "load_and_verify_s": 0.39743170000292594,
+    "explained_rows": 100,
+    "shap": {
+      "path_dependent": {
+        "background_rows": 0,
+        "background_rows_used": 0,
+        "init_s": 0.028896899995743297,
+        "explain_s": 1.8454014000017196,
+        "s_per_row": 0.018454014000017196,
+        "base_value": 0.4733946290219229,
+        "max_additivity_error": 5.162537064506978e-15,
+        "est_s_2000_rows": 36.90802800003439,
+        "est_s_500_rows": 9.227007000008598
+      },
+      "interventional_bg100": {
+        "background_rows": 100,
+        "background_rows_used": 100,
+        "init_s": 0.04543460000422783,
+        "explain_s": 4.345208500002627,
+        "s_per_row": 0.04345208500002627,
+        "base_value": 0.46942077380952396,
+        "max_additivity_error": 1.3723473024640498e-08,
+        "est_s_2000_rows": 86.90417000005255,
+        "est_s_500_rows": 21.726042500013136
+      },
+      "interventional_bg500": {
+        "background_rows": 500,
+        "background_rows_used": 500,
+        "init_s": 0.05904040000314126,
+        "explain_s": 19.114688300003763,
+        "s_per_row": 0.19114688300003763,
+        "base_value": 0.4751307828282828,
+        "max_additivity_error": 1.3818986066560512e-08,
+        "est_s_2000_rows": 382.29376600007527,
+        "est_s_500_rows": 95.57344150001882
+      }
+    },
+    "repeat_identical": true,
+    "interaction_values": {
+      "rows": 20,
+      "s": 8.302639499997895,
+      "est_s_500_rows": 207.56598749994737
+    },
+    "predict_proba": {
+      "rows": 20000,
+      "s": 0.14664949999860255,
+      "est_s_per_100k_predictions": 0.7332474999930128
+    }
+  },
+  "machine": {
+    "python": "3.12.0",
+    "cpu_count": 4,
+    "platform": "Windows-11-10.0.22631-SP0",
+    "shap": "0.54.1",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "note": "timings are machine-specific and vary between runs"
+  }
+}

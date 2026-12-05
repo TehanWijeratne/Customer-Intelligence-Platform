@@ -1,0 +1,7 @@
+support_calls_band,age_below_10x_support_calls,rows,mean_pair_interaction,ci_low,ci_high,share_positive,post_hoc
+SC 0-1,True,0,,,,,True
+SC 0-1,False,620,-0.036338,-0.041652,-0.031030,0.132258,True
+SC 2-5,True,161,0.150402,0.127616,0.174366,0.968944,True
+SC 2-5,False,683,-0.081373,-0.088445,-0.074860,0.161054,True
+SC 6+,True,523,-0.082755,-0.095864,-0.070687,0.246654,True
+SC 6+,False,13,-0.254885,-0.329807,-0.197479,0.000000,True

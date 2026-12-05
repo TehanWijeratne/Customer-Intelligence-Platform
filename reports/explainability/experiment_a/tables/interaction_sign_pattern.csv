@@ -1,0 +1,9 @@
+pair,both_push_up_rows,both_push_up_mean_interaction,both_push_down_rows,both_push_down_mean_interaction,push_opposite_ways_rows,push_opposite_ways_mean_interaction,pattern
+Age x Support Calls,533,-0.089138,530,-0.034383,937,-0.037090,mixed
+Support Calls x Total Spend,295,-0.234727,1103,-0.033188,602,0.062598,mixed
+Last Interaction x Gender,809,-0.051352,579,0.014105,612,-0.032437,opposes the shared push (floor/ceiling-like)
+Support Calls x Contract Length,228,-0.240123,1144,-0.018177,628,0.040051,mixed
+Support Calls x Payment Delay,207,-0.248282,1138,-0.013611,655,0.035208,mixed
+Age x Total Spend,351,-0.134157,550,-0.010398,1099,0.013947,mixed
+Tenure x Usage Frequency,463,-0.025129,898,0.003700,639,-0.009216,opposes the shared push (floor/ceiling-like)
+Tenure x Subscription Type,408,-0.015318,874,0.001162,718,-0.003620,opposes the shared push (floor/ceiling-like)

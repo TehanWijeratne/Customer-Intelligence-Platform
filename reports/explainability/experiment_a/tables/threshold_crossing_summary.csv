@@ -1,0 +1,21 @@
+feature,outcome_at_threshold,rows,share_can_cross,median_abs_change_when_crossing,p25_abs_change,p75_abs_change,median_change_share_of_training_range
+Age,"churner, predicted churn",1134,0.064374,11.000000,5.000000,14.000000,0.234043
+Age,"non-churner, predicted stay",866,1.000000,9.000000,5.000000,16.000000,0.191489
+Tenure,"churner, predicted churn",1134,0.004409,4.000000,3.000000,6.000000,0.067797
+Tenure,"non-churner, predicted stay",866,0.467667,22.000000,10.000000,33.000000,0.372881
+Usage Frequency,"churner, predicted churn",1134,0.003527,5.500000,4.750000,6.250000,0.189655
+Usage Frequency,"non-churner, predicted stay",866,0.184758,10.500000,5.000000,15.250000,0.362069
+Support Calls,"churner, predicted churn",1134,0.085538,4.000000,2.000000,5.000000,0.400000
+Support Calls,"non-churner, predicted stay",866,1.000000,2.000000,1.000000,4.000000,0.200000
+Payment Delay,"churner, predicted churn",1134,0.020282,6.000000,2.500000,8.000000,0.200000
+Payment Delay,"non-churner, predicted stay",866,1.000000,11.000000,6.000000,16.000000,0.366667
+Total Spend,"churner, predicted churn",1134,0.033510,157.510000,86.970000,268.260000,0.175011
+Total Spend,"non-churner, predicted stay",866,1.000000,260.740000,135.367500,378.190000,0.289711
+Last Interaction,"churner, predicted churn",1134,0.012346,10.500000,5.000000,13.500000,0.362069
+Last Interaction,"non-churner, predicted stay",866,0.324480,9.000000,4.000000,12.000000,0.310345
+Gender,"churner, predicted churn",1134,0.012346,,,,
+Gender,"non-churner, predicted stay",866,0.353349,,,,
+Subscription Type,"churner, predicted churn",1134,0.000882,,,,
+Subscription Type,"non-churner, predicted stay",866,0.058891,,,,
+Contract Length,"churner, predicted churn",1134,0.025573,,,,
+Contract Length,"non-churner, predicted stay",866,1.000000,,,,

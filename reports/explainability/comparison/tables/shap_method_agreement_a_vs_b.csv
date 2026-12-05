@@ -1,0 +1,21 @@
+experiment,feature,rank_path_dependent,rank_interventional,relative_difference,row_correlation,substantial_disagreement,interaction_share
+A,Support Calls,1,1,0.160637,0.989173,False,0.439203
+A,Total Spend,2,2,0.230128,0.997499,False,0.403969
+A,Contract Length,3,4,0.095881,0.991238,False,0.423367
+A,Age,4,3,0.050870,0.962453,False,0.504663
+A,Payment Delay,5,5,0.078696,0.993280,False,0.428759
+A,Last Interaction,6,7,0.222096,0.945430,False,0.574062
+A,Gender,7,6,0.318496,0.981741,True,0.636314
+A,Tenure,8,8,0.472170,0.869739,True,0.582451
+A,Usage Frequency,9,9,0.617326,0.940892,True,0.690250
+A,Subscription Type,10,10,0.638634,0.969502,True,0.642880
+B,Payment Delay,1,1,0.030033,0.999500,False,0.425591
+B,Support Calls,2,2,0.002732,0.998731,False,0.504134
+B,Tenure,3,3,0.071817,0.995727,False,0.578808
+B,Gender,4,4,0.001773,0.998574,False,0.601236
+B,Usage Frequency,5,5,0.104183,0.997307,False,0.553581
+B,Total Spend,6,6,0.072086,0.993158,False,0.645494
+B,Age,7,7,0.027771,0.979668,False,0.596379
+B,Contract Length,8,8,0.095872,0.991601,False,0.700235
+B,Subscription Type,9,9,0.121467,0.965994,False,0.640719
+B,Last Interaction,10,10,0.056640,0.968579,False,0.740386

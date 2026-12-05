@@ -1,0 +1,21 @@
+pair,measure,condition_1,condition_1_true,condition_2,condition_2_true,rows,mean,ci_low,ci_high,share_positive
+Age x Support Calls,pair total interaction,Support Calls >= 2,True,Age < 10 x Support Calls,True,684,-0.027874,-0.042071,-0.015081,0.416667
+Age x Support Calls,pair total interaction,Support Calls >= 2,True,Age < 10 x Support Calls,False,696,-0.084613,-0.091527,-0.076781,0.158046
+Age x Support Calls,pair total interaction,Support Calls >= 2,False,Age < 10 x Support Calls,True,0,,,,
+Age x Support Calls,pair total interaction,Support Calls >= 2,False,Age < 10 x Support Calls,False,620,-0.036338,-0.041788,-0.030807,0.132258
+Last Interaction x Gender,pair total interaction,Gender = Female,True,Last Interaction > 15,True,293,0.118001,0.110075,0.126623,1.000000
+Last Interaction x Gender,pair total interaction,Gender = Female,True,Last Interaction > 15,False,560,-0.059825,-0.062835,-0.056798,0.000000
+Last Interaction x Gender,pair total interaction,Gender = Female,False,Last Interaction > 15,True,568,-0.109978,-0.114931,-0.104827,0.000000
+Last Interaction x Gender,pair total interaction,Gender = Female,False,Last Interaction > 15,False,579,0.014105,0.013445,0.014853,1.000000
+Tenure x Usage Frequency,pair total interaction,Usage Frequency < 10,True,Tenure 12-24,True,83,0.139018,0.121749,0.160489,1.000000
+Tenure x Usage Frequency,pair total interaction,Usage Frequency < 10,True,Tenure 12-24,False,482,-0.012562,-0.013218,-0.011847,0.002075
+Tenure x Usage Frequency,pair total interaction,Usage Frequency < 10,False,Tenure 12-24,True,330,-0.065170,-0.069950,-0.060374,0.000000
+Tenure x Usage Frequency,pair total interaction,Usage Frequency < 10,False,Tenure 12-24,False,1105,0.001648,0.001580,0.001718,0.996380
+Tenure x Subscription Type,pair total interaction,Subscription Type = Basic,True,Tenure <= 5,True,27,0.131950,0.106720,0.163279,1.000000
+Tenure x Subscription Type,pair total interaction,Subscription Type = Basic,True,Tenure <= 5,False,599,-0.009820,-0.010363,-0.009244,0.000000
+Tenure x Subscription Type,pair total interaction,Subscription Type = Basic,False,Tenure <= 5,True,114,-0.056868,-0.064226,-0.050025,0.000000
+Tenure x Subscription Type,pair total interaction,Subscription Type = Basic,False,Tenure <= 5,False,1260,0.000769,0.000729,0.000807,0.990476
+Subscription Type_Basic (one-hot column) x Tenure,"pair total interaction, one column only",Subscription Type = Basic,True,Tenure <= 5,True,27,0.104502,0.086048,0.127411,1.000000
+Subscription Type_Basic (one-hot column) x Tenure,"pair total interaction, one column only",Subscription Type = Basic,True,Tenure <= 5,False,599,-0.006863,-0.007228,-0.006483,0.000000
+Subscription Type_Basic (one-hot column) x Tenure,"pair total interaction, one column only",Subscription Type = Basic,False,Tenure <= 5,True,114,-0.051119,-0.057397,-0.045392,0.000000
+Subscription Type_Basic (one-hot column) x Tenure,"pair total interaction, one column only",Subscription Type = Basic,False,Tenure <= 5,False,1260,0.000671,0.000642,0.000700,0.996825

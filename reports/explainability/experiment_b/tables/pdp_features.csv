@@ -1,0 +1,11 @@
+feature,stage2_mean_abs_shap,included,reason
+Age,0.035215,True,Stage 2 mean |SHAP| 0.035 >= 0.01
+Tenure,0.098586,True,Stage 2 mean |SHAP| 0.099 >= 0.01
+Usage Frequency,0.069306,True,Stage 2 mean |SHAP| 0.069 >= 0.01
+Support Calls,0.143370,True,Stage 2 mean |SHAP| 0.143 >= 0.01
+Payment Delay,0.275682,True,Stage 2 mean |SHAP| 0.276 >= 0.01
+Total Spend,0.042411,True,Stage 2 mean |SHAP| 0.042 >= 0.01
+Last Interaction,0.000371,False,Stage 2 mean |SHAP| below 0.01 and in no pair rule
+Gender,0.079117,True,Stage 2 mean |SHAP| 0.079 >= 0.01
+Subscription Type,0.002216,False,Stage 2 mean |SHAP| below 0.01 and in no pair rule
+Contract Length,0.031033,True,Stage 2 mean |SHAP| 0.031 >= 0.01

@@ -1,0 +1,11 @@
+feature,mean_abs_path_dependent,mean_abs_interventional,difference_interv_minus_path,relative_difference,rank_path_dependent,rank_interventional,row_correlation,mean_abs_row_difference,max_abs_row_difference,substantial_disagreement,disagreement_reasons
+Payment Delay,0.276710,0.268399,-0.008310,0.030033,1,1,0.999500,0.010497,0.031200,False,
+Support Calls,0.140238,0.139855,-0.000383,0.002732,2,2,0.998731,0.007615,0.027810,False,
+Tenure,0.099632,0.106787,0.007155,0.071817,3,3,0.995727,0.011314,0.032080,False,
+Gender,0.082190,0.082336,0.000146,0.001773,4,4,0.998574,0.006443,0.021101,False,
+Usage Frequency,0.071671,0.064204,-0.007467,0.104183,5,5,0.997307,0.008513,0.056269,False,
+Total Spend,0.040137,0.043030,0.002893,0.072086,6,6,0.993158,0.005129,0.041367,False,
+Age,0.037598,0.036554,-0.001044,0.027771,7,7,0.979668,0.006026,0.057996,False,
+Contract Length,0.029689,0.032535,0.002846,0.095872,8,8,0.991601,0.004746,0.048307,False,
+Subscription Type,0.002454,0.002752,0.000298,0.121467,9,9,0.965994,0.000701,0.028269,False,
+Last Interaction,0.000355,0.000335,-0.000020,0.056640,10,10,0.968579,0.000123,0.000928,False,

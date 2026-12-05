@@ -1,0 +1,99 @@
+{
+  "experiment": "experiment_b",
+  "label": "Experiment B (testing file)",
+  "model": "random_forest_tuned",
+  "rows": 2000,
+  "method": "path-dependent TreeSHAP interaction values (churn class, probability scale)",
+  "processes": 4,
+  "base_value": 0.473395,
+  "checks": {
+    "rows_sum_to_shap_values": "1e-14",
+    "total_plus_base_equals_prediction": "1e-14",
+    "symmetric": "1e-15"
+  },
+  "row_sums_vs_saved_stage2_shap_max_gap": "5.0e-07",
+  "criteria": {
+    "clear": "bootstrap 95% CI lower bound of mean |pair total| >= 0.01",
+    "weak": "... >= 0.002",
+    "negligible": "below that",
+    "suspected pair evidence": "strength plus rule-cell mean pair interaction CI above 0 (toward churn)"
+  },
+  "top_pairs": [
+    {
+      "pair": "Support Calls x Payment Delay",
+      "mean_abs_interaction": 0.09304,
+      "ci_low": 0.089838,
+      "ci_high": 0.096067,
+      "rank_ci_low": 1,
+      "rank_ci_high": 1,
+      "strength": "clear"
+    },
+    {
+      "pair": "Payment Delay x Gender",
+      "mean_abs_interaction": 0.088052,
+      "ci_low": 0.085843,
+      "ci_high": 0.090166,
+      "rank_ci_low": 2,
+      "rank_ci_high": 2,
+      "strength": "clear"
+    },
+    {
+      "pair": "Tenure x Payment Delay",
+      "mean_abs_interaction": 0.081227,
+      "ci_low": 0.078057,
+      "ci_high": 0.084455,
+      "rank_ci_low": 3,
+      "rank_ci_high": 3,
+      "strength": "clear"
+    },
+    {
+      "pair": "Tenure x Support Calls",
+      "mean_abs_interaction": 0.075179,
+      "ci_low": 0.072359,
+      "ci_high": 0.07785,
+      "rank_ci_low": 4,
+      "rank_ci_high": 4,
+      "strength": "clear"
+    },
+    {
+      "pair": "Age x Usage Frequency",
+      "mean_abs_interaction": 0.053143,
+      "ci_low": 0.050747,
+      "ci_high": 0.055472,
+      "rank_ci_low": 5,
+      "rank_ci_high": 6,
+      "strength": "clear"
+    }
+  ],
+  "strength_counts": {
+    "clear": 22,
+    "negligible": 15,
+    "weak": 8
+  },
+  "sign_pattern": [
+    {
+      "pair": "Support Calls x Payment Delay",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Payment Delay x Gender",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Tenure x Payment Delay",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Tenure x Support Calls",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Age x Usage Frequency",
+      "pattern": "mixed"
+    },
+    {
+      "pair": "Support Calls x Gender",
+      "pattern": "mixed"
+    }
+  ]
+}

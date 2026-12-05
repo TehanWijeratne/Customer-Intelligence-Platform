@@ -1,0 +1,101 @@
+{
+  "inputs": "saved Phase 2-4 outputs only; no model loaded, no data re-read, nothing retrained or pooled",
+  "rows": {
+    "train": 440832,
+    "test": 64374
+  },
+  "churn_rate": {
+    "A": 0.567107,
+    "B": 0.473685
+  },
+  "max_feature_feature_spearman": {
+    "a": {
+      "max_abs_rho": 0.199095,
+      "pair": "Support Calls x Total Spend"
+    },
+    "b": {
+      "max_abs_rho": 0.062399,
+      "pair": "Payment Delay x Gender"
+    }
+  },
+  "rank_agreement": {
+    "within A: Phase 2 |effect| vs Phase 4 mean |SHAP|": 0.975758,
+    "within A: Phase 3 permutation vs Phase 4 mean |SHAP|": 0.987879,
+    "within A: Phase 2 |effect| vs Phase 3 permutation": 0.987879,
+    "within B: Phase 2 |effect| vs Phase 4 mean |SHAP|": 1.0,
+    "within B: Phase 3 permutation vs Phase 4 mean |SHAP|": 0.987879,
+    "within B: Phase 2 |effect| vs Phase 3 permutation": 0.987879,
+    "across files: Phase 2 |effect|, A vs B": 0.333333,
+    "across files: Phase 3 permutation, A vs B": 0.272727,
+    "across files: Phase 4 mean |SHAP|, A vs B": 0.187879
+  },
+  "top3_shap": {
+    "A": [
+      "Support Calls",
+      "Total Spend",
+      "Contract Length"
+    ],
+    "B": [
+      "Payment Delay",
+      "Support Calls",
+      "Tenure"
+    ]
+  },
+  "method_agreement": {
+    "A": {
+      "rows": 500,
+      "spearman_rank_correlation": 0.975758,
+      "kendall_tau": 0.911111,
+      "same_top3": false,
+      "share_rows_same_top_feature": 0.814,
+      "features_with_substantial_disagreement": [
+        "Gender",
+        "Tenure",
+        "Usage Frequency",
+        "Subscription Type"
+      ]
+    },
+    "B": {
+      "rows": 500,
+      "spearman_rank_correlation": 1.0,
+      "kendall_tau": 1.0,
+      "same_top3": true,
+      "share_rows_same_top_feature": 0.96,
+      "features_with_substantial_disagreement": []
+    }
+  },
+  "steps_matching_phase2": {
+    "A": {
+      "shap": 6,
+      "pdp": 6,
+      "features": 6
+    },
+    "B": {
+      "shap": 5,
+      "pdp": 5,
+      "features": 6
+    }
+  },
+  "pdp_features_flagged": {
+    "A": "10 of 10",
+    "B": "8 of 8"
+  },
+  "files": [
+    "dataset_a_vs_b.csv",
+    "importance_a_vs_b.csv",
+    "interaction_by_feature_a_vs_b.csv",
+    "interactions_a_vs_b.csv",
+    "pdp_ice_a_vs_b.csv",
+    "performance_a_vs_b.csv",
+    "rank_agreement.csv",
+    "shap_method_agreement_a_vs_b.csv",
+    "steps_a_vs_b.csv",
+    "threshold_crossing_by_feature_a_vs_b.csv",
+    "threshold_overview_a_vs_b.csv",
+    "importance_a_vs_b.png",
+    "pdp_ice_heterogeneity_a_vs_b.png",
+    "rank_consistency_within_each_experiment.png",
+    "shap_method_agreement_a_vs_b.png",
+    "threshold_crossing_a_vs_b.png"
+  ]
+}

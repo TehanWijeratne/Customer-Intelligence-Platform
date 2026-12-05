@@ -1,0 +1,11 @@
+feature,mean_abs_path_dependent,mean_abs_interventional,difference_interv_minus_path,relative_difference,rank_path_dependent,rank_interventional,row_correlation,mean_abs_row_difference,max_abs_row_difference,substantial_disagreement,disagreement_reasons
+Support Calls,0.181661,0.152479,-0.029181,0.160637,1,1,0.989173,0.036243,0.127190,False,
+Total Spend,0.119514,0.092011,-0.027504,0.230128,2,2,0.997499,0.027504,0.105114,False,
+Contract Length,0.073447,0.066405,-0.007042,0.095881,3,4,0.991238,0.011639,0.105273,False,
+Age,0.073412,0.077147,0.003734,0.050870,4,3,0.962453,0.022285,0.183806,False,
+Payment Delay,0.071027,0.065438,-0.005590,0.078696,5,5,0.993280,0.012617,0.110601,False,
+Last Interaction,0.043237,0.052840,0.009603,0.222096,6,7,0.945430,0.014485,0.100699,False,
+Gender,0.043053,0.056765,0.013712,0.318496,7,6,0.981741,0.015713,0.043177,True,size
+Tenure,0.014635,0.021545,0.006910,0.472170,8,8,0.869739,0.009706,0.094688,True,size; row correlation
+Usage Frequency,0.011316,0.018301,0.006985,0.617326,9,9,0.940892,0.007565,0.040579,True,size
+Subscription Type,0.003638,0.005961,0.002323,0.638634,10,10,0.969502,0.002548,0.044042,True,size

@@ -28,6 +28,16 @@ models/*
 *.joblib
 *.parquet
 
+# Phase 4 outputs kept out of the public repo (they stay on disk):
+# row-level holdout samples (decision D4) and the 25 internal Stage 3 cases.
+reports/explainability/**/*_sample.csv
+reports/explainability/**/tables/local_cases.csv
+reports/explainability/**/tables/local_contributions.csv
+reports/explainability/**/tables/threshold_crossing_cases.csv
+reports/explainability/**/figures/threshold_crossing_cases.png
+reports/explainability/**/figures/threshold_crossing_error_cases.png
+reports/explainability/**/figures/waterfall_*.png
+
 # Credentials and environment files
 .env
 .env.*

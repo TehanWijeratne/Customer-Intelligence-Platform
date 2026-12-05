@@ -1,0 +1,3 @@
+experiment,base_value,pairs_clear,pairs_weak,pairs_negligible,top_pair,top_pair_mean_abs,top5_pairs,top5_pairs_with_support_calls,top6_sign_mixed,top6_sign_opposes
+A,0.567122,20,13,12,Age x Support Calls,0.091487,Age x Support Calls; Support Calls x Total Spend; Last Interaction x Gender; Support Calls x Contract Length; Support Calls x Payment Delay,4,5,1
+B,0.473395,22,8,15,Support Calls x Payment Delay,0.093040,Support Calls x Payment Delay; Payment Delay x Gender; Tenure x Payment Delay; Tenure x Support Calls; Age x Usage Frequency,2,6,0

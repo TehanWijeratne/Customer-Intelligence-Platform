@@ -1,0 +1,3259 @@
+feature,group,rows,value,mean_predicted_probability
+Age,all rows,2000,18,0.441686
+Age,all rows,2000,19,0.441354
+Age,all rows,2000,20,0.441304
+Age,all rows,2000,21,0.441300
+Age,all rows,2000,22,0.441356
+Age,all rows,2000,23,0.441404
+Age,all rows,2000,24,0.441444
+Age,all rows,2000,25,0.441475
+Age,all rows,2000,26,0.441475
+Age,all rows,2000,27,0.441404
+Age,all rows,2000,28,0.441438
+Age,all rows,2000,29,0.441435
+Age,all rows,2000,30,0.441492
+Age,all rows,2000,31,0.441485
+Age,all rows,2000,32,0.441480
+Age,all rows,2000,33,0.441466
+Age,all rows,2000,34,0.441475
+Age,all rows,2000,35,0.441464
+Age,all rows,2000,36,0.441503
+Age,all rows,2000,37,0.441522
+Age,all rows,2000,38,0.441604
+Age,all rows,2000,39,0.441683
+Age,all rows,2000,40,0.441692
+Age,all rows,2000,41,0.441659
+Age,all rows,2000,42,0.441729
+Age,all rows,2000,43,0.441782
+Age,all rows,2000,44,0.441740
+Age,all rows,2000,45,0.441779
+Age,all rows,2000,46,0.441907
+Age,all rows,2000,47,0.442007
+Age,all rows,2000,48,0.442231
+Age,all rows,2000,49,0.442638
+Age,all rows,2000,50,0.443916
+Age,all rows,2000,51,0.504821
+Age,all rows,2000,52,0.506073
+Age,all rows,2000,53,0.506364
+Age,all rows,2000,54,0.506792
+Age,all rows,2000,55,0.506890
+Age,all rows,2000,56,0.506833
+Age,all rows,2000,57,0.506798
+Age,all rows,2000,58,0.506786
+Age,all rows,2000,59,0.506824
+Age,all rows,2000,60,0.506757
+Age,all rows,2000,61,0.506670
+Age,all rows,2000,62,0.506886
+Age,all rows,2000,63,0.506803
+Age,all rows,2000,64,0.506846
+Age,all rows,2000,65,0.507052
+Age,Usage Frequency < 5.5,367,18,0.475411
+Age,Usage Frequency < 5.5,367,19,0.474453
+Age,Usage Frequency < 5.5,367,20,0.473995
+Age,Usage Frequency < 5.5,367,21,0.474092
+Age,Usage Frequency < 5.5,367,22,0.474238
+Age,Usage Frequency < 5.5,367,23,0.474578
+Age,Usage Frequency < 5.5,367,24,0.474748
+Age,Usage Frequency < 5.5,367,25,0.474961
+Age,Usage Frequency < 5.5,367,26,0.474944
+Age,Usage Frequency < 5.5,367,27,0.474785
+Age,Usage Frequency < 5.5,367,28,0.474859
+Age,Usage Frequency < 5.5,367,29,0.474858
+Age,Usage Frequency < 5.5,367,30,0.475091
+Age,Usage Frequency < 5.5,367,31,0.475015
+Age,Usage Frequency < 5.5,367,32,0.475042
+Age,Usage Frequency < 5.5,367,33,0.474915
+Age,Usage Frequency < 5.5,367,34,0.475045
+Age,Usage Frequency < 5.5,367,35,0.475083
+Age,Usage Frequency < 5.5,367,36,0.475217
+Age,Usage Frequency < 5.5,367,37,0.475255
+Age,Usage Frequency < 5.5,367,38,0.475742
+Age,Usage Frequency < 5.5,367,39,0.476010
+Age,Usage Frequency < 5.5,367,40,0.476000
+Age,Usage Frequency < 5.5,367,41,0.475845
+Age,Usage Frequency < 5.5,367,42,0.476320
+Age,Usage Frequency < 5.5,367,43,0.476586
+Age,Usage Frequency < 5.5,367,44,0.476396
+Age,Usage Frequency < 5.5,367,45,0.476583
+Age,Usage Frequency < 5.5,367,46,0.477231
+Age,Usage Frequency < 5.5,367,47,0.477801
+Age,Usage Frequency < 5.5,367,48,0.478955
+Age,Usage Frequency < 5.5,367,49,0.481188
+Age,Usage Frequency < 5.5,367,50,0.487926
+Age,Usage Frequency < 5.5,367,51,0.816534
+Age,Usage Frequency < 5.5,367,52,0.823698
+Age,Usage Frequency < 5.5,367,53,0.825388
+Age,Usage Frequency < 5.5,367,54,0.827348
+Age,Usage Frequency < 5.5,367,55,0.827808
+Age,Usage Frequency < 5.5,367,56,0.827588
+Age,Usage Frequency < 5.5,367,57,0.827400
+Age,Usage Frequency < 5.5,367,58,0.827669
+Age,Usage Frequency < 5.5,367,59,0.827615
+Age,Usage Frequency < 5.5,367,60,0.827318
+Age,Usage Frequency < 5.5,367,61,0.827084
+Age,Usage Frequency < 5.5,367,62,0.827476
+Age,Usage Frequency < 5.5,367,63,0.826814
+Age,Usage Frequency < 5.5,367,64,0.826412
+Age,Usage Frequency < 5.5,367,65,0.824970
+Age,Usage Frequency >= 5.5,1633,18,0.434107
+Age,Usage Frequency >= 5.5,1633,19,0.433916
+Age,Usage Frequency >= 5.5,1633,20,0.433957
+Age,Usage Frequency >= 5.5,1633,21,0.433930
+Age,Usage Frequency >= 5.5,1633,22,0.433967
+Age,Usage Frequency >= 5.5,1633,23,0.433949
+Age,Usage Frequency >= 5.5,1633,24,0.433959
+Age,Usage Frequency >= 5.5,1633,25,0.433949
+Age,Usage Frequency >= 5.5,1633,26,0.433953
+Age,Usage Frequency >= 5.5,1633,27,0.433903
+Age,Usage Frequency >= 5.5,1633,28,0.433927
+Age,Usage Frequency >= 5.5,1633,29,0.433923
+Age,Usage Frequency >= 5.5,1633,30,0.433940
+Age,Usage Frequency >= 5.5,1633,31,0.433950
+Age,Usage Frequency >= 5.5,1633,32,0.433937
+Age,Usage Frequency >= 5.5,1633,33,0.433948
+Age,Usage Frequency >= 5.5,1633,34,0.433931
+Age,Usage Frequency >= 5.5,1633,35,0.433908
+Age,Usage Frequency >= 5.5,1633,36,0.433926
+Age,Usage Frequency >= 5.5,1633,37,0.433941
+Age,Usage Frequency >= 5.5,1633,38,0.433932
+Age,Usage Frequency >= 5.5,1633,39,0.433968
+Age,Usage Frequency >= 5.5,1633,40,0.433982
+Age,Usage Frequency >= 5.5,1633,41,0.433976
+Age,Usage Frequency >= 5.5,1633,42,0.433956
+Age,Usage Frequency >= 5.5,1633,43,0.433960
+Age,Usage Frequency >= 5.5,1633,44,0.433951
+Age,Usage Frequency >= 5.5,1633,45,0.433957
+Age,Usage Frequency >= 5.5,1633,46,0.433968
+Age,Usage Frequency >= 5.5,1633,47,0.433963
+Age,Usage Frequency >= 5.5,1633,48,0.433978
+Age,Usage Frequency >= 5.5,1633,49,0.433975
+Age,Usage Frequency >= 5.5,1633,50,0.434025
+Age,Usage Frequency >= 5.5,1633,51,0.434767
+Age,Usage Frequency >= 5.5,1633,52,0.434691
+Age,Usage Frequency >= 5.5,1633,53,0.434667
+Age,Usage Frequency >= 5.5,1633,54,0.434750
+Age,Usage Frequency >= 5.5,1633,55,0.434767
+Age,Usage Frequency >= 5.5,1633,56,0.434746
+Age,Usage Frequency >= 5.5,1633,57,0.434746
+Age,Usage Frequency >= 5.5,1633,58,0.434671
+Age,Usage Frequency >= 5.5,1633,59,0.434730
+Age,Usage Frequency >= 5.5,1633,60,0.434714
+Age,Usage Frequency >= 5.5,1633,61,0.434660
+Age,Usage Frequency >= 5.5,1633,62,0.434837
+Age,Usage Frequency >= 5.5,1633,63,0.434884
+Age,Usage Frequency >= 5.5,1633,64,0.435027
+Age,Usage Frequency >= 5.5,1633,65,0.435604
+Tenure,all rows,2000,1,0.282317
+Tenure,all rows,2000,2,0.281581
+Tenure,all rows,2000,3,0.280217
+Tenure,all rows,2000,4,0.278725
+Tenure,all rows,2000,5,0.276882
+Tenure,all rows,2000,6,0.267960
+Tenure,all rows,2000,7,0.265414
+Tenure,all rows,2000,8,0.264775
+Tenure,all rows,2000,9,0.263979
+Tenure,all rows,2000,10,0.263711
+Tenure,all rows,2000,11,0.262449
+Tenure,all rows,2000,12,0.254593
+Tenure,all rows,2000,13,0.252530
+Tenure,all rows,2000,14,0.251667
+Tenure,all rows,2000,15,0.251237
+Tenure,all rows,2000,16,0.250891
+Tenure,all rows,2000,17,0.250797
+Tenure,all rows,2000,18,0.250779
+Tenure,all rows,2000,19,0.250637
+Tenure,all rows,2000,20,0.250566
+Tenure,all rows,2000,21,0.250675
+Tenure,all rows,2000,22,0.250963
+Tenure,all rows,2000,23,0.251652
+Tenure,all rows,2000,24,0.528008
+Tenure,all rows,2000,25,0.528276
+Tenure,all rows,2000,26,0.528363
+Tenure,all rows,2000,27,0.528369
+Tenure,all rows,2000,28,0.528403
+Tenure,all rows,2000,29,0.528427
+Tenure,all rows,2000,30,0.528475
+Tenure,all rows,2000,31,0.528366
+Tenure,all rows,2000,32,0.528325
+Tenure,all rows,2000,33,0.528334
+Tenure,all rows,2000,34,0.528418
+Tenure,all rows,2000,35,0.528405
+Tenure,all rows,2000,36,0.528378
+Tenure,all rows,2000,37,0.528385
+Tenure,all rows,2000,38,0.528295
+Tenure,all rows,2000,39,0.528286
+Tenure,all rows,2000,40,0.528277
+Tenure,all rows,2000,41,0.528255
+Tenure,all rows,2000,42,0.528205
+Tenure,all rows,2000,43,0.528126
+Tenure,all rows,2000,44,0.528168
+Tenure,all rows,2000,45,0.528174
+Tenure,all rows,2000,46,0.528177
+Tenure,all rows,2000,47,0.528208
+Tenure,all rows,2000,48,0.528173
+Tenure,all rows,2000,49,0.528182
+Tenure,all rows,2000,50,0.528158
+Tenure,all rows,2000,51,0.528105
+Tenure,all rows,2000,52,0.528064
+Tenure,all rows,2000,53,0.528081
+Tenure,all rows,2000,54,0.528093
+Tenure,all rows,2000,55,0.528101
+Tenure,all rows,2000,56,0.528096
+Tenure,all rows,2000,57,0.528119
+Tenure,all rows,2000,58,0.528143
+Tenure,all rows,2000,59,0.528020
+Tenure,all rows,2000,60,0.528018
+Tenure,Payment Delay < 15.5,780,1,0.128277
+Tenure,Payment Delay < 15.5,780,2,0.127765
+Tenure,Payment Delay < 15.5,780,3,0.126759
+Tenure,Payment Delay < 15.5,780,4,0.125289
+Tenure,Payment Delay < 15.5,780,5,0.122805
+Tenure,Payment Delay < 15.5,780,6,0.107208
+Tenure,Payment Delay < 15.5,780,7,0.103197
+Tenure,Payment Delay < 15.5,780,8,0.102733
+Tenure,Payment Delay < 15.5,780,9,0.101758
+Tenure,Payment Delay < 15.5,780,10,0.101386
+Tenure,Payment Delay < 15.5,780,11,0.101028
+Tenure,Payment Delay < 15.5,780,12,0.089478
+Tenure,Payment Delay < 15.5,780,13,0.087710
+Tenure,Payment Delay < 15.5,780,14,0.087301
+Tenure,Payment Delay < 15.5,780,15,0.087066
+Tenure,Payment Delay < 15.5,780,16,0.086926
+Tenure,Payment Delay < 15.5,780,17,0.086859
+Tenure,Payment Delay < 15.5,780,18,0.086792
+Tenure,Payment Delay < 15.5,780,19,0.086714
+Tenure,Payment Delay < 15.5,780,20,0.086636
+Tenure,Payment Delay < 15.5,780,21,0.086605
+Tenure,Payment Delay < 15.5,780,22,0.086592
+Tenure,Payment Delay < 15.5,780,23,0.086553
+Tenure,Payment Delay < 15.5,780,24,0.087021
+Tenure,Payment Delay < 15.5,780,25,0.086981
+Tenure,Payment Delay < 15.5,780,26,0.086751
+Tenure,Payment Delay < 15.5,780,27,0.086692
+Tenure,Payment Delay < 15.5,780,28,0.086716
+Tenure,Payment Delay < 15.5,780,29,0.086603
+Tenure,Payment Delay < 15.5,780,30,0.086544
+Tenure,Payment Delay < 15.5,780,31,0.086296
+Tenure,Payment Delay < 15.5,780,32,0.086213
+Tenure,Payment Delay < 15.5,780,33,0.086262
+Tenure,Payment Delay < 15.5,780,34,0.086392
+Tenure,Payment Delay < 15.5,780,35,0.086370
+Tenure,Payment Delay < 15.5,780,36,0.086346
+Tenure,Payment Delay < 15.5,780,37,0.086325
+Tenure,Payment Delay < 15.5,780,38,0.086210
+Tenure,Payment Delay < 15.5,780,39,0.086204
+Tenure,Payment Delay < 15.5,780,40,0.086168
+Tenure,Payment Delay < 15.5,780,41,0.086185
+Tenure,Payment Delay < 15.5,780,42,0.086197
+Tenure,Payment Delay < 15.5,780,43,0.086152
+Tenure,Payment Delay < 15.5,780,44,0.086200
+Tenure,Payment Delay < 15.5,780,45,0.086152
+Tenure,Payment Delay < 15.5,780,46,0.086151
+Tenure,Payment Delay < 15.5,780,47,0.086175
+Tenure,Payment Delay < 15.5,780,48,0.086172
+Tenure,Payment Delay < 15.5,780,49,0.086210
+Tenure,Payment Delay < 15.5,780,50,0.086191
+Tenure,Payment Delay < 15.5,780,51,0.086176
+Tenure,Payment Delay < 15.5,780,52,0.086147
+Tenure,Payment Delay < 15.5,780,53,0.086185
+Tenure,Payment Delay < 15.5,780,54,0.086213
+Tenure,Payment Delay < 15.5,780,55,0.086243
+Tenure,Payment Delay < 15.5,780,56,0.086261
+Tenure,Payment Delay < 15.5,780,57,0.086319
+Tenure,Payment Delay < 15.5,780,58,0.086376
+Tenure,Payment Delay < 15.5,780,59,0.086286
+Tenure,Payment Delay < 15.5,780,60,0.086414
+Tenure,Payment Delay >= 15.5,1220,1,0.380802
+Tenure,Payment Delay >= 15.5,1220,2,0.379922
+Tenure,Payment Delay >= 15.5,1220,3,0.378329
+Tenure,Payment Delay >= 15.5,1220,4,0.376824
+Tenure,Payment Delay >= 15.5,1220,5,0.375390
+Tenure,Payment Delay >= 15.5,1220,6,0.370735
+Tenure,Payment Delay >= 15.5,1220,7,0.369126
+Tenure,Payment Delay >= 15.5,1220,8,0.368376
+Tenure,Payment Delay >= 15.5,1220,9,0.367694
+Tenure,Payment Delay >= 15.5,1220,10,0.367493
+Tenure,Payment Delay >= 15.5,1220,11,0.365652
+Tenure,Payment Delay >= 15.5,1220,12,0.360159
+Tenure,Payment Delay >= 15.5,1220,13,0.357907
+Tenure,Payment Delay >= 15.5,1220,14,0.356753
+Tenure,Payment Delay >= 15.5,1220,15,0.356199
+Tenure,Payment Delay >= 15.5,1220,16,0.355722
+Tenure,Payment Delay >= 15.5,1220,17,0.355610
+Tenure,Payment Delay >= 15.5,1220,18,0.355624
+Tenure,Payment Delay >= 15.5,1220,19,0.355440
+Tenure,Payment Delay >= 15.5,1220,20,0.355374
+Tenure,Payment Delay >= 15.5,1220,21,0.355572
+Tenure,Payment Delay >= 15.5,1220,22,0.356053
+Tenure,Payment Delay >= 15.5,1220,23,0.357207
+Tenure,Payment Delay >= 15.5,1220,24,0.809951
+Tenure,Payment Delay >= 15.5,1220,25,0.810415
+Tenure,Payment Delay >= 15.5,1220,26,0.810705
+Tenure,Payment Delay >= 15.5,1220,27,0.810753
+Tenure,Payment Delay >= 15.5,1220,28,0.810793
+Tenure,Payment Delay >= 15.5,1220,29,0.810905
+Tenure,Payment Delay >= 15.5,1220,30,0.811021
+Tenure,Payment Delay >= 15.5,1220,31,0.811002
+Tenure,Payment Delay >= 15.5,1220,32,0.810987
+Tenure,Payment Delay >= 15.5,1220,33,0.810969
+Tenure,Payment Delay >= 15.5,1220,34,0.811025
+Tenure,Payment Delay >= 15.5,1220,35,0.811017
+Tenure,Payment Delay >= 15.5,1220,36,0.810989
+Tenure,Payment Delay >= 15.5,1220,37,0.811014
+Tenure,Payment Delay >= 15.5,1220,38,0.810940
+Tenure,Payment Delay >= 15.5,1220,39,0.810928
+Tenure,Payment Delay >= 15.5,1220,40,0.810937
+Tenure,Payment Delay >= 15.5,1220,41,0.810890
+Tenure,Payment Delay >= 15.5,1220,42,0.810801
+Tenure,Payment Delay >= 15.5,1220,43,0.810699
+Tenure,Payment Delay >= 15.5,1220,44,0.810737
+Tenure,Payment Delay >= 15.5,1220,45,0.810779
+Tenure,Payment Delay >= 15.5,1220,46,0.810783
+Tenure,Payment Delay >= 15.5,1220,47,0.810820
+Tenure,Payment Delay >= 15.5,1220,48,0.810764
+Tenure,Payment Delay >= 15.5,1220,49,0.810754
+Tenure,Payment Delay >= 15.5,1220,50,0.810728
+Tenure,Payment Delay >= 15.5,1220,51,0.810650
+Tenure,Payment Delay >= 15.5,1220,52,0.810601
+Tenure,Payment Delay >= 15.5,1220,53,0.810605
+Tenure,Payment Delay >= 15.5,1220,54,0.810607
+Tenure,Payment Delay >= 15.5,1220,55,0.810600
+Tenure,Payment Delay >= 15.5,1220,56,0.810581
+Tenure,Payment Delay >= 15.5,1220,57,0.810581
+Tenure,Payment Delay >= 15.5,1220,58,0.810584
+Tenure,Payment Delay >= 15.5,1220,59,0.810440
+Tenure,Payment Delay >= 15.5,1220,60,0.810354
+Usage Frequency,all rows,2000,1,0.623394
+Usage Frequency,all rows,2000,2,0.621404
+Usage Frequency,all rows,2000,3,0.558181
+Usage Frequency,all rows,2000,4,0.543441
+Usage Frequency,all rows,2000,5,0.540266
+Usage Frequency,all rows,2000,6,0.425838
+Usage Frequency,all rows,2000,7,0.424555
+Usage Frequency,all rows,2000,8,0.424246
+Usage Frequency,all rows,2000,9,0.424173
+Usage Frequency,all rows,2000,10,0.424103
+Usage Frequency,all rows,2000,11,0.424057
+Usage Frequency,all rows,2000,12,0.424033
+Usage Frequency,all rows,2000,13,0.424020
+Usage Frequency,all rows,2000,14,0.424005
+Usage Frequency,all rows,2000,15,0.423997
+Usage Frequency,all rows,2000,16,0.423993
+Usage Frequency,all rows,2000,17,0.423999
+Usage Frequency,all rows,2000,18,0.423992
+Usage Frequency,all rows,2000,19,0.423979
+Usage Frequency,all rows,2000,20,0.424008
+Usage Frequency,all rows,2000,21,0.424000
+Usage Frequency,all rows,2000,22,0.424001
+Usage Frequency,all rows,2000,23,0.423969
+Usage Frequency,all rows,2000,24,0.423959
+Usage Frequency,all rows,2000,25,0.423958
+Usage Frequency,all rows,2000,26,0.423953
+Usage Frequency,all rows,2000,27,0.423934
+Usage Frequency,all rows,2000,28,0.423879
+Usage Frequency,all rows,2000,29,0.423794
+Usage Frequency,all rows,2000,30,0.423842
+Usage Frequency,Age < 50.5,1368,1,0.536436
+Usage Frequency,Age < 50.5,1368,2,0.534203
+Usage Frequency,Age < 50.5,1368,3,0.457474
+Usage Frequency,Age < 50.5,1368,4,0.439082
+Usage Frequency,Age < 50.5,1368,5,0.436430
+Usage Frequency,Age < 50.5,1368,6,0.425277
+Usage Frequency,Age < 50.5,1368,7,0.424634
+Usage Frequency,Age < 50.5,1368,8,0.424509
+Usage Frequency,Age < 50.5,1368,9,0.424487
+Usage Frequency,Age < 50.5,1368,10,0.424430
+Usage Frequency,Age < 50.5,1368,11,0.424407
+Usage Frequency,Age < 50.5,1368,12,0.424383
+Usage Frequency,Age < 50.5,1368,13,0.424351
+Usage Frequency,Age < 50.5,1368,14,0.424359
+Usage Frequency,Age < 50.5,1368,15,0.424352
+Usage Frequency,Age < 50.5,1368,16,0.424351
+Usage Frequency,Age < 50.5,1368,17,0.424363
+Usage Frequency,Age < 50.5,1368,18,0.424356
+Usage Frequency,Age < 50.5,1368,19,0.424340
+Usage Frequency,Age < 50.5,1368,20,0.424372
+Usage Frequency,Age < 50.5,1368,21,0.424378
+Usage Frequency,Age < 50.5,1368,22,0.424374
+Usage Frequency,Age < 50.5,1368,23,0.424338
+Usage Frequency,Age < 50.5,1368,24,0.424323
+Usage Frequency,Age < 50.5,1368,25,0.424325
+Usage Frequency,Age < 50.5,1368,26,0.424323
+Usage Frequency,Age < 50.5,1368,27,0.424312
+Usage Frequency,Age < 50.5,1368,28,0.424246
+Usage Frequency,Age < 50.5,1368,29,0.424142
+Usage Frequency,Age < 50.5,1368,30,0.424180
+Usage Frequency,Age >= 50.5,632,1,0.811619
+Usage Frequency,Age >= 50.5,632,2,0.810156
+Usage Frequency,Age >= 50.5,632,3,0.776166
+Usage Frequency,Age >= 50.5,632,4,0.769332
+Usage Frequency,Age >= 50.5,632,5,0.765025
+Usage Frequency,Age >= 50.5,632,6,0.427051
+Usage Frequency,Age >= 50.5,632,7,0.424385
+Usage Frequency,Age >= 50.5,632,8,0.423676
+Usage Frequency,Age >= 50.5,632,9,0.423493
+Usage Frequency,Age >= 50.5,632,10,0.423395
+Usage Frequency,Age >= 50.5,632,11,0.423299
+Usage Frequency,Age >= 50.5,632,12,0.423275
+Usage Frequency,Age >= 50.5,632,13,0.423303
+Usage Frequency,Age >= 50.5,632,14,0.423238
+Usage Frequency,Age >= 50.5,632,15,0.423228
+Usage Frequency,Age >= 50.5,632,16,0.423218
+Usage Frequency,Age >= 50.5,632,17,0.423211
+Usage Frequency,Age >= 50.5,632,18,0.423205
+Usage Frequency,Age >= 50.5,632,19,0.423200
+Usage Frequency,Age >= 50.5,632,20,0.423222
+Usage Frequency,Age >= 50.5,632,21,0.423180
+Usage Frequency,Age >= 50.5,632,22,0.423193
+Usage Frequency,Age >= 50.5,632,23,0.423170
+Usage Frequency,Age >= 50.5,632,24,0.423170
+Usage Frequency,Age >= 50.5,632,25,0.423164
+Usage Frequency,Age >= 50.5,632,26,0.423151
+Usage Frequency,Age >= 50.5,632,27,0.423118
+Usage Frequency,Age >= 50.5,632,28,0.423085
+Usage Frequency,Age >= 50.5,632,29,0.423039
+Usage Frequency,Age >= 50.5,632,30,0.423111
+Support Calls,all rows,2000,0,0.209075
+Support Calls,all rows,2000,1,0.209038
+Support Calls,all rows,2000,2,0.209298
+Support Calls,all rows,2000,3,0.210000
+Support Calls,all rows,2000,4,0.266124
+Support Calls,all rows,2000,5,0.551925
+Support Calls,all rows,2000,6,0.551927
+Support Calls,all rows,2000,7,0.551890
+Support Calls,all rows,2000,8,0.551837
+Support Calls,all rows,2000,9,0.551834
+Support Calls,all rows,2000,10,0.551894
+Support Calls,Payment Delay < 15.5,780,0,0.028007
+Support Calls,Payment Delay < 15.5,780,1,0.027850
+Support Calls,Payment Delay < 15.5,780,2,0.028021
+Support Calls,Payment Delay < 15.5,780,3,0.028997
+Support Calls,Payment Delay < 15.5,780,4,0.113736
+Support Calls,Payment Delay < 15.5,780,5,0.113903
+Support Calls,Payment Delay < 15.5,780,6,0.113806
+Support Calls,Payment Delay < 15.5,780,7,0.113846
+Support Calls,Payment Delay < 15.5,780,8,0.113755
+Support Calls,Payment Delay < 15.5,780,9,0.113721
+Support Calls,Payment Delay < 15.5,780,10,0.113689
+Support Calls,Payment Delay >= 15.5,1220,0,0.324840
+Support Calls,Payment Delay >= 15.5,1220,1,0.324879
+Support Calls,Payment Delay >= 15.5,1220,2,0.325197
+Support Calls,Payment Delay >= 15.5,1220,3,0.325724
+Support Calls,Payment Delay >= 15.5,1220,4,0.363553
+Support Calls,Payment Delay >= 15.5,1220,5,0.831972
+Support Calls,Payment Delay >= 15.5,1220,6,0.832037
+Support Calls,Payment Delay >= 15.5,1220,7,0.831950
+Support Calls,Payment Delay >= 15.5,1220,8,0.831921
+Support Calls,Payment Delay >= 15.5,1220,9,0.831939
+Support Calls,Payment Delay >= 15.5,1220,10,0.832059
+Payment Delay,all rows,2000,0,0.070745
+Payment Delay,all rows,2000,1,0.070347
+Payment Delay,all rows,2000,2,0.070332
+Payment Delay,all rows,2000,3,0.070236
+Payment Delay,all rows,2000,4,0.070164
+Payment Delay,all rows,2000,5,0.070183
+Payment Delay,all rows,2000,6,0.070175
+Payment Delay,all rows,2000,7,0.070158
+Payment Delay,all rows,2000,8,0.070091
+Payment Delay,all rows,2000,9,0.070136
+Payment Delay,all rows,2000,10,0.070139
+Payment Delay,all rows,2000,11,0.070124
+Payment Delay,all rows,2000,12,0.070199
+Payment Delay,all rows,2000,13,0.070246
+Payment Delay,all rows,2000,14,0.070336
+Payment Delay,all rows,2000,15,0.070490
+Payment Delay,all rows,2000,16,0.474082
+Payment Delay,all rows,2000,17,0.474316
+Payment Delay,all rows,2000,18,0.474219
+Payment Delay,all rows,2000,19,0.474157
+Payment Delay,all rows,2000,20,0.474827
+Payment Delay,all rows,2000,21,0.685449
+Payment Delay,all rows,2000,22,0.685452
+Payment Delay,all rows,2000,23,0.685371
+Payment Delay,all rows,2000,24,0.685414
+Payment Delay,all rows,2000,25,0.685394
+Payment Delay,all rows,2000,26,0.685379
+Payment Delay,all rows,2000,27,0.685443
+Payment Delay,all rows,2000,28,0.685419
+Payment Delay,all rows,2000,29,0.685514
+Payment Delay,all rows,2000,30,0.685543
+Payment Delay,Support Calls < 4.5,758,0,0.054175
+Payment Delay,Support Calls < 4.5,758,1,0.053118
+Payment Delay,Support Calls < 4.5,758,2,0.053084
+Payment Delay,Support Calls < 4.5,758,3,0.052989
+Payment Delay,Support Calls < 4.5,758,4,0.052874
+Payment Delay,Support Calls < 4.5,758,5,0.052907
+Payment Delay,Support Calls < 4.5,758,6,0.052842
+Payment Delay,Support Calls < 4.5,758,7,0.052785
+Payment Delay,Support Calls < 4.5,758,8,0.052610
+Payment Delay,Support Calls < 4.5,758,9,0.052661
+Payment Delay,Support Calls < 4.5,758,10,0.052677
+Payment Delay,Support Calls < 4.5,758,11,0.052686
+Payment Delay,Support Calls < 4.5,758,12,0.052774
+Payment Delay,Support Calls < 4.5,758,13,0.052908
+Payment Delay,Support Calls < 4.5,758,14,0.052927
+Payment Delay,Support Calls < 4.5,758,15,0.053249
+Payment Delay,Support Calls < 4.5,758,16,0.053154
+Payment Delay,Support Calls < 4.5,758,17,0.053631
+Payment Delay,Support Calls < 4.5,758,18,0.053419
+Payment Delay,Support Calls < 4.5,758,19,0.053633
+Payment Delay,Support Calls < 4.5,758,20,0.055709
+Payment Delay,Support Calls < 4.5,758,21,0.441097
+Payment Delay,Support Calls < 4.5,758,22,0.441109
+Payment Delay,Support Calls < 4.5,758,23,0.440936
+Payment Delay,Support Calls < 4.5,758,24,0.440936
+Payment Delay,Support Calls < 4.5,758,25,0.440892
+Payment Delay,Support Calls < 4.5,758,26,0.440919
+Payment Delay,Support Calls < 4.5,758,27,0.441058
+Payment Delay,Support Calls < 4.5,758,28,0.440987
+Payment Delay,Support Calls < 4.5,758,29,0.441091
+Payment Delay,Support Calls < 4.5,758,30,0.441004
+Payment Delay,Support Calls >= 4.5,1242,0,0.080859
+Payment Delay,Support Calls >= 4.5,1242,1,0.080862
+Payment Delay,Support Calls >= 4.5,1242,2,0.080858
+Payment Delay,Support Calls >= 4.5,1242,3,0.080762
+Payment Delay,Support Calls >= 4.5,1242,4,0.080715
+Payment Delay,Support Calls >= 4.5,1242,5,0.080727
+Payment Delay,Support Calls >= 4.5,1242,6,0.080753
+Payment Delay,Support Calls >= 4.5,1242,7,0.080760
+Payment Delay,Support Calls >= 4.5,1242,8,0.080761
+Payment Delay,Support Calls >= 4.5,1242,9,0.080800
+Payment Delay,Support Calls >= 4.5,1242,10,0.080797
+Payment Delay,Support Calls >= 4.5,1242,11,0.080766
+Payment Delay,Support Calls >= 4.5,1242,12,0.080833
+Payment Delay,Support Calls >= 4.5,1242,13,0.080828
+Payment Delay,Support Calls >= 4.5,1242,14,0.080960
+Payment Delay,Support Calls >= 4.5,1242,15,0.081011
+Payment Delay,Support Calls >= 4.5,1242,16,0.730976
+Payment Delay,Support Calls >= 4.5,1242,17,0.731063
+Payment Delay,Support Calls >= 4.5,1242,18,0.731036
+Payment Delay,Support Calls >= 4.5,1242,19,0.730805
+Payment Delay,Support Calls >= 4.5,1242,20,0.730617
+Payment Delay,Support Calls >= 4.5,1242,21,0.834578
+Payment Delay,Support Calls >= 4.5,1242,22,0.834576
+Payment Delay,Support Calls >= 4.5,1242,23,0.834551
+Payment Delay,Support Calls >= 4.5,1242,24,0.834620
+Payment Delay,Support Calls >= 4.5,1242,25,0.834616
+Payment Delay,Support Calls >= 4.5,1242,26,0.834574
+Payment Delay,Support Calls >= 4.5,1242,27,0.834593
+Payment Delay,Support Calls >= 4.5,1242,28,0.834597
+Payment Delay,Support Calls >= 4.5,1242,29,0.834686
+Payment Delay,Support Calls >= 4.5,1242,30,0.834786
+Total Spend,all rows,2000,100,0.504371
+Total Spend,all rows,2000,101,0.504371
+Total Spend,all rows,2000,102,0.503948
+Total Spend,all rows,2000,103,0.503651
+Total Spend,all rows,2000,104,0.504209
+Total Spend,all rows,2000,105,0.504278
+Total Spend,all rows,2000,106,0.504730
+Total Spend,all rows,2000,107,0.504915
+Total Spend,all rows,2000,108,0.505079
+Total Spend,all rows,2000,109,0.505121
+Total Spend,all rows,2000,110,0.505099
+Total Spend,all rows,2000,111,0.505227
+Total Spend,all rows,2000,112,0.505260
+Total Spend,all rows,2000,113,0.505269
+Total Spend,all rows,2000,114,0.505181
+Total Spend,all rows,2000,115,0.505213
+Total Spend,all rows,2000,116,0.505221
+Total Spend,all rows,2000,117,0.505340
+Total Spend,all rows,2000,118,0.505608
+Total Spend,all rows,2000,119,0.505613
+Total Spend,all rows,2000,120,0.505569
+Total Spend,all rows,2000,121,0.505583
+Total Spend,all rows,2000,122,0.505569
+Total Spend,all rows,2000,123,0.505308
+Total Spend,all rows,2000,124,0.505316
+Total Spend,all rows,2000,125,0.505332
+Total Spend,all rows,2000,126,0.505352
+Total Spend,all rows,2000,127,0.505344
+Total Spend,all rows,2000,128,0.505338
+Total Spend,all rows,2000,129,0.505346
+Total Spend,all rows,2000,130,0.505363
+Total Spend,all rows,2000,131,0.505362
+Total Spend,all rows,2000,132,0.505365
+Total Spend,all rows,2000,133,0.505371
+Total Spend,all rows,2000,134,0.505380
+Total Spend,all rows,2000,135,0.505360
+Total Spend,all rows,2000,136,0.505367
+Total Spend,all rows,2000,137,0.505336
+Total Spend,all rows,2000,138,0.505304
+Total Spend,all rows,2000,139,0.505272
+Total Spend,all rows,2000,140,0.505256
+Total Spend,all rows,2000,141,0.505247
+Total Spend,all rows,2000,142,0.505255
+Total Spend,all rows,2000,143,0.505259
+Total Spend,all rows,2000,144,0.505274
+Total Spend,all rows,2000,145,0.505119
+Total Spend,all rows,2000,146,0.505098
+Total Spend,all rows,2000,147,0.505187
+Total Spend,all rows,2000,148,0.505267
+Total Spend,all rows,2000,149,0.505270
+Total Spend,all rows,2000,150,0.505235
+Total Spend,all rows,2000,151,0.505236
+Total Spend,all rows,2000,152,0.505235
+Total Spend,all rows,2000,153,0.505229
+Total Spend,all rows,2000,154,0.505246
+Total Spend,all rows,2000,155,0.505261
+Total Spend,all rows,2000,156,0.505242
+Total Spend,all rows,2000,157,0.505233
+Total Spend,all rows,2000,158,0.505217
+Total Spend,all rows,2000,159,0.505212
+Total Spend,all rows,2000,160,0.505221
+Total Spend,all rows,2000,161,0.505224
+Total Spend,all rows,2000,162,0.505222
+Total Spend,all rows,2000,163,0.505182
+Total Spend,all rows,2000,164,0.505173
+Total Spend,all rows,2000,165,0.505191
+Total Spend,all rows,2000,166,0.505181
+Total Spend,all rows,2000,167,0.505171
+Total Spend,all rows,2000,168,0.505188
+Total Spend,all rows,2000,169,0.505184
+Total Spend,all rows,2000,170,0.505161
+Total Spend,all rows,2000,171,0.505144
+Total Spend,all rows,2000,172,0.505158
+Total Spend,all rows,2000,173,0.505166
+Total Spend,all rows,2000,174,0.505140
+Total Spend,all rows,2000,175,0.505193
+Total Spend,all rows,2000,176,0.505150
+Total Spend,all rows,2000,177,0.505150
+Total Spend,all rows,2000,178,0.505150
+Total Spend,all rows,2000,179,0.505143
+Total Spend,all rows,2000,180,0.505153
+Total Spend,all rows,2000,181,0.505161
+Total Spend,all rows,2000,182,0.505161
+Total Spend,all rows,2000,183,0.505173
+Total Spend,all rows,2000,184,0.505168
+Total Spend,all rows,2000,185,0.505163
+Total Spend,all rows,2000,186,0.505155
+Total Spend,all rows,2000,187,0.505156
+Total Spend,all rows,2000,188,0.505146
+Total Spend,all rows,2000,189,0.505147
+Total Spend,all rows,2000,190,0.505157
+Total Spend,all rows,2000,191,0.505160
+Total Spend,all rows,2000,192,0.505157
+Total Spend,all rows,2000,193,0.505197
+Total Spend,all rows,2000,194,0.505200
+Total Spend,all rows,2000,195,0.505183
+Total Spend,all rows,2000,196,0.505194
+Total Spend,all rows,2000,197,0.505241
+Total Spend,all rows,2000,198,0.505228
+Total Spend,all rows,2000,199,0.505207
+Total Spend,all rows,2000,200,0.505150
+Total Spend,all rows,2000,201,0.505131
+Total Spend,all rows,2000,202,0.505276
+Total Spend,all rows,2000,203,0.505300
+Total Spend,all rows,2000,204,0.505295
+Total Spend,all rows,2000,205,0.505190
+Total Spend,all rows,2000,206,0.505169
+Total Spend,all rows,2000,207,0.505143
+Total Spend,all rows,2000,208,0.505141
+Total Spend,all rows,2000,209,0.505162
+Total Spend,all rows,2000,210,0.505118
+Total Spend,all rows,2000,211,0.505103
+Total Spend,all rows,2000,212,0.505129
+Total Spend,all rows,2000,213,0.505121
+Total Spend,all rows,2000,214,0.505125
+Total Spend,all rows,2000,215,0.505124
+Total Spend,all rows,2000,216,0.505145
+Total Spend,all rows,2000,217,0.505153
+Total Spend,all rows,2000,218,0.505138
+Total Spend,all rows,2000,219,0.505145
+Total Spend,all rows,2000,220,0.505154
+Total Spend,all rows,2000,221,0.505165
+Total Spend,all rows,2000,222,0.505144
+Total Spend,all rows,2000,223,0.505138
+Total Spend,all rows,2000,224,0.505111
+Total Spend,all rows,2000,225,0.505059
+Total Spend,all rows,2000,226,0.505008
+Total Spend,all rows,2000,227,0.505029
+Total Spend,all rows,2000,228,0.505015
+Total Spend,all rows,2000,229,0.505016
+Total Spend,all rows,2000,230,0.504998
+Total Spend,all rows,2000,231,0.504982
+Total Spend,all rows,2000,232,0.504975
+Total Spend,all rows,2000,233,0.504965
+Total Spend,all rows,2000,234,0.504906
+Total Spend,all rows,2000,235,0.504899
+Total Spend,all rows,2000,236,0.504909
+Total Spend,all rows,2000,237,0.504901
+Total Spend,all rows,2000,238,0.504895
+Total Spend,all rows,2000,239,0.504888
+Total Spend,all rows,2000,240,0.505021
+Total Spend,all rows,2000,241,0.504850
+Total Spend,all rows,2000,242,0.504853
+Total Spend,all rows,2000,243,0.504842
+Total Spend,all rows,2000,244,0.504832
+Total Spend,all rows,2000,245,0.504828
+Total Spend,all rows,2000,246,0.504832
+Total Spend,all rows,2000,247,0.504780
+Total Spend,all rows,2000,248,0.504770
+Total Spend,all rows,2000,249,0.504739
+Total Spend,all rows,2000,250,0.504706
+Total Spend,all rows,2000,251,0.504719
+Total Spend,all rows,2000,252,0.504701
+Total Spend,all rows,2000,253,0.504697
+Total Spend,all rows,2000,254,0.504687
+Total Spend,all rows,2000,255,0.504767
+Total Spend,all rows,2000,256,0.504764
+Total Spend,all rows,2000,257,0.504746
+Total Spend,all rows,2000,258,0.504734
+Total Spend,all rows,2000,259,0.504706
+Total Spend,all rows,2000,260,0.504712
+Total Spend,all rows,2000,261,0.504720
+Total Spend,all rows,2000,262,0.504677
+Total Spend,all rows,2000,263,0.504665
+Total Spend,all rows,2000,264,0.504624
+Total Spend,all rows,2000,265,0.504629
+Total Spend,all rows,2000,266,0.504602
+Total Spend,all rows,2000,267,0.504582
+Total Spend,all rows,2000,268,0.504562
+Total Spend,all rows,2000,269,0.504563
+Total Spend,all rows,2000,270,0.504558
+Total Spend,all rows,2000,271,0.504478
+Total Spend,all rows,2000,272,0.504537
+Total Spend,all rows,2000,273,0.504410
+Total Spend,all rows,2000,274,0.504535
+Total Spend,all rows,2000,275,0.504323
+Total Spend,all rows,2000,276,0.504303
+Total Spend,all rows,2000,277,0.504254
+Total Spend,all rows,2000,278,0.504196
+Total Spend,all rows,2000,279,0.504172
+Total Spend,all rows,2000,280,0.504152
+Total Spend,all rows,2000,281,0.504139
+Total Spend,all rows,2000,282,0.504114
+Total Spend,all rows,2000,283,0.504105
+Total Spend,all rows,2000,284,0.504076
+Total Spend,all rows,2000,285,0.504022
+Total Spend,all rows,2000,286,0.503997
+Total Spend,all rows,2000,287,0.503988
+Total Spend,all rows,2000,288,0.503886
+Total Spend,all rows,2000,289,0.503795
+Total Spend,all rows,2000,290,0.503684
+Total Spend,all rows,2000,291,0.503593
+Total Spend,all rows,2000,292,0.503487
+Total Spend,all rows,2000,293,0.503425
+Total Spend,all rows,2000,294,0.503291
+Total Spend,all rows,2000,295,0.503266
+Total Spend,all rows,2000,296,0.502942
+Total Spend,all rows,2000,297,0.502755
+Total Spend,all rows,2000,298,0.502623
+Total Spend,all rows,2000,299,0.502545
+Total Spend,all rows,2000,300,0.501276
+Total Spend,all rows,2000,301,0.499352
+Total Spend,all rows,2000,302,0.498538
+Total Spend,all rows,2000,303,0.497876
+Total Spend,all rows,2000,304,0.497735
+Total Spend,all rows,2000,305,0.497478
+Total Spend,all rows,2000,306,0.497089
+Total Spend,all rows,2000,307,0.496755
+Total Spend,all rows,2000,308,0.496688
+Total Spend,all rows,2000,309,0.496616
+Total Spend,all rows,2000,310,0.496522
+Total Spend,all rows,2000,311,0.496401
+Total Spend,all rows,2000,312,0.496281
+Total Spend,all rows,2000,313,0.496093
+Total Spend,all rows,2000,314,0.495982
+Total Spend,all rows,2000,315,0.495889
+Total Spend,all rows,2000,316,0.495812
+Total Spend,all rows,2000,317,0.495795
+Total Spend,all rows,2000,318,0.495652
+Total Spend,all rows,2000,319,0.495383
+Total Spend,all rows,2000,320,0.495357
+Total Spend,all rows,2000,321,0.495326
+Total Spend,all rows,2000,322,0.495324
+Total Spend,all rows,2000,323,0.495386
+Total Spend,all rows,2000,324,0.495270
+Total Spend,all rows,2000,325,0.495260
+Total Spend,all rows,2000,326,0.495238
+Total Spend,all rows,2000,327,0.495203
+Total Spend,all rows,2000,328,0.495145
+Total Spend,all rows,2000,329,0.495120
+Total Spend,all rows,2000,330,0.495080
+Total Spend,all rows,2000,331,0.495164
+Total Spend,all rows,2000,332,0.495231
+Total Spend,all rows,2000,333,0.495222
+Total Spend,all rows,2000,334,0.495132
+Total Spend,all rows,2000,335,0.495123
+Total Spend,all rows,2000,336,0.495094
+Total Spend,all rows,2000,337,0.495080
+Total Spend,all rows,2000,338,0.495075
+Total Spend,all rows,2000,339,0.495022
+Total Spend,all rows,2000,340,0.495023
+Total Spend,all rows,2000,341,0.495028
+Total Spend,all rows,2000,342,0.495025
+Total Spend,all rows,2000,343,0.495023
+Total Spend,all rows,2000,344,0.494983
+Total Spend,all rows,2000,345,0.494971
+Total Spend,all rows,2000,346,0.494974
+Total Spend,all rows,2000,347,0.494958
+Total Spend,all rows,2000,348,0.494946
+Total Spend,all rows,2000,349,0.494939
+Total Spend,all rows,2000,350,0.494931
+Total Spend,all rows,2000,351,0.494898
+Total Spend,all rows,2000,352,0.494891
+Total Spend,all rows,2000,353,0.494891
+Total Spend,all rows,2000,354,0.494863
+Total Spend,all rows,2000,355,0.494835
+Total Spend,all rows,2000,356,0.494822
+Total Spend,all rows,2000,357,0.494783
+Total Spend,all rows,2000,358,0.494787
+Total Spend,all rows,2000,359,0.494770
+Total Spend,all rows,2000,360,0.494759
+Total Spend,all rows,2000,361,0.494753
+Total Spend,all rows,2000,362,0.494780
+Total Spend,all rows,2000,363,0.494774
+Total Spend,all rows,2000,364,0.494766
+Total Spend,all rows,2000,365,0.494764
+Total Spend,all rows,2000,366,0.494776
+Total Spend,all rows,2000,367,0.494764
+Total Spend,all rows,2000,368,0.494754
+Total Spend,all rows,2000,369,0.494753
+Total Spend,all rows,2000,370,0.494748
+Total Spend,all rows,2000,371,0.494746
+Total Spend,all rows,2000,372,0.494741
+Total Spend,all rows,2000,373,0.494756
+Total Spend,all rows,2000,374,0.494754
+Total Spend,all rows,2000,375,0.494737
+Total Spend,all rows,2000,376,0.494736
+Total Spend,all rows,2000,377,0.494732
+Total Spend,all rows,2000,378,0.494725
+Total Spend,all rows,2000,379,0.494720
+Total Spend,all rows,2000,380,0.494804
+Total Spend,all rows,2000,381,0.494787
+Total Spend,all rows,2000,382,0.494790
+Total Spend,all rows,2000,383,0.494792
+Total Spend,all rows,2000,384,0.494830
+Total Spend,all rows,2000,385,0.494837
+Total Spend,all rows,2000,386,0.494812
+Total Spend,all rows,2000,387,0.494803
+Total Spend,all rows,2000,388,0.494723
+Total Spend,all rows,2000,389,0.494665
+Total Spend,all rows,2000,390,0.494656
+Total Spend,all rows,2000,391,0.494611
+Total Spend,all rows,2000,392,0.494573
+Total Spend,all rows,2000,393,0.494561
+Total Spend,all rows,2000,394,0.494556
+Total Spend,all rows,2000,395,0.494541
+Total Spend,all rows,2000,396,0.494536
+Total Spend,all rows,2000,397,0.494531
+Total Spend,all rows,2000,398,0.494544
+Total Spend,all rows,2000,399,0.494548
+Total Spend,all rows,2000,400,0.494549
+Total Spend,all rows,2000,401,0.494548
+Total Spend,all rows,2000,402,0.494537
+Total Spend,all rows,2000,403,0.494598
+Total Spend,all rows,2000,404,0.494593
+Total Spend,all rows,2000,405,0.494597
+Total Spend,all rows,2000,406,0.494573
+Total Spend,all rows,2000,407,0.494568
+Total Spend,all rows,2000,408,0.494568
+Total Spend,all rows,2000,409,0.494558
+Total Spend,all rows,2000,410,0.494552
+Total Spend,all rows,2000,411,0.494478
+Total Spend,all rows,2000,412,0.494488
+Total Spend,all rows,2000,413,0.494495
+Total Spend,all rows,2000,414,0.494562
+Total Spend,all rows,2000,415,0.494557
+Total Spend,all rows,2000,416,0.494551
+Total Spend,all rows,2000,417,0.494538
+Total Spend,all rows,2000,418,0.494537
+Total Spend,all rows,2000,419,0.494541
+Total Spend,all rows,2000,420,0.494544
+Total Spend,all rows,2000,421,0.494541
+Total Spend,all rows,2000,422,0.494545
+Total Spend,all rows,2000,423,0.494546
+Total Spend,all rows,2000,424,0.494536
+Total Spend,all rows,2000,425,0.494534
+Total Spend,all rows,2000,426,0.494517
+Total Spend,all rows,2000,427,0.494511
+Total Spend,all rows,2000,428,0.494507
+Total Spend,all rows,2000,429,0.494535
+Total Spend,all rows,2000,430,0.494537
+Total Spend,all rows,2000,431,0.494554
+Total Spend,all rows,2000,432,0.494553
+Total Spend,all rows,2000,433,0.494571
+Total Spend,all rows,2000,434,0.494565
+Total Spend,all rows,2000,435,0.494553
+Total Spend,all rows,2000,436,0.494551
+Total Spend,all rows,2000,437,0.494536
+Total Spend,all rows,2000,438,0.494526
+Total Spend,all rows,2000,439,0.494514
+Total Spend,all rows,2000,440,0.494509
+Total Spend,all rows,2000,441,0.494507
+Total Spend,all rows,2000,442,0.494503
+Total Spend,all rows,2000,443,0.494509
+Total Spend,all rows,2000,444,0.494491
+Total Spend,all rows,2000,445,0.494486
+Total Spend,all rows,2000,446,0.494486
+Total Spend,all rows,2000,447,0.494464
+Total Spend,all rows,2000,448,0.494418
+Total Spend,all rows,2000,449,0.494341
+Total Spend,all rows,2000,450,0.494338
+Total Spend,all rows,2000,451,0.494348
+Total Spend,all rows,2000,452,0.494341
+Total Spend,all rows,2000,453,0.494399
+Total Spend,all rows,2000,454,0.494411
+Total Spend,all rows,2000,455,0.494392
+Total Spend,all rows,2000,456,0.494379
+Total Spend,all rows,2000,457,0.494371
+Total Spend,all rows,2000,458,0.494383
+Total Spend,all rows,2000,459,0.494381
+Total Spend,all rows,2000,460,0.494377
+Total Spend,all rows,2000,461,0.494364
+Total Spend,all rows,2000,462,0.494364
+Total Spend,all rows,2000,463,0.494355
+Total Spend,all rows,2000,464,0.494365
+Total Spend,all rows,2000,465,0.494364
+Total Spend,all rows,2000,466,0.494353
+Total Spend,all rows,2000,467,0.494342
+Total Spend,all rows,2000,468,0.494343
+Total Spend,all rows,2000,469,0.494338
+Total Spend,all rows,2000,470,0.494330
+Total Spend,all rows,2000,471,0.494353
+Total Spend,all rows,2000,472,0.494338
+Total Spend,all rows,2000,473,0.494334
+Total Spend,all rows,2000,474,0.494355
+Total Spend,all rows,2000,475,0.494350
+Total Spend,all rows,2000,476,0.494299
+Total Spend,all rows,2000,477,0.494285
+Total Spend,all rows,2000,478,0.494279
+Total Spend,all rows,2000,479,0.494287
+Total Spend,all rows,2000,480,0.494274
+Total Spend,all rows,2000,481,0.494279
+Total Spend,all rows,2000,482,0.494195
+Total Spend,all rows,2000,483,0.494165
+Total Spend,all rows,2000,484,0.494148
+Total Spend,all rows,2000,485,0.494288
+Total Spend,all rows,2000,486,0.494240
+Total Spend,all rows,2000,487,0.494216
+Total Spend,all rows,2000,488,0.494199
+Total Spend,all rows,2000,489,0.494139
+Total Spend,all rows,2000,490,0.493994
+Total Spend,all rows,2000,491,0.493982
+Total Spend,all rows,2000,492,0.494085
+Total Spend,all rows,2000,493,0.494070
+Total Spend,all rows,2000,494,0.494018
+Total Spend,all rows,2000,495,0.493640
+Total Spend,all rows,2000,496,0.493442
+Total Spend,all rows,2000,497,0.493509
+Total Spend,all rows,2000,498,0.492842
+Total Spend,all rows,2000,499,0.491140
+Total Spend,all rows,2000,500,0.476752
+Total Spend,all rows,2000,501,0.452155
+Total Spend,all rows,2000,502,0.427190
+Total Spend,all rows,2000,503,0.418285
+Total Spend,all rows,2000,504,0.416064
+Total Spend,all rows,2000,505,0.415120
+Total Spend,all rows,2000,506,0.413726
+Total Spend,all rows,2000,507,0.413428
+Total Spend,all rows,2000,508,0.412814
+Total Spend,all rows,2000,509,0.412260
+Total Spend,all rows,2000,510,0.412035
+Total Spend,all rows,2000,511,0.411924
+Total Spend,all rows,2000,512,0.411753
+Total Spend,all rows,2000,513,0.411713
+Total Spend,all rows,2000,514,0.411144
+Total Spend,all rows,2000,515,0.410993
+Total Spend,all rows,2000,516,0.410887
+Total Spend,all rows,2000,517,0.410828
+Total Spend,all rows,2000,518,0.410697
+Total Spend,all rows,2000,519,0.410667
+Total Spend,all rows,2000,520,0.410725
+Total Spend,all rows,2000,521,0.410594
+Total Spend,all rows,2000,522,0.410510
+Total Spend,all rows,2000,523,0.410549
+Total Spend,all rows,2000,524,0.410334
+Total Spend,all rows,2000,525,0.410198
+Total Spend,all rows,2000,526,0.410243
+Total Spend,all rows,2000,527,0.410246
+Total Spend,all rows,2000,528,0.410189
+Total Spend,all rows,2000,529,0.410187
+Total Spend,all rows,2000,530,0.410179
+Total Spend,all rows,2000,531,0.410099
+Total Spend,all rows,2000,532,0.410074
+Total Spend,all rows,2000,533,0.409910
+Total Spend,all rows,2000,534,0.409894
+Total Spend,all rows,2000,535,0.409609
+Total Spend,all rows,2000,536,0.409555
+Total Spend,all rows,2000,537,0.409515
+Total Spend,all rows,2000,538,0.409456
+Total Spend,all rows,2000,539,0.409437
+Total Spend,all rows,2000,540,0.409236
+Total Spend,all rows,2000,541,0.409226
+Total Spend,all rows,2000,542,0.409046
+Total Spend,all rows,2000,543,0.409012
+Total Spend,all rows,2000,544,0.408837
+Total Spend,all rows,2000,545,0.408805
+Total Spend,all rows,2000,546,0.408796
+Total Spend,all rows,2000,547,0.408788
+Total Spend,all rows,2000,548,0.408787
+Total Spend,all rows,2000,549,0.408755
+Total Spend,all rows,2000,550,0.408735
+Total Spend,all rows,2000,551,0.408727
+Total Spend,all rows,2000,552,0.408692
+Total Spend,all rows,2000,553,0.408633
+Total Spend,all rows,2000,554,0.408642
+Total Spend,all rows,2000,555,0.408599
+Total Spend,all rows,2000,556,0.408580
+Total Spend,all rows,2000,557,0.408542
+Total Spend,all rows,2000,558,0.408526
+Total Spend,all rows,2000,559,0.408531
+Total Spend,all rows,2000,560,0.408557
+Total Spend,all rows,2000,561,0.408590
+Total Spend,all rows,2000,562,0.408615
+Total Spend,all rows,2000,563,0.408628
+Total Spend,all rows,2000,564,0.408618
+Total Spend,all rows,2000,565,0.408593
+Total Spend,all rows,2000,566,0.408587
+Total Spend,all rows,2000,567,0.408584
+Total Spend,all rows,2000,568,0.408583
+Total Spend,all rows,2000,569,0.408583
+Total Spend,all rows,2000,570,0.408500
+Total Spend,all rows,2000,571,0.408450
+Total Spend,all rows,2000,572,0.408439
+Total Spend,all rows,2000,573,0.408435
+Total Spend,all rows,2000,574,0.408430
+Total Spend,all rows,2000,575,0.408419
+Total Spend,all rows,2000,576,0.408413
+Total Spend,all rows,2000,577,0.408398
+Total Spend,all rows,2000,578,0.408389
+Total Spend,all rows,2000,579,0.408393
+Total Spend,all rows,2000,580,0.408361
+Total Spend,all rows,2000,581,0.408361
+Total Spend,all rows,2000,582,0.408370
+Total Spend,all rows,2000,583,0.408372
+Total Spend,all rows,2000,584,0.408362
+Total Spend,all rows,2000,585,0.408331
+Total Spend,all rows,2000,586,0.408346
+Total Spend,all rows,2000,587,0.408343
+Total Spend,all rows,2000,588,0.408289
+Total Spend,all rows,2000,589,0.408285
+Total Spend,all rows,2000,590,0.408277
+Total Spend,all rows,2000,591,0.408265
+Total Spend,all rows,2000,592,0.408264
+Total Spend,all rows,2000,593,0.408333
+Total Spend,all rows,2000,594,0.408331
+Total Spend,all rows,2000,595,0.408310
+Total Spend,all rows,2000,596,0.408326
+Total Spend,all rows,2000,597,0.408320
+Total Spend,all rows,2000,598,0.408271
+Total Spend,all rows,2000,599,0.408271
+Total Spend,all rows,2000,600,0.408247
+Total Spend,all rows,2000,601,0.408229
+Total Spend,all rows,2000,602,0.408229
+Total Spend,all rows,2000,603,0.408224
+Total Spend,all rows,2000,604,0.408123
+Total Spend,all rows,2000,605,0.408119
+Total Spend,all rows,2000,606,0.408106
+Total Spend,all rows,2000,607,0.408101
+Total Spend,all rows,2000,608,0.408101
+Total Spend,all rows,2000,609,0.408100
+Total Spend,all rows,2000,610,0.408095
+Total Spend,all rows,2000,611,0.408080
+Total Spend,all rows,2000,612,0.408079
+Total Spend,all rows,2000,613,0.408075
+Total Spend,all rows,2000,614,0.408105
+Total Spend,all rows,2000,615,0.408151
+Total Spend,all rows,2000,616,0.408150
+Total Spend,all rows,2000,617,0.408153
+Total Spend,all rows,2000,618,0.408150
+Total Spend,all rows,2000,619,0.408151
+Total Spend,all rows,2000,620,0.408128
+Total Spend,all rows,2000,621,0.408126
+Total Spend,all rows,2000,622,0.408126
+Total Spend,all rows,2000,623,0.408120
+Total Spend,all rows,2000,624,0.408120
+Total Spend,all rows,2000,625,0.408083
+Total Spend,all rows,2000,626,0.408084
+Total Spend,all rows,2000,627,0.408085
+Total Spend,all rows,2000,628,0.408129
+Total Spend,all rows,2000,629,0.408189
+Total Spend,all rows,2000,630,0.408173
+Total Spend,all rows,2000,631,0.408100
+Total Spend,all rows,2000,632,0.408093
+Total Spend,all rows,2000,633,0.408096
+Total Spend,all rows,2000,634,0.408095
+Total Spend,all rows,2000,635,0.408120
+Total Spend,all rows,2000,636,0.408118
+Total Spend,all rows,2000,637,0.408121
+Total Spend,all rows,2000,638,0.408135
+Total Spend,all rows,2000,639,0.408137
+Total Spend,all rows,2000,640,0.408137
+Total Spend,all rows,2000,641,0.408140
+Total Spend,all rows,2000,642,0.408147
+Total Spend,all rows,2000,643,0.408146
+Total Spend,all rows,2000,644,0.408147
+Total Spend,all rows,2000,645,0.408147
+Total Spend,all rows,2000,646,0.408160
+Total Spend,all rows,2000,647,0.408160
+Total Spend,all rows,2000,648,0.408162
+Total Spend,all rows,2000,649,0.408105
+Total Spend,all rows,2000,650,0.408098
+Total Spend,all rows,2000,651,0.408154
+Total Spend,all rows,2000,652,0.408159
+Total Spend,all rows,2000,653,0.408155
+Total Spend,all rows,2000,654,0.408175
+Total Spend,all rows,2000,655,0.408123
+Total Spend,all rows,2000,656,0.408110
+Total Spend,all rows,2000,657,0.408114
+Total Spend,all rows,2000,658,0.408119
+Total Spend,all rows,2000,659,0.408121
+Total Spend,all rows,2000,660,0.408122
+Total Spend,all rows,2000,661,0.408076
+Total Spend,all rows,2000,662,0.408089
+Total Spend,all rows,2000,663,0.408092
+Total Spend,all rows,2000,664,0.408091
+Total Spend,all rows,2000,665,0.408087
+Total Spend,all rows,2000,666,0.408094
+Total Spend,all rows,2000,667,0.408091
+Total Spend,all rows,2000,668,0.408099
+Total Spend,all rows,2000,669,0.408124
+Total Spend,all rows,2000,670,0.408157
+Total Spend,all rows,2000,671,0.408121
+Total Spend,all rows,2000,672,0.408107
+Total Spend,all rows,2000,673,0.408112
+Total Spend,all rows,2000,674,0.408114
+Total Spend,all rows,2000,675,0.408106
+Total Spend,all rows,2000,676,0.408086
+Total Spend,all rows,2000,677,0.408068
+Total Spend,all rows,2000,678,0.408058
+Total Spend,all rows,2000,679,0.408058
+Total Spend,all rows,2000,680,0.408060
+Total Spend,all rows,2000,681,0.408058
+Total Spend,all rows,2000,682,0.408044
+Total Spend,all rows,2000,683,0.408045
+Total Spend,all rows,2000,684,0.408037
+Total Spend,all rows,2000,685,0.408032
+Total Spend,all rows,2000,686,0.408033
+Total Spend,all rows,2000,687,0.407983
+Total Spend,all rows,2000,688,0.407979
+Total Spend,all rows,2000,689,0.407979
+Total Spend,all rows,2000,690,0.407977
+Total Spend,all rows,2000,691,0.407989
+Total Spend,all rows,2000,692,0.407988
+Total Spend,all rows,2000,693,0.407988
+Total Spend,all rows,2000,694,0.408020
+Total Spend,all rows,2000,695,0.408020
+Total Spend,all rows,2000,696,0.408019
+Total Spend,all rows,2000,697,0.408006
+Total Spend,all rows,2000,698,0.408043
+Total Spend,all rows,2000,699,0.408000
+Total Spend,all rows,2000,700,0.408015
+Total Spend,all rows,2000,701,0.408015
+Total Spend,all rows,2000,702,0.408018
+Total Spend,all rows,2000,703,0.408021
+Total Spend,all rows,2000,704,0.408010
+Total Spend,all rows,2000,705,0.407994
+Total Spend,all rows,2000,706,0.407990
+Total Spend,all rows,2000,707,0.407980
+Total Spend,all rows,2000,708,0.407976
+Total Spend,all rows,2000,709,0.407976
+Total Spend,all rows,2000,710,0.407938
+Total Spend,all rows,2000,711,0.407949
+Total Spend,all rows,2000,712,0.407992
+Total Spend,all rows,2000,713,0.407992
+Total Spend,all rows,2000,714,0.407986
+Total Spend,all rows,2000,715,0.407980
+Total Spend,all rows,2000,716,0.407979
+Total Spend,all rows,2000,717,0.407986
+Total Spend,all rows,2000,718,0.407974
+Total Spend,all rows,2000,719,0.407969
+Total Spend,all rows,2000,720,0.407972
+Total Spend,all rows,2000,721,0.407967
+Total Spend,all rows,2000,722,0.407974
+Total Spend,all rows,2000,723,0.407973
+Total Spend,all rows,2000,724,0.407981
+Total Spend,all rows,2000,725,0.408021
+Total Spend,all rows,2000,726,0.408026
+Total Spend,all rows,2000,727,0.408027
+Total Spend,all rows,2000,728,0.408035
+Total Spend,all rows,2000,729,0.408049
+Total Spend,all rows,2000,730,0.408048
+Total Spend,all rows,2000,731,0.408051
+Total Spend,all rows,2000,732,0.408051
+Total Spend,all rows,2000,733,0.407980
+Total Spend,all rows,2000,734,0.407980
+Total Spend,all rows,2000,735,0.407980
+Total Spend,all rows,2000,736,0.407980
+Total Spend,all rows,2000,737,0.407977
+Total Spend,all rows,2000,738,0.408010
+Total Spend,all rows,2000,739,0.408009
+Total Spend,all rows,2000,740,0.408010
+Total Spend,all rows,2000,741,0.408015
+Total Spend,all rows,2000,742,0.408010
+Total Spend,all rows,2000,743,0.408010
+Total Spend,all rows,2000,744,0.408002
+Total Spend,all rows,2000,745,0.408007
+Total Spend,all rows,2000,746,0.408006
+Total Spend,all rows,2000,747,0.408023
+Total Spend,all rows,2000,748,0.408030
+Total Spend,all rows,2000,749,0.408050
+Total Spend,all rows,2000,750,0.408053
+Total Spend,all rows,2000,751,0.408068
+Total Spend,all rows,2000,752,0.408068
+Total Spend,all rows,2000,753,0.408080
+Total Spend,all rows,2000,754,0.408080
+Total Spend,all rows,2000,755,0.408075
+Total Spend,all rows,2000,756,0.408075
+Total Spend,all rows,2000,757,0.408075
+Total Spend,all rows,2000,758,0.408099
+Total Spend,all rows,2000,759,0.408119
+Total Spend,all rows,2000,760,0.408139
+Total Spend,all rows,2000,761,0.408167
+Total Spend,all rows,2000,762,0.408162
+Total Spend,all rows,2000,763,0.408170
+Total Spend,all rows,2000,764,0.408189
+Total Spend,all rows,2000,765,0.408189
+Total Spend,all rows,2000,766,0.408184
+Total Spend,all rows,2000,767,0.408193
+Total Spend,all rows,2000,768,0.408163
+Total Spend,all rows,2000,769,0.408139
+Total Spend,all rows,2000,770,0.408135
+Total Spend,all rows,2000,771,0.408135
+Total Spend,all rows,2000,772,0.408136
+Total Spend,all rows,2000,773,0.408126
+Total Spend,all rows,2000,774,0.408111
+Total Spend,all rows,2000,775,0.408106
+Total Spend,all rows,2000,776,0.408108
+Total Spend,all rows,2000,777,0.408111
+Total Spend,all rows,2000,778,0.408099
+Total Spend,all rows,2000,779,0.408076
+Total Spend,all rows,2000,780,0.408073
+Total Spend,all rows,2000,781,0.408073
+Total Spend,all rows,2000,782,0.408075
+Total Spend,all rows,2000,783,0.408074
+Total Spend,all rows,2000,784,0.408078
+Total Spend,all rows,2000,785,0.408074
+Total Spend,all rows,2000,786,0.408074
+Total Spend,all rows,2000,787,0.408083
+Total Spend,all rows,2000,788,0.408083
+Total Spend,all rows,2000,789,0.408062
+Total Spend,all rows,2000,790,0.408073
+Total Spend,all rows,2000,791,0.408070
+Total Spend,all rows,2000,792,0.408062
+Total Spend,all rows,2000,793,0.408062
+Total Spend,all rows,2000,794,0.408083
+Total Spend,all rows,2000,795,0.408099
+Total Spend,all rows,2000,796,0.408142
+Total Spend,all rows,2000,797,0.408128
+Total Spend,all rows,2000,798,0.408105
+Total Spend,all rows,2000,799,0.408090
+Total Spend,all rows,2000,800,0.408038
+Total Spend,all rows,2000,801,0.408022
+Total Spend,all rows,2000,802,0.408013
+Total Spend,all rows,2000,803,0.408011
+Total Spend,all rows,2000,804,0.408009
+Total Spend,all rows,2000,805,0.408007
+Total Spend,all rows,2000,806,0.408060
+Total Spend,all rows,2000,807,0.408006
+Total Spend,all rows,2000,808,0.408005
+Total Spend,all rows,2000,809,0.408081
+Total Spend,all rows,2000,810,0.408077
+Total Spend,all rows,2000,811,0.408046
+Total Spend,all rows,2000,812,0.408054
+Total Spend,all rows,2000,813,0.408034
+Total Spend,all rows,2000,814,0.408022
+Total Spend,all rows,2000,815,0.408014
+Total Spend,all rows,2000,816,0.408008
+Total Spend,all rows,2000,817,0.408004
+Total Spend,all rows,2000,818,0.408008
+Total Spend,all rows,2000,819,0.408008
+Total Spend,all rows,2000,820,0.408008
+Total Spend,all rows,2000,821,0.407995
+Total Spend,all rows,2000,822,0.407962
+Total Spend,all rows,2000,823,0.407959
+Total Spend,all rows,2000,824,0.407957
+Total Spend,all rows,2000,825,0.407956
+Total Spend,all rows,2000,826,0.407958
+Total Spend,all rows,2000,827,0.407962
+Total Spend,all rows,2000,828,0.407957
+Total Spend,all rows,2000,829,0.407980
+Total Spend,all rows,2000,830,0.407988
+Total Spend,all rows,2000,831,0.407997
+Total Spend,all rows,2000,832,0.407996
+Total Spend,all rows,2000,833,0.407990
+Total Spend,all rows,2000,834,0.407996
+Total Spend,all rows,2000,835,0.408014
+Total Spend,all rows,2000,836,0.408015
+Total Spend,all rows,2000,837,0.408013
+Total Spend,all rows,2000,838,0.408013
+Total Spend,all rows,2000,839,0.407996
+Total Spend,all rows,2000,840,0.407985
+Total Spend,all rows,2000,841,0.407977
+Total Spend,all rows,2000,842,0.407966
+Total Spend,all rows,2000,843,0.407894
+Total Spend,all rows,2000,844,0.407867
+Total Spend,all rows,2000,845,0.407854
+Total Spend,all rows,2000,846,0.407862
+Total Spend,all rows,2000,847,0.407946
+Total Spend,all rows,2000,848,0.407948
+Total Spend,all rows,2000,849,0.407946
+Total Spend,all rows,2000,850,0.407941
+Total Spend,all rows,2000,851,0.407896
+Total Spend,all rows,2000,852,0.407862
+Total Spend,all rows,2000,853,0.407836
+Total Spend,all rows,2000,854,0.407841
+Total Spend,all rows,2000,855,0.407838
+Total Spend,all rows,2000,856,0.407861
+Total Spend,all rows,2000,857,0.407861
+Total Spend,all rows,2000,858,0.407858
+Total Spend,all rows,2000,859,0.407863
+Total Spend,all rows,2000,860,0.407853
+Total Spend,all rows,2000,861,0.407875
+Total Spend,all rows,2000,862,0.407873
+Total Spend,all rows,2000,863,0.407881
+Total Spend,all rows,2000,864,0.407897
+Total Spend,all rows,2000,865,0.407896
+Total Spend,all rows,2000,866,0.407905
+Total Spend,all rows,2000,867,0.407899
+Total Spend,all rows,2000,868,0.407899
+Total Spend,all rows,2000,869,0.407892
+Total Spend,all rows,2000,870,0.407903
+Total Spend,all rows,2000,871,0.407908
+Total Spend,all rows,2000,872,0.407924
+Total Spend,all rows,2000,873,0.407912
+Total Spend,all rows,2000,874,0.407918
+Total Spend,all rows,2000,875,0.407930
+Total Spend,all rows,2000,876,0.407959
+Total Spend,all rows,2000,877,0.407970
+Total Spend,all rows,2000,878,0.407965
+Total Spend,all rows,2000,879,0.407982
+Total Spend,all rows,2000,880,0.407982
+Total Spend,all rows,2000,881,0.407966
+Total Spend,all rows,2000,882,0.407957
+Total Spend,all rows,2000,883,0.407932
+Total Spend,all rows,2000,884,0.407933
+Total Spend,all rows,2000,885,0.407926
+Total Spend,all rows,2000,886,0.407937
+Total Spend,all rows,2000,887,0.407915
+Total Spend,all rows,2000,888,0.407961
+Total Spend,all rows,2000,889,0.407996
+Total Spend,all rows,2000,890,0.408001
+Total Spend,all rows,2000,891,0.408013
+Total Spend,all rows,2000,892,0.407999
+Total Spend,all rows,2000,893,0.408002
+Total Spend,all rows,2000,894,0.408005
+Total Spend,all rows,2000,895,0.407999
+Total Spend,all rows,2000,896,0.407991
+Total Spend,all rows,2000,897,0.408019
+Total Spend,all rows,2000,898,0.408017
+Total Spend,all rows,2000,899,0.408005
+Total Spend,all rows,2000,900,0.407977
+Total Spend,all rows,2000,901,0.407996
+Total Spend,all rows,2000,902,0.407974
+Total Spend,all rows,2000,903,0.407988
+Total Spend,all rows,2000,904,0.408003
+Total Spend,all rows,2000,905,0.407962
+Total Spend,all rows,2000,906,0.407851
+Total Spend,all rows,2000,907,0.407849
+Total Spend,all rows,2000,908,0.407849
+Total Spend,all rows,2000,909,0.407889
+Total Spend,all rows,2000,910,0.408002
+Total Spend,all rows,2000,911,0.408081
+Total Spend,all rows,2000,912,0.408095
+Total Spend,all rows,2000,913,0.408057
+Total Spend,all rows,2000,914,0.408120
+Total Spend,all rows,2000,915,0.408080
+Total Spend,all rows,2000,916,0.407988
+Total Spend,all rows,2000,917,0.407995
+Total Spend,all rows,2000,918,0.408001
+Total Spend,all rows,2000,919,0.408006
+Total Spend,all rows,2000,920,0.408003
+Total Spend,all rows,2000,921,0.407999
+Total Spend,all rows,2000,922,0.408003
+Total Spend,all rows,2000,923,0.408011
+Total Spend,all rows,2000,924,0.408020
+Total Spend,all rows,2000,925,0.408017
+Total Spend,all rows,2000,926,0.408017
+Total Spend,all rows,2000,927,0.408019
+Total Spend,all rows,2000,928,0.408023
+Total Spend,all rows,2000,929,0.408017
+Total Spend,all rows,2000,930,0.408023
+Total Spend,all rows,2000,931,0.408043
+Total Spend,all rows,2000,932,0.408118
+Total Spend,all rows,2000,933,0.408192
+Total Spend,all rows,2000,934,0.408199
+Total Spend,all rows,2000,935,0.408124
+Total Spend,all rows,2000,936,0.408160
+Total Spend,all rows,2000,937,0.408102
+Total Spend,all rows,2000,938,0.408105
+Total Spend,all rows,2000,939,0.408101
+Total Spend,all rows,2000,940,0.408101
+Total Spend,all rows,2000,941,0.408072
+Total Spend,all rows,2000,942,0.408069
+Total Spend,all rows,2000,943,0.408072
+Total Spend,all rows,2000,944,0.408065
+Total Spend,all rows,2000,945,0.408098
+Total Spend,all rows,2000,946,0.408110
+Total Spend,all rows,2000,947,0.408153
+Total Spend,all rows,2000,948,0.408157
+Total Spend,all rows,2000,949,0.408176
+Total Spend,all rows,2000,950,0.408207
+Total Spend,all rows,2000,951,0.408197
+Total Spend,all rows,2000,952,0.408195
+Total Spend,all rows,2000,953,0.408317
+Total Spend,all rows,2000,954,0.408320
+Total Spend,all rows,2000,955,0.408323
+Total Spend,all rows,2000,956,0.408338
+Total Spend,all rows,2000,957,0.408336
+Total Spend,all rows,2000,958,0.408301
+Total Spend,all rows,2000,959,0.408337
+Total Spend,all rows,2000,960,0.408273
+Total Spend,all rows,2000,961,0.408280
+Total Spend,all rows,2000,962,0.408302
+Total Spend,all rows,2000,963,0.408297
+Total Spend,all rows,2000,964,0.408294
+Total Spend,all rows,2000,965,0.408376
+Total Spend,all rows,2000,966,0.408488
+Total Spend,all rows,2000,967,0.408267
+Total Spend,all rows,2000,968,0.408296
+Total Spend,all rows,2000,969,0.408261
+Total Spend,all rows,2000,970,0.408255
+Total Spend,all rows,2000,971,0.408249
+Total Spend,all rows,2000,972,0.408240
+Total Spend,all rows,2000,973,0.408441
+Total Spend,all rows,2000,974,0.408409
+Total Spend,all rows,2000,975,0.408311
+Total Spend,all rows,2000,976,0.408276
+Total Spend,all rows,2000,977,0.408257
+Total Spend,all rows,2000,978,0.408259
+Total Spend,all rows,2000,979,0.408311
+Total Spend,all rows,2000,980,0.408348
+Total Spend,all rows,2000,981,0.408498
+Total Spend,all rows,2000,982,0.408567
+Total Spend,all rows,2000,983,0.408566
+Total Spend,all rows,2000,984,0.408523
+Total Spend,all rows,2000,985,0.408389
+Total Spend,all rows,2000,986,0.408439
+Total Spend,all rows,2000,987,0.408366
+Total Spend,all rows,2000,988,0.408449
+Total Spend,all rows,2000,989,0.408465
+Total Spend,all rows,2000,990,0.408904
+Total Spend,all rows,2000,991,0.408837
+Total Spend,all rows,2000,992,0.408359
+Total Spend,all rows,2000,993,0.408379
+Total Spend,all rows,2000,994,0.408579
+Total Spend,all rows,2000,995,0.408554
+Total Spend,all rows,2000,996,0.409120
+Total Spend,all rows,2000,997,0.408901
+Total Spend,all rows,2000,998,0.408678
+Total Spend,all rows,2000,999,0.409013
+Total Spend,all rows,2000,1000,0.408184
+Total Spend,Payment Delay < 15.5,780,100,0.102978
+Total Spend,Payment Delay < 15.5,780,101,0.102978
+Total Spend,Payment Delay < 15.5,780,102,0.102306
+Total Spend,Payment Delay < 15.5,780,103,0.102246
+Total Spend,Payment Delay < 15.5,780,104,0.102206
+Total Spend,Payment Delay < 15.5,780,105,0.102256
+Total Spend,Payment Delay < 15.5,780,106,0.102596
+Total Spend,Payment Delay < 15.5,780,107,0.102721
+Total Spend,Payment Delay < 15.5,780,108,0.102905
+Total Spend,Payment Delay < 15.5,780,109,0.102905
+Total Spend,Payment Delay < 15.5,780,110,0.102914
+Total Spend,Payment Delay < 15.5,780,111,0.103174
+Total Spend,Payment Delay < 15.5,780,112,0.103259
+Total Spend,Payment Delay < 15.5,780,113,0.103217
+Total Spend,Payment Delay < 15.5,780,114,0.103179
+Total Spend,Payment Delay < 15.5,780,115,0.103179
+Total Spend,Payment Delay < 15.5,780,116,0.103164
+Total Spend,Payment Delay < 15.5,780,117,0.103097
+Total Spend,Payment Delay < 15.5,780,118,0.103800
+Total Spend,Payment Delay < 15.5,780,119,0.103811
+Total Spend,Payment Delay < 15.5,780,120,0.103809
+Total Spend,Payment Delay < 15.5,780,121,0.103793
+Total Spend,Payment Delay < 15.5,780,122,0.103802
+Total Spend,Payment Delay < 15.5,780,123,0.103172
+Total Spend,Payment Delay < 15.5,780,124,0.103191
+Total Spend,Payment Delay < 15.5,780,125,0.103181
+Total Spend,Payment Delay < 15.5,780,126,0.103216
+Total Spend,Payment Delay < 15.5,780,127,0.103178
+Total Spend,Payment Delay < 15.5,780,128,0.103143
+Total Spend,Payment Delay < 15.5,780,129,0.103152
+Total Spend,Payment Delay < 15.5,780,130,0.103150
+Total Spend,Payment Delay < 15.5,780,131,0.103096
+Total Spend,Payment Delay < 15.5,780,132,0.103112
+Total Spend,Payment Delay < 15.5,780,133,0.103137
+Total Spend,Payment Delay < 15.5,780,134,0.103147
+Total Spend,Payment Delay < 15.5,780,135,0.103069
+Total Spend,Payment Delay < 15.5,780,136,0.103082
+Total Spend,Payment Delay < 15.5,780,137,0.103002
+Total Spend,Payment Delay < 15.5,780,138,0.102955
+Total Spend,Payment Delay < 15.5,780,139,0.102936
+Total Spend,Payment Delay < 15.5,780,140,0.102941
+Total Spend,Payment Delay < 15.5,780,141,0.102948
+Total Spend,Payment Delay < 15.5,780,142,0.102948
+Total Spend,Payment Delay < 15.5,780,143,0.102919
+Total Spend,Payment Delay < 15.5,780,144,0.102924
+Total Spend,Payment Delay < 15.5,780,145,0.102924
+Total Spend,Payment Delay < 15.5,780,146,0.102873
+Total Spend,Payment Delay < 15.5,780,147,0.102898
+Total Spend,Payment Delay < 15.5,780,148,0.102875
+Total Spend,Payment Delay < 15.5,780,149,0.102875
+Total Spend,Payment Delay < 15.5,780,150,0.102865
+Total Spend,Payment Delay < 15.5,780,151,0.102858
+Total Spend,Payment Delay < 15.5,780,152,0.102854
+Total Spend,Payment Delay < 15.5,780,153,0.102867
+Total Spend,Payment Delay < 15.5,780,154,0.102911
+Total Spend,Payment Delay < 15.5,780,155,0.102937
+Total Spend,Payment Delay < 15.5,780,156,0.102915
+Total Spend,Payment Delay < 15.5,780,157,0.102900
+Total Spend,Payment Delay < 15.5,780,158,0.102874
+Total Spend,Payment Delay < 15.5,780,159,0.102861
+Total Spend,Payment Delay < 15.5,780,160,0.102900
+Total Spend,Payment Delay < 15.5,780,161,0.102900
+Total Spend,Payment Delay < 15.5,780,162,0.102903
+Total Spend,Payment Delay < 15.5,780,163,0.102907
+Total Spend,Payment Delay < 15.5,780,164,0.102873
+Total Spend,Payment Delay < 15.5,780,165,0.102918
+Total Spend,Payment Delay < 15.5,780,166,0.102950
+Total Spend,Payment Delay < 15.5,780,167,0.102949
+Total Spend,Payment Delay < 15.5,780,168,0.103000
+Total Spend,Payment Delay < 15.5,780,169,0.103003
+Total Spend,Payment Delay < 15.5,780,170,0.102971
+Total Spend,Payment Delay < 15.5,780,171,0.102971
+Total Spend,Payment Delay < 15.5,780,172,0.103024
+Total Spend,Payment Delay < 15.5,780,173,0.103021
+Total Spend,Payment Delay < 15.5,780,174,0.102951
+Total Spend,Payment Delay < 15.5,780,175,0.103038
+Total Spend,Payment Delay < 15.5,780,176,0.102942
+Total Spend,Payment Delay < 15.5,780,177,0.102954
+Total Spend,Payment Delay < 15.5,780,178,0.102954
+Total Spend,Payment Delay < 15.5,780,179,0.102938
+Total Spend,Payment Delay < 15.5,780,180,0.102938
+Total Spend,Payment Delay < 15.5,780,181,0.102969
+Total Spend,Payment Delay < 15.5,780,182,0.102969
+Total Spend,Payment Delay < 15.5,780,183,0.102969
+Total Spend,Payment Delay < 15.5,780,184,0.102957
+Total Spend,Payment Delay < 15.5,780,185,0.102944
+Total Spend,Payment Delay < 15.5,780,186,0.102944
+Total Spend,Payment Delay < 15.5,780,187,0.102944
+Total Spend,Payment Delay < 15.5,780,188,0.102944
+Total Spend,Payment Delay < 15.5,780,189,0.102925
+Total Spend,Payment Delay < 15.5,780,190,0.102942
+Total Spend,Payment Delay < 15.5,780,191,0.102949
+Total Spend,Payment Delay < 15.5,780,192,0.102956
+Total Spend,Payment Delay < 15.5,780,193,0.103006
+Total Spend,Payment Delay < 15.5,780,194,0.103006
+Total Spend,Payment Delay < 15.5,780,195,0.103013
+Total Spend,Payment Delay < 15.5,780,196,0.103032
+Total Spend,Payment Delay < 15.5,780,197,0.103079
+Total Spend,Payment Delay < 15.5,780,198,0.103075
+Total Spend,Payment Delay < 15.5,780,199,0.103075
+Total Spend,Payment Delay < 15.5,780,200,0.102928
+Total Spend,Payment Delay < 15.5,780,201,0.102912
+Total Spend,Payment Delay < 15.5,780,202,0.103234
+Total Spend,Payment Delay < 15.5,780,203,0.103221
+Total Spend,Payment Delay < 15.5,780,204,0.103221
+Total Spend,Payment Delay < 15.5,780,205,0.102952
+Total Spend,Payment Delay < 15.5,780,206,0.102904
+Total Spend,Payment Delay < 15.5,780,207,0.102888
+Total Spend,Payment Delay < 15.5,780,208,0.102888
+Total Spend,Payment Delay < 15.5,780,209,0.102955
+Total Spend,Payment Delay < 15.5,780,210,0.102878
+Total Spend,Payment Delay < 15.5,780,211,0.102846
+Total Spend,Payment Delay < 15.5,780,212,0.102859
+Total Spend,Payment Delay < 15.5,780,213,0.102856
+Total Spend,Payment Delay < 15.5,780,214,0.102865
+Total Spend,Payment Delay < 15.5,780,215,0.102865
+Total Spend,Payment Delay < 15.5,780,216,0.102892
+Total Spend,Payment Delay < 15.5,780,217,0.102921
+Total Spend,Payment Delay < 15.5,780,218,0.102896
+Total Spend,Payment Delay < 15.5,780,219,0.102937
+Total Spend,Payment Delay < 15.5,780,220,0.102960
+Total Spend,Payment Delay < 15.5,780,221,0.102989
+Total Spend,Payment Delay < 15.5,780,222,0.103029
+Total Spend,Payment Delay < 15.5,780,223,0.103048
+Total Spend,Payment Delay < 15.5,780,224,0.103050
+Total Spend,Payment Delay < 15.5,780,225,0.103061
+Total Spend,Payment Delay < 15.5,780,226,0.103071
+Total Spend,Payment Delay < 15.5,780,227,0.103083
+Total Spend,Payment Delay < 15.5,780,228,0.103083
+Total Spend,Payment Delay < 15.5,780,229,0.103087
+Total Spend,Payment Delay < 15.5,780,230,0.103062
+Total Spend,Payment Delay < 15.5,780,231,0.103062
+Total Spend,Payment Delay < 15.5,780,232,0.103036
+Total Spend,Payment Delay < 15.5,780,233,0.103010
+Total Spend,Payment Delay < 15.5,780,234,0.102996
+Total Spend,Payment Delay < 15.5,780,235,0.102996
+Total Spend,Payment Delay < 15.5,780,236,0.103066
+Total Spend,Payment Delay < 15.5,780,237,0.103059
+Total Spend,Payment Delay < 15.5,780,238,0.103059
+Total Spend,Payment Delay < 15.5,780,239,0.103059
+Total Spend,Payment Delay < 15.5,780,240,0.103399
+Total Spend,Payment Delay < 15.5,780,241,0.102963
+Total Spend,Payment Delay < 15.5,780,242,0.102963
+Total Spend,Payment Delay < 15.5,780,243,0.102963
+Total Spend,Payment Delay < 15.5,780,244,0.102958
+Total Spend,Payment Delay < 15.5,780,245,0.102932
+Total Spend,Payment Delay < 15.5,780,246,0.102932
+Total Spend,Payment Delay < 15.5,780,247,0.102844
+Total Spend,Payment Delay < 15.5,780,248,0.102834
+Total Spend,Payment Delay < 15.5,780,249,0.102759
+Total Spend,Payment Delay < 15.5,780,250,0.102721
+Total Spend,Payment Delay < 15.5,780,251,0.102753
+Total Spend,Payment Delay < 15.5,780,252,0.102753
+Total Spend,Payment Delay < 15.5,780,253,0.102762
+Total Spend,Payment Delay < 15.5,780,254,0.102753
+Total Spend,Payment Delay < 15.5,780,255,0.102894
+Total Spend,Payment Delay < 15.5,780,256,0.102894
+Total Spend,Payment Delay < 15.5,780,257,0.102840
+Total Spend,Payment Delay < 15.5,780,258,0.102828
+Total Spend,Payment Delay < 15.5,780,259,0.102814
+Total Spend,Payment Delay < 15.5,780,260,0.102827
+Total Spend,Payment Delay < 15.5,780,261,0.102849
+Total Spend,Payment Delay < 15.5,780,262,0.102887
+Total Spend,Payment Delay < 15.5,780,263,0.102899
+Total Spend,Payment Delay < 15.5,780,264,0.102871
+Total Spend,Payment Delay < 15.5,780,265,0.102878
+Total Spend,Payment Delay < 15.5,780,266,0.102843
+Total Spend,Payment Delay < 15.5,780,267,0.102836
+Total Spend,Payment Delay < 15.5,780,268,0.102795
+Total Spend,Payment Delay < 15.5,780,269,0.102816
+Total Spend,Payment Delay < 15.5,780,270,0.102804
+Total Spend,Payment Delay < 15.5,780,271,0.102701
+Total Spend,Payment Delay < 15.5,780,272,0.102587
+Total Spend,Payment Delay < 15.5,780,273,0.102573
+Total Spend,Payment Delay < 15.5,780,274,0.102562
+Total Spend,Payment Delay < 15.5,780,275,0.102511
+Total Spend,Payment Delay < 15.5,780,276,0.102467
+Total Spend,Payment Delay < 15.5,780,277,0.102449
+Total Spend,Payment Delay < 15.5,780,278,0.102271
+Total Spend,Payment Delay < 15.5,780,279,0.102186
+Total Spend,Payment Delay < 15.5,780,280,0.102179
+Total Spend,Payment Delay < 15.5,780,281,0.102168
+Total Spend,Payment Delay < 15.5,780,282,0.102161
+Total Spend,Payment Delay < 15.5,780,283,0.102161
+Total Spend,Payment Delay < 15.5,780,284,0.102083
+Total Spend,Payment Delay < 15.5,780,285,0.102076
+Total Spend,Payment Delay < 15.5,780,286,0.102011
+Total Spend,Payment Delay < 15.5,780,287,0.102009
+Total Spend,Payment Delay < 15.5,780,288,0.101897
+Total Spend,Payment Delay < 15.5,780,289,0.101808
+Total Spend,Payment Delay < 15.5,780,290,0.101613
+Total Spend,Payment Delay < 15.5,780,291,0.101548
+Total Spend,Payment Delay < 15.5,780,292,0.101355
+Total Spend,Payment Delay < 15.5,780,293,0.101220
+Total Spend,Payment Delay < 15.5,780,294,0.101115
+Total Spend,Payment Delay < 15.5,780,295,0.101139
+Total Spend,Payment Delay < 15.5,780,296,0.100466
+Total Spend,Payment Delay < 15.5,780,297,0.100016
+Total Spend,Payment Delay < 15.5,780,298,0.099781
+Total Spend,Payment Delay < 15.5,780,299,0.099484
+Total Spend,Payment Delay < 15.5,780,300,0.096322
+Total Spend,Payment Delay < 15.5,780,301,0.092093
+Total Spend,Payment Delay < 15.5,780,302,0.090578
+Total Spend,Payment Delay < 15.5,780,303,0.089062
+Total Spend,Payment Delay < 15.5,780,304,0.088639
+Total Spend,Payment Delay < 15.5,780,305,0.088117
+Total Spend,Payment Delay < 15.5,780,306,0.087287
+Total Spend,Payment Delay < 15.5,780,307,0.086572
+Total Spend,Payment Delay < 15.5,780,308,0.086469
+Total Spend,Payment Delay < 15.5,780,309,0.086328
+Total Spend,Payment Delay < 15.5,780,310,0.086130
+Total Spend,Payment Delay < 15.5,780,311,0.086017
+Total Spend,Payment Delay < 15.5,780,312,0.085801
+Total Spend,Payment Delay < 15.5,780,313,0.085444
+Total Spend,Payment Delay < 15.5,780,314,0.085211
+Total Spend,Payment Delay < 15.5,780,315,0.085038
+Total Spend,Payment Delay < 15.5,780,316,0.085047
+Total Spend,Payment Delay < 15.5,780,317,0.085015
+Total Spend,Payment Delay < 15.5,780,318,0.084714
+Total Spend,Payment Delay < 15.5,780,319,0.084178
+Total Spend,Payment Delay < 15.5,780,320,0.084148
+Total Spend,Payment Delay < 15.5,780,321,0.084145
+Total Spend,Payment Delay < 15.5,780,322,0.084132
+Total Spend,Payment Delay < 15.5,780,323,0.084197
+Total Spend,Payment Delay < 15.5,780,324,0.084165
+Total Spend,Payment Delay < 15.5,780,325,0.084168
+Total Spend,Payment Delay < 15.5,780,326,0.084183
+Total Spend,Payment Delay < 15.5,780,327,0.084096
+Total Spend,Payment Delay < 15.5,780,328,0.084074
+Total Spend,Payment Delay < 15.5,780,329,0.084067
+Total Spend,Payment Delay < 15.5,780,330,0.083987
+Total Spend,Payment Delay < 15.5,780,331,0.084099
+Total Spend,Payment Delay < 15.5,780,332,0.084266
+Total Spend,Payment Delay < 15.5,780,333,0.084250
+Total Spend,Payment Delay < 15.5,780,334,0.084113
+Total Spend,Payment Delay < 15.5,780,335,0.084093
+Total Spend,Payment Delay < 15.5,780,336,0.084042
+Total Spend,Payment Delay < 15.5,780,337,0.084042
+Total Spend,Payment Delay < 15.5,780,338,0.084042
+Total Spend,Payment Delay < 15.5,780,339,0.083946
+Total Spend,Payment Delay < 15.5,780,340,0.083946
+Total Spend,Payment Delay < 15.5,780,341,0.083946
+Total Spend,Payment Delay < 15.5,780,342,0.083933
+Total Spend,Payment Delay < 15.5,780,343,0.083920
+Total Spend,Payment Delay < 15.5,780,344,0.083897
+Total Spend,Payment Delay < 15.5,780,345,0.083865
+Total Spend,Payment Delay < 15.5,780,346,0.083865
+Total Spend,Payment Delay < 15.5,780,347,0.083848
+Total Spend,Payment Delay < 15.5,780,348,0.083841
+Total Spend,Payment Delay < 15.5,780,349,0.083835
+Total Spend,Payment Delay < 15.5,780,350,0.083844
+Total Spend,Payment Delay < 15.5,780,351,0.083841
+Total Spend,Payment Delay < 15.5,780,352,0.083833
+Total Spend,Payment Delay < 15.5,780,353,0.083833
+Total Spend,Payment Delay < 15.5,780,354,0.083781
+Total Spend,Payment Delay < 15.5,780,355,0.083743
+Total Spend,Payment Delay < 15.5,780,356,0.083736
+Total Spend,Payment Delay < 15.5,780,357,0.083724
+Total Spend,Payment Delay < 15.5,780,358,0.083733
+Total Spend,Payment Delay < 15.5,780,359,0.083733
+Total Spend,Payment Delay < 15.5,780,360,0.083733
+Total Spend,Payment Delay < 15.5,780,361,0.083733
+Total Spend,Payment Delay < 15.5,780,362,0.083743
+Total Spend,Payment Delay < 15.5,780,363,0.083747
+Total Spend,Payment Delay < 15.5,780,364,0.083737
+Total Spend,Payment Delay < 15.5,780,365,0.083746
+Total Spend,Payment Delay < 15.5,780,366,0.083781
+Total Spend,Payment Delay < 15.5,780,367,0.083769
+Total Spend,Payment Delay < 15.5,780,368,0.083742
+Total Spend,Payment Delay < 15.5,780,369,0.083742
+Total Spend,Payment Delay < 15.5,780,370,0.083742
+Total Spend,Payment Delay < 15.5,780,371,0.083729
+Total Spend,Payment Delay < 15.5,780,372,0.083733
+Total Spend,Payment Delay < 15.5,780,373,0.083733
+Total Spend,Payment Delay < 15.5,780,374,0.083726
+Total Spend,Payment Delay < 15.5,780,375,0.083707
+Total Spend,Payment Delay < 15.5,780,376,0.083704
+Total Spend,Payment Delay < 15.5,780,377,0.083704
+Total Spend,Payment Delay < 15.5,780,378,0.083669
+Total Spend,Payment Delay < 15.5,780,379,0.083662
+Total Spend,Payment Delay < 15.5,780,380,0.083651
+Total Spend,Payment Delay < 15.5,780,381,0.083651
+Total Spend,Payment Delay < 15.5,780,382,0.083641
+Total Spend,Payment Delay < 15.5,780,383,0.083628
+Total Spend,Payment Delay < 15.5,780,384,0.083628
+Total Spend,Payment Delay < 15.5,780,385,0.083628
+Total Spend,Payment Delay < 15.5,780,386,0.083601
+Total Spend,Payment Delay < 15.5,780,387,0.083594
+Total Spend,Payment Delay < 15.5,780,388,0.083594
+Total Spend,Payment Delay < 15.5,780,389,0.083447
+Total Spend,Payment Delay < 15.5,780,390,0.083446
+Total Spend,Payment Delay < 15.5,780,391,0.083456
+Total Spend,Payment Delay < 15.5,780,392,0.083411
+Total Spend,Payment Delay < 15.5,780,393,0.083392
+Total Spend,Payment Delay < 15.5,780,394,0.083388
+Total Spend,Payment Delay < 15.5,780,395,0.083391
+Total Spend,Payment Delay < 15.5,780,396,0.083381
+Total Spend,Payment Delay < 15.5,780,397,0.083366
+Total Spend,Payment Delay < 15.5,780,398,0.083398
+Total Spend,Payment Delay < 15.5,780,399,0.083398
+Total Spend,Payment Delay < 15.5,780,400,0.083385
+Total Spend,Payment Delay < 15.5,780,401,0.083382
+Total Spend,Payment Delay < 15.5,780,402,0.083369
+Total Spend,Payment Delay < 15.5,780,403,0.083504
+Total Spend,Payment Delay < 15.5,780,404,0.083504
+Total Spend,Payment Delay < 15.5,780,405,0.083497
+Total Spend,Payment Delay < 15.5,780,406,0.083497
+Total Spend,Payment Delay < 15.5,780,407,0.083472
+Total Spend,Payment Delay < 15.5,780,408,0.083472
+Total Spend,Payment Delay < 15.5,780,409,0.083478
+Total Spend,Payment Delay < 15.5,780,410,0.083478
+Total Spend,Payment Delay < 15.5,780,411,0.083473
+Total Spend,Payment Delay < 15.5,780,412,0.083473
+Total Spend,Payment Delay < 15.5,780,413,0.083492
+Total Spend,Payment Delay < 15.5,780,414,0.083499
+Total Spend,Payment Delay < 15.5,780,415,0.083499
+Total Spend,Payment Delay < 15.5,780,416,0.083499
+Total Spend,Payment Delay < 15.5,780,417,0.083486
+Total Spend,Payment Delay < 15.5,780,418,0.083485
+Total Spend,Payment Delay < 15.5,780,419,0.083501
+Total Spend,Payment Delay < 15.5,780,420,0.083501
+Total Spend,Payment Delay < 15.5,780,421,0.083501
+Total Spend,Payment Delay < 15.5,780,422,0.083513
+Total Spend,Payment Delay < 15.5,780,423,0.083518
+Total Spend,Payment Delay < 15.5,780,424,0.083505
+Total Spend,Payment Delay < 15.5,780,425,0.083511
+Total Spend,Payment Delay < 15.5,780,426,0.083478
+Total Spend,Payment Delay < 15.5,780,427,0.083478
+Total Spend,Payment Delay < 15.5,780,428,0.083467
+Total Spend,Payment Delay < 15.5,780,429,0.083532
+Total Spend,Payment Delay < 15.5,780,430,0.083532
+Total Spend,Payment Delay < 15.5,780,431,0.083558
+Total Spend,Payment Delay < 15.5,780,432,0.083558
+Total Spend,Payment Delay < 15.5,780,433,0.083552
+Total Spend,Payment Delay < 15.5,780,434,0.083544
+Total Spend,Payment Delay < 15.5,780,435,0.083551
+Total Spend,Payment Delay < 15.5,780,436,0.083551
+Total Spend,Payment Delay < 15.5,780,437,0.083551
+Total Spend,Payment Delay < 15.5,780,438,0.083551
+Total Spend,Payment Delay < 15.5,780,439,0.083570
+Total Spend,Payment Delay < 15.5,780,440,0.083564
+Total Spend,Payment Delay < 15.5,780,441,0.083559
+Total Spend,Payment Delay < 15.5,780,442,0.083559
+Total Spend,Payment Delay < 15.5,780,443,0.083567
+Total Spend,Payment Delay < 15.5,780,444,0.083567
+Total Spend,Payment Delay < 15.5,780,445,0.083568
+Total Spend,Payment Delay < 15.5,780,446,0.083568
+Total Spend,Payment Delay < 15.5,780,447,0.083555
+Total Spend,Payment Delay < 15.5,780,448,0.083555
+Total Spend,Payment Delay < 15.5,780,449,0.083488
+Total Spend,Payment Delay < 15.5,780,450,0.083483
+Total Spend,Payment Delay < 15.5,780,451,0.083483
+Total Spend,Payment Delay < 15.5,780,452,0.083476
+Total Spend,Payment Delay < 15.5,780,453,0.083483
+Total Spend,Payment Delay < 15.5,780,454,0.083468
+Total Spend,Payment Delay < 15.5,780,455,0.083462
+Total Spend,Payment Delay < 15.5,780,456,0.083442
+Total Spend,Payment Delay < 15.5,780,457,0.083436
+Total Spend,Payment Delay < 15.5,780,458,0.083436
+Total Spend,Payment Delay < 15.5,780,459,0.083436
+Total Spend,Payment Delay < 15.5,780,460,0.083436
+Total Spend,Payment Delay < 15.5,780,461,0.083436
+Total Spend,Payment Delay < 15.5,780,462,0.083436
+Total Spend,Payment Delay < 15.5,780,463,0.083436
+Total Spend,Payment Delay < 15.5,780,464,0.083453
+Total Spend,Payment Delay < 15.5,780,465,0.083453
+Total Spend,Payment Delay < 15.5,780,466,0.083457
+Total Spend,Payment Delay < 15.5,780,467,0.083444
+Total Spend,Payment Delay < 15.5,780,468,0.083448
+Total Spend,Payment Delay < 15.5,780,469,0.083448
+Total Spend,Payment Delay < 15.5,780,470,0.083448
+Total Spend,Payment Delay < 15.5,780,471,0.083454
+Total Spend,Payment Delay < 15.5,780,472,0.083452
+Total Spend,Payment Delay < 15.5,780,473,0.083471
+Total Spend,Payment Delay < 15.5,780,474,0.083494
+Total Spend,Payment Delay < 15.5,780,475,0.083494
+Total Spend,Payment Delay < 15.5,780,476,0.083494
+Total Spend,Payment Delay < 15.5,780,477,0.083487
+Total Spend,Payment Delay < 15.5,780,478,0.083484
+Total Spend,Payment Delay < 15.5,780,479,0.083495
+Total Spend,Payment Delay < 15.5,780,480,0.083537
+Total Spend,Payment Delay < 15.5,780,481,0.083531
+Total Spend,Payment Delay < 15.5,780,482,0.083531
+Total Spend,Payment Delay < 15.5,780,483,0.083524
+Total Spend,Payment Delay < 15.5,780,484,0.083531
+Total Spend,Payment Delay < 15.5,780,485,0.083537
+Total Spend,Payment Delay < 15.5,780,486,0.083534
+Total Spend,Payment Delay < 15.5,780,487,0.083534
+Total Spend,Payment Delay < 15.5,780,488,0.083556
+Total Spend,Payment Delay < 15.5,780,489,0.083553
+Total Spend,Payment Delay < 15.5,780,490,0.083557
+Total Spend,Payment Delay < 15.5,780,491,0.083557
+Total Spend,Payment Delay < 15.5,780,492,0.083569
+Total Spend,Payment Delay < 15.5,780,493,0.083590
+Total Spend,Payment Delay < 15.5,780,494,0.083554
+Total Spend,Payment Delay < 15.5,780,495,0.083620
+Total Spend,Payment Delay < 15.5,780,496,0.083620
+Total Spend,Payment Delay < 15.5,780,497,0.083620
+Total Spend,Payment Delay < 15.5,780,498,0.083581
+Total Spend,Payment Delay < 15.5,780,499,0.083658
+Total Spend,Payment Delay < 15.5,780,500,0.083541
+Total Spend,Payment Delay < 15.5,780,501,0.083127
+Total Spend,Payment Delay < 15.5,780,502,0.083128
+Total Spend,Payment Delay < 15.5,780,503,0.083350
+Total Spend,Payment Delay < 15.5,780,504,0.083357
+Total Spend,Payment Delay < 15.5,780,505,0.083357
+Total Spend,Payment Delay < 15.5,780,506,0.083357
+Total Spend,Payment Delay < 15.5,780,507,0.083357
+Total Spend,Payment Delay < 15.5,780,508,0.083341
+Total Spend,Payment Delay < 15.5,780,509,0.083344
+Total Spend,Payment Delay < 15.5,780,510,0.083340
+Total Spend,Payment Delay < 15.5,780,511,0.083340
+Total Spend,Payment Delay < 15.5,780,512,0.083337
+Total Spend,Payment Delay < 15.5,780,513,0.083337
+Total Spend,Payment Delay < 15.5,780,514,0.083337
+Total Spend,Payment Delay < 15.5,780,515,0.083337
+Total Spend,Payment Delay < 15.5,780,516,0.083337
+Total Spend,Payment Delay < 15.5,780,517,0.083334
+Total Spend,Payment Delay < 15.5,780,518,0.083334
+Total Spend,Payment Delay < 15.5,780,519,0.083350
+Total Spend,Payment Delay < 15.5,780,520,0.083350
+Total Spend,Payment Delay < 15.5,780,521,0.083334
+Total Spend,Payment Delay < 15.5,780,522,0.083334
+Total Spend,Payment Delay < 15.5,780,523,0.083334
+Total Spend,Payment Delay < 15.5,780,524,0.083334
+Total Spend,Payment Delay < 15.5,780,525,0.083368
+Total Spend,Payment Delay < 15.5,780,526,0.083368
+Total Spend,Payment Delay < 15.5,780,527,0.083365
+Total Spend,Payment Delay < 15.5,780,528,0.083365
+Total Spend,Payment Delay < 15.5,780,529,0.083365
+Total Spend,Payment Delay < 15.5,780,530,0.083336
+Total Spend,Payment Delay < 15.5,780,531,0.083333
+Total Spend,Payment Delay < 15.5,780,532,0.083378
+Total Spend,Payment Delay < 15.5,780,533,0.083378
+Total Spend,Payment Delay < 15.5,780,534,0.083378
+Total Spend,Payment Delay < 15.5,780,535,0.083378
+Total Spend,Payment Delay < 15.5,780,536,0.083381
+Total Spend,Payment Delay < 15.5,780,537,0.083381
+Total Spend,Payment Delay < 15.5,780,538,0.083381
+Total Spend,Payment Delay < 15.5,780,539,0.083365
+Total Spend,Payment Delay < 15.5,780,540,0.083365
+Total Spend,Payment Delay < 15.5,780,541,0.083362
+Total Spend,Payment Delay < 15.5,780,542,0.083362
+Total Spend,Payment Delay < 15.5,780,543,0.083355
+Total Spend,Payment Delay < 15.5,780,544,0.083355
+Total Spend,Payment Delay < 15.5,780,545,0.083383
+Total Spend,Payment Delay < 15.5,780,546,0.083383
+Total Spend,Payment Delay < 15.5,780,547,0.083390
+Total Spend,Payment Delay < 15.5,780,548,0.083379
+Total Spend,Payment Delay < 15.5,780,549,0.083379
+Total Spend,Payment Delay < 15.5,780,550,0.083376
+Total Spend,Payment Delay < 15.5,780,551,0.083379
+Total Spend,Payment Delay < 15.5,780,552,0.083336
+Total Spend,Payment Delay < 15.5,780,553,0.083341
+Total Spend,Payment Delay < 15.5,780,554,0.083344
+Total Spend,Payment Delay < 15.5,780,555,0.083357
+Total Spend,Payment Delay < 15.5,780,556,0.083357
+Total Spend,Payment Delay < 15.5,780,557,0.083351
+Total Spend,Payment Delay < 15.5,780,558,0.083351
+Total Spend,Payment Delay < 15.5,780,559,0.083351
+Total Spend,Payment Delay < 15.5,780,560,0.083369
+Total Spend,Payment Delay < 15.5,780,561,0.083369
+Total Spend,Payment Delay < 15.5,780,562,0.083369
+Total Spend,Payment Delay < 15.5,780,563,0.083407
+Total Spend,Payment Delay < 15.5,780,564,0.083397
+Total Spend,Payment Delay < 15.5,780,565,0.083397
+Total Spend,Payment Delay < 15.5,780,566,0.083397
+Total Spend,Payment Delay < 15.5,780,567,0.083397
+Total Spend,Payment Delay < 15.5,780,568,0.083397
+Total Spend,Payment Delay < 15.5,780,569,0.083397
+Total Spend,Payment Delay < 15.5,780,570,0.083400
+Total Spend,Payment Delay < 15.5,780,571,0.083399
+Total Spend,Payment Delay < 15.5,780,572,0.083399
+Total Spend,Payment Delay < 15.5,780,573,0.083397
+Total Spend,Payment Delay < 15.5,780,574,0.083397
+Total Spend,Payment Delay < 15.5,780,575,0.083397
+Total Spend,Payment Delay < 15.5,780,576,0.083410
+Total Spend,Payment Delay < 15.5,780,577,0.083410
+Total Spend,Payment Delay < 15.5,780,578,0.083410
+Total Spend,Payment Delay < 15.5,780,579,0.083418
+Total Spend,Payment Delay < 15.5,780,580,0.083418
+Total Spend,Payment Delay < 15.5,780,581,0.083418
+Total Spend,Payment Delay < 15.5,780,582,0.083437
+Total Spend,Payment Delay < 15.5,780,583,0.083444
+Total Spend,Payment Delay < 15.5,780,584,0.083446
+Total Spend,Payment Delay < 15.5,780,585,0.083443
+Total Spend,Payment Delay < 15.5,780,586,0.083429
+Total Spend,Payment Delay < 15.5,780,587,0.083435
+Total Spend,Payment Delay < 15.5,780,588,0.083384
+Total Spend,Payment Delay < 15.5,780,589,0.083403
+Total Spend,Payment Delay < 15.5,780,590,0.083401
+Total Spend,Payment Delay < 15.5,780,591,0.083401
+Total Spend,Payment Delay < 15.5,780,592,0.083356
+Total Spend,Payment Delay < 15.5,780,593,0.083356
+Total Spend,Payment Delay < 15.5,780,594,0.083346
+Total Spend,Payment Delay < 15.5,780,595,0.083346
+Total Spend,Payment Delay < 15.5,780,596,0.083346
+Total Spend,Payment Delay < 15.5,780,597,0.083346
+Total Spend,Payment Delay < 15.5,780,598,0.083346
+Total Spend,Payment Delay < 15.5,780,599,0.083346
+Total Spend,Payment Delay < 15.5,780,600,0.083343
+Total Spend,Payment Delay < 15.5,780,601,0.083346
+Total Spend,Payment Delay < 15.5,780,602,0.083346
+Total Spend,Payment Delay < 15.5,780,603,0.083346
+Total Spend,Payment Delay < 15.5,780,604,0.083346
+Total Spend,Payment Delay < 15.5,780,605,0.083346
+Total Spend,Payment Delay < 15.5,780,606,0.083346
+Total Spend,Payment Delay < 15.5,780,607,0.083346
+Total Spend,Payment Delay < 15.5,780,608,0.083346
+Total Spend,Payment Delay < 15.5,780,609,0.083346
+Total Spend,Payment Delay < 15.5,780,610,0.083340
+Total Spend,Payment Delay < 15.5,780,611,0.083340
+Total Spend,Payment Delay < 15.5,780,612,0.083337
+Total Spend,Payment Delay < 15.5,780,613,0.083333
+Total Spend,Payment Delay < 15.5,780,614,0.083363
+Total Spend,Payment Delay < 15.5,780,615,0.083390
+Total Spend,Payment Delay < 15.5,780,616,0.083390
+Total Spend,Payment Delay < 15.5,780,617,0.083390
+Total Spend,Payment Delay < 15.5,780,618,0.083390
+Total Spend,Payment Delay < 15.5,780,619,0.083390
+Total Spend,Payment Delay < 15.5,780,620,0.083397
+Total Spend,Payment Delay < 15.5,780,621,0.083390
+Total Spend,Payment Delay < 15.5,780,622,0.083390
+Total Spend,Payment Delay < 15.5,780,623,0.083390
+Total Spend,Payment Delay < 15.5,780,624,0.083390
+Total Spend,Payment Delay < 15.5,780,625,0.083390
+Total Spend,Payment Delay < 15.5,780,626,0.083395
+Total Spend,Payment Delay < 15.5,780,627,0.083395
+Total Spend,Payment Delay < 15.5,780,628,0.083372
+Total Spend,Payment Delay < 15.5,780,629,0.083506
+Total Spend,Payment Delay < 15.5,780,630,0.083493
+Total Spend,Payment Delay < 15.5,780,631,0.083362
+Total Spend,Payment Delay < 15.5,780,632,0.083345
+Total Spend,Payment Delay < 15.5,780,633,0.083351
+Total Spend,Payment Delay < 15.5,780,634,0.083351
+Total Spend,Payment Delay < 15.5,780,635,0.083377
+Total Spend,Payment Delay < 15.5,780,636,0.083370
+Total Spend,Payment Delay < 15.5,780,637,0.083370
+Total Spend,Payment Delay < 15.5,780,638,0.083391
+Total Spend,Payment Delay < 15.5,780,639,0.083398
+Total Spend,Payment Delay < 15.5,780,640,0.083398
+Total Spend,Payment Delay < 15.5,780,641,0.083398
+Total Spend,Payment Delay < 15.5,780,642,0.083417
+Total Spend,Payment Delay < 15.5,780,643,0.083414
+Total Spend,Payment Delay < 15.5,780,644,0.083414
+Total Spend,Payment Delay < 15.5,780,645,0.083414
+Total Spend,Payment Delay < 15.5,780,646,0.083459
+Total Spend,Payment Delay < 15.5,780,647,0.083459
+Total Spend,Payment Delay < 15.5,780,648,0.083459
+Total Spend,Payment Delay < 15.5,780,649,0.083305
+Total Spend,Payment Delay < 15.5,780,650,0.083294
+Total Spend,Payment Delay < 15.5,780,651,0.083461
+Total Spend,Payment Delay < 15.5,780,652,0.083461
+Total Spend,Payment Delay < 15.5,780,653,0.083461
+Total Spend,Payment Delay < 15.5,780,654,0.083467
+Total Spend,Payment Delay < 15.5,780,655,0.083422
+Total Spend,Payment Delay < 15.5,780,656,0.083407
+Total Spend,Payment Delay < 15.5,780,657,0.083402
+Total Spend,Payment Delay < 15.5,780,658,0.083409
+Total Spend,Payment Delay < 15.5,780,659,0.083409
+Total Spend,Payment Delay < 15.5,780,660,0.083409
+Total Spend,Payment Delay < 15.5,780,661,0.083404
+Total Spend,Payment Delay < 15.5,780,662,0.083420
+Total Spend,Payment Delay < 15.5,780,663,0.083429
+Total Spend,Payment Delay < 15.5,780,664,0.083429
+Total Spend,Payment Delay < 15.5,780,665,0.083429
+Total Spend,Payment Delay < 15.5,780,666,0.083429
+Total Spend,Payment Delay < 15.5,780,667,0.083421
+Total Spend,Payment Delay < 15.5,780,668,0.083430
+Total Spend,Payment Delay < 15.5,780,669,0.083443
+Total Spend,Payment Delay < 15.5,780,670,0.083473
+Total Spend,Payment Delay < 15.5,780,671,0.083477
+Total Spend,Payment Delay < 15.5,780,672,0.083477
+Total Spend,Payment Delay < 15.5,780,673,0.083487
+Total Spend,Payment Delay < 15.5,780,674,0.083470
+Total Spend,Payment Delay < 15.5,780,675,0.083470
+Total Spend,Payment Delay < 15.5,780,676,0.083421
+Total Spend,Payment Delay < 15.5,780,677,0.083387
+Total Spend,Payment Delay < 15.5,780,678,0.083398
+Total Spend,Payment Delay < 15.5,780,679,0.083398
+Total Spend,Payment Delay < 15.5,780,680,0.083398
+Total Spend,Payment Delay < 15.5,780,681,0.083398
+Total Spend,Payment Delay < 15.5,780,682,0.083374
+Total Spend,Payment Delay < 15.5,780,683,0.083368
+Total Spend,Payment Delay < 15.5,780,684,0.083370
+Total Spend,Payment Delay < 15.5,780,685,0.083370
+Total Spend,Payment Delay < 15.5,780,686,0.083370
+Total Spend,Payment Delay < 15.5,780,687,0.083336
+Total Spend,Payment Delay < 15.5,780,688,0.083329
+Total Spend,Payment Delay < 15.5,780,689,0.083329
+Total Spend,Payment Delay < 15.5,780,690,0.083323
+Total Spend,Payment Delay < 15.5,780,691,0.083323
+Total Spend,Payment Delay < 15.5,780,692,0.083323
+Total Spend,Payment Delay < 15.5,780,693,0.083329
+Total Spend,Payment Delay < 15.5,780,694,0.083401
+Total Spend,Payment Delay < 15.5,780,695,0.083409
+Total Spend,Payment Delay < 15.5,780,696,0.083409
+Total Spend,Payment Delay < 15.5,780,697,0.083404
+Total Spend,Payment Delay < 15.5,780,698,0.083402
+Total Spend,Payment Delay < 15.5,780,699,0.083321
+Total Spend,Payment Delay < 15.5,780,700,0.083321
+Total Spend,Payment Delay < 15.5,780,701,0.083308
+Total Spend,Payment Delay < 15.5,780,702,0.083308
+Total Spend,Payment Delay < 15.5,780,703,0.083314
+Total Spend,Payment Delay < 15.5,780,704,0.083296
+Total Spend,Payment Delay < 15.5,780,705,0.083275
+Total Spend,Payment Delay < 15.5,780,706,0.083273
+Total Spend,Payment Delay < 15.5,780,707,0.083273
+Total Spend,Payment Delay < 15.5,780,708,0.083264
+Total Spend,Payment Delay < 15.5,780,709,0.083262
+Total Spend,Payment Delay < 15.5,780,710,0.083243
+Total Spend,Payment Delay < 15.5,780,711,0.083240
+Total Spend,Payment Delay < 15.5,780,712,0.083242
+Total Spend,Payment Delay < 15.5,780,713,0.083242
+Total Spend,Payment Delay < 15.5,780,714,0.083242
+Total Spend,Payment Delay < 15.5,780,715,0.083232
+Total Spend,Payment Delay < 15.5,780,716,0.083232
+Total Spend,Payment Delay < 15.5,780,717,0.083232
+Total Spend,Payment Delay < 15.5,780,718,0.083232
+Total Spend,Payment Delay < 15.5,780,719,0.083227
+Total Spend,Payment Delay < 15.5,780,720,0.083227
+Total Spend,Payment Delay < 15.5,780,721,0.083227
+Total Spend,Payment Delay < 15.5,780,722,0.083220
+Total Spend,Payment Delay < 15.5,780,723,0.083219
+Total Spend,Payment Delay < 15.5,780,724,0.083230
+Total Spend,Payment Delay < 15.5,780,725,0.083230
+Total Spend,Payment Delay < 15.5,780,726,0.083230
+Total Spend,Payment Delay < 15.5,780,727,0.083230
+Total Spend,Payment Delay < 15.5,780,728,0.083241
+Total Spend,Payment Delay < 15.5,780,729,0.083239
+Total Spend,Payment Delay < 15.5,780,730,0.083239
+Total Spend,Payment Delay < 15.5,780,731,0.083242
+Total Spend,Payment Delay < 15.5,780,732,0.083242
+Total Spend,Payment Delay < 15.5,780,733,0.083242
+Total Spend,Payment Delay < 15.5,780,734,0.083242
+Total Spend,Payment Delay < 15.5,780,735,0.083242
+Total Spend,Payment Delay < 15.5,780,736,0.083242
+Total Spend,Payment Delay < 15.5,780,737,0.083242
+Total Spend,Payment Delay < 15.5,780,738,0.083274
+Total Spend,Payment Delay < 15.5,780,739,0.083274
+Total Spend,Payment Delay < 15.5,780,740,0.083271
+Total Spend,Payment Delay < 15.5,780,741,0.083271
+Total Spend,Payment Delay < 15.5,780,742,0.083265
+Total Spend,Payment Delay < 15.5,780,743,0.083265
+Total Spend,Payment Delay < 15.5,780,744,0.083265
+Total Spend,Payment Delay < 15.5,780,745,0.083268
+Total Spend,Payment Delay < 15.5,780,746,0.083274
+Total Spend,Payment Delay < 15.5,780,747,0.083326
+Total Spend,Payment Delay < 15.5,780,748,0.083329
+Total Spend,Payment Delay < 15.5,780,749,0.083329
+Total Spend,Payment Delay < 15.5,780,750,0.083329
+Total Spend,Payment Delay < 15.5,780,751,0.083329
+Total Spend,Payment Delay < 15.5,780,752,0.083329
+Total Spend,Payment Delay < 15.5,780,753,0.083326
+Total Spend,Payment Delay < 15.5,780,754,0.083326
+Total Spend,Payment Delay < 15.5,780,755,0.083326
+Total Spend,Payment Delay < 15.5,780,756,0.083326
+Total Spend,Payment Delay < 15.5,780,757,0.083326
+Total Spend,Payment Delay < 15.5,780,758,0.083326
+Total Spend,Payment Delay < 15.5,780,759,0.083326
+Total Spend,Payment Delay < 15.5,780,760,0.083326
+Total Spend,Payment Delay < 15.5,780,761,0.083326
+Total Spend,Payment Delay < 15.5,780,762,0.083326
+Total Spend,Payment Delay < 15.5,780,763,0.083326
+Total Spend,Payment Delay < 15.5,780,764,0.083330
+Total Spend,Payment Delay < 15.5,780,765,0.083330
+Total Spend,Payment Delay < 15.5,780,766,0.083330
+Total Spend,Payment Delay < 15.5,780,767,0.083330
+Total Spend,Payment Delay < 15.5,780,768,0.083307
+Total Spend,Payment Delay < 15.5,780,769,0.083295
+Total Spend,Payment Delay < 15.5,780,770,0.083307
+Total Spend,Payment Delay < 15.5,780,771,0.083307
+Total Spend,Payment Delay < 15.5,780,772,0.083311
+Total Spend,Payment Delay < 15.5,780,773,0.083311
+Total Spend,Payment Delay < 15.5,780,774,0.083311
+Total Spend,Payment Delay < 15.5,780,775,0.083307
+Total Spend,Payment Delay < 15.5,780,776,0.083308
+Total Spend,Payment Delay < 15.5,780,777,0.083308
+Total Spend,Payment Delay < 15.5,780,778,0.083296
+Total Spend,Payment Delay < 15.5,780,779,0.083296
+Total Spend,Payment Delay < 15.5,780,780,0.083296
+Total Spend,Payment Delay < 15.5,780,781,0.083296
+Total Spend,Payment Delay < 15.5,780,782,0.083294
+Total Spend,Payment Delay < 15.5,780,783,0.083297
+Total Spend,Payment Delay < 15.5,780,784,0.083297
+Total Spend,Payment Delay < 15.5,780,785,0.083297
+Total Spend,Payment Delay < 15.5,780,786,0.083297
+Total Spend,Payment Delay < 15.5,780,787,0.083322
+Total Spend,Payment Delay < 15.5,780,788,0.083322
+Total Spend,Payment Delay < 15.5,780,789,0.083272
+Total Spend,Payment Delay < 15.5,780,790,0.083281
+Total Spend,Payment Delay < 15.5,780,791,0.083281
+Total Spend,Payment Delay < 15.5,780,792,0.083263
+Total Spend,Payment Delay < 15.5,780,793,0.083265
+Total Spend,Payment Delay < 15.5,780,794,0.083283
+Total Spend,Payment Delay < 15.5,780,795,0.083290
+Total Spend,Payment Delay < 15.5,780,796,0.083315
+Total Spend,Payment Delay < 15.5,780,797,0.083290
+Total Spend,Payment Delay < 15.5,780,798,0.083290
+Total Spend,Payment Delay < 15.5,780,799,0.083277
+Total Spend,Payment Delay < 15.5,780,800,0.083149
+Total Spend,Payment Delay < 15.5,780,801,0.083132
+Total Spend,Payment Delay < 15.5,780,802,0.083121
+Total Spend,Payment Delay < 15.5,780,803,0.083121
+Total Spend,Payment Delay < 15.5,780,804,0.083121
+Total Spend,Payment Delay < 15.5,780,805,0.083121
+Total Spend,Payment Delay < 15.5,780,806,0.083262
+Total Spend,Payment Delay < 15.5,780,807,0.083262
+Total Spend,Payment Delay < 15.5,780,808,0.083262
+Total Spend,Payment Delay < 15.5,780,809,0.083249
+Total Spend,Payment Delay < 15.5,780,810,0.083243
+Total Spend,Payment Delay < 15.5,780,811,0.083243
+Total Spend,Payment Delay < 15.5,780,812,0.083240
+Total Spend,Payment Delay < 15.5,780,813,0.083240
+Total Spend,Payment Delay < 15.5,780,814,0.083235
+Total Spend,Payment Delay < 15.5,780,815,0.083235
+Total Spend,Payment Delay < 15.5,780,816,0.083235
+Total Spend,Payment Delay < 15.5,780,817,0.083222
+Total Spend,Payment Delay < 15.5,780,818,0.083228
+Total Spend,Payment Delay < 15.5,780,819,0.083228
+Total Spend,Payment Delay < 15.5,780,820,0.083228
+Total Spend,Payment Delay < 15.5,780,821,0.083211
+Total Spend,Payment Delay < 15.5,780,822,0.083211
+Total Spend,Payment Delay < 15.5,780,823,0.083206
+Total Spend,Payment Delay < 15.5,780,824,0.083206
+Total Spend,Payment Delay < 15.5,780,825,0.083206
+Total Spend,Payment Delay < 15.5,780,826,0.083206
+Total Spend,Payment Delay < 15.5,780,827,0.083206
+Total Spend,Payment Delay < 15.5,780,828,0.083206
+Total Spend,Payment Delay < 15.5,780,829,0.083266
+Total Spend,Payment Delay < 15.5,780,830,0.083272
+Total Spend,Payment Delay < 15.5,780,831,0.083272
+Total Spend,Payment Delay < 15.5,780,832,0.083269
+Total Spend,Payment Delay < 15.5,780,833,0.083273
+Total Spend,Payment Delay < 15.5,780,834,0.083273
+Total Spend,Payment Delay < 15.5,780,835,0.083302
+Total Spend,Payment Delay < 15.5,780,836,0.083296
+Total Spend,Payment Delay < 15.5,780,837,0.083296
+Total Spend,Payment Delay < 15.5,780,838,0.083299
+Total Spend,Payment Delay < 15.5,780,839,0.083296
+Total Spend,Payment Delay < 15.5,780,840,0.083296
+Total Spend,Payment Delay < 15.5,780,841,0.083296
+Total Spend,Payment Delay < 15.5,780,842,0.083296
+Total Spend,Payment Delay < 15.5,780,843,0.083142
+Total Spend,Payment Delay < 15.5,780,844,0.083116
+Total Spend,Payment Delay < 15.5,780,845,0.083085
+Total Spend,Payment Delay < 15.5,780,846,0.083085
+Total Spend,Payment Delay < 15.5,780,847,0.083293
+Total Spend,Payment Delay < 15.5,780,848,0.083293
+Total Spend,Payment Delay < 15.5,780,849,0.083293
+Total Spend,Payment Delay < 15.5,780,850,0.083297
+Total Spend,Payment Delay < 15.5,780,851,0.083271
+Total Spend,Payment Delay < 15.5,780,852,0.083185
+Total Spend,Payment Delay < 15.5,780,853,0.083146
+Total Spend,Payment Delay < 15.5,780,854,0.083146
+Total Spend,Payment Delay < 15.5,780,855,0.083143
+Total Spend,Payment Delay < 15.5,780,856,0.083143
+Total Spend,Payment Delay < 15.5,780,857,0.083143
+Total Spend,Payment Delay < 15.5,780,858,0.083137
+Total Spend,Payment Delay < 15.5,780,859,0.083150
+Total Spend,Payment Delay < 15.5,780,860,0.083130
+Total Spend,Payment Delay < 15.5,780,861,0.083139
+Total Spend,Payment Delay < 15.5,780,862,0.083143
+Total Spend,Payment Delay < 15.5,780,863,0.083136
+Total Spend,Payment Delay < 15.5,780,864,0.083168
+Total Spend,Payment Delay < 15.5,780,865,0.083181
+Total Spend,Payment Delay < 15.5,780,866,0.083197
+Total Spend,Payment Delay < 15.5,780,867,0.083195
+Total Spend,Payment Delay < 15.5,780,868,0.083195
+Total Spend,Payment Delay < 15.5,780,869,0.083195
+Total Spend,Payment Delay < 15.5,780,870,0.083188
+Total Spend,Payment Delay < 15.5,780,871,0.083192
+Total Spend,Payment Delay < 15.5,780,872,0.083201
+Total Spend,Payment Delay < 15.5,780,873,0.083188
+Total Spend,Payment Delay < 15.5,780,874,0.083214
+Total Spend,Payment Delay < 15.5,780,875,0.083214
+Total Spend,Payment Delay < 15.5,780,876,0.083266
+Total Spend,Payment Delay < 15.5,780,877,0.083295
+Total Spend,Payment Delay < 15.5,780,878,0.083295
+Total Spend,Payment Delay < 15.5,780,879,0.083325
+Total Spend,Payment Delay < 15.5,780,880,0.083338
+Total Spend,Payment Delay < 15.5,780,881,0.083325
+Total Spend,Payment Delay < 15.5,780,882,0.083325
+Total Spend,Payment Delay < 15.5,780,883,0.083248
+Total Spend,Payment Delay < 15.5,780,884,0.083248
+Total Spend,Payment Delay < 15.5,780,885,0.083248
+Total Spend,Payment Delay < 15.5,780,886,0.083248
+Total Spend,Payment Delay < 15.5,780,887,0.083213
+Total Spend,Payment Delay < 15.5,780,888,0.083244
+Total Spend,Payment Delay < 15.5,780,889,0.083308
+Total Spend,Payment Delay < 15.5,780,890,0.083308
+Total Spend,Payment Delay < 15.5,780,891,0.083304
+Total Spend,Payment Delay < 15.5,780,892,0.083304
+Total Spend,Payment Delay < 15.5,780,893,0.083304
+Total Spend,Payment Delay < 15.5,780,894,0.083304
+Total Spend,Payment Delay < 15.5,780,895,0.083304
+Total Spend,Payment Delay < 15.5,780,896,0.083280
+Total Spend,Payment Delay < 15.5,780,897,0.083351
+Total Spend,Payment Delay < 15.5,780,898,0.083346
+Total Spend,Payment Delay < 15.5,780,899,0.083346
+Total Spend,Payment Delay < 15.5,780,900,0.083346
+Total Spend,Payment Delay < 15.5,780,901,0.083351
+Total Spend,Payment Delay < 15.5,780,902,0.083356
+Total Spend,Payment Delay < 15.5,780,903,0.083356
+Total Spend,Payment Delay < 15.5,780,904,0.083381
+Total Spend,Payment Delay < 15.5,780,905,0.083346
+Total Spend,Payment Delay < 15.5,780,906,0.083346
+Total Spend,Payment Delay < 15.5,780,907,0.083355
+Total Spend,Payment Delay < 15.5,780,908,0.083343
+Total Spend,Payment Delay < 15.5,780,909,0.083436
+Total Spend,Payment Delay < 15.5,780,910,0.083447
+Total Spend,Payment Delay < 15.5,780,911,0.083631
+Total Spend,Payment Delay < 15.5,780,912,0.083634
+Total Spend,Payment Delay < 15.5,780,913,0.083561
+Total Spend,Payment Delay < 15.5,780,914,0.083550
+Total Spend,Payment Delay < 15.5,780,915,0.083550
+Total Spend,Payment Delay < 15.5,780,916,0.083364
+Total Spend,Payment Delay < 15.5,780,917,0.083367
+Total Spend,Payment Delay < 15.5,780,918,0.083367
+Total Spend,Payment Delay < 15.5,780,919,0.083386
+Total Spend,Payment Delay < 15.5,780,920,0.083380
+Total Spend,Payment Delay < 15.5,780,921,0.083371
+Total Spend,Payment Delay < 15.5,780,922,0.083371
+Total Spend,Payment Delay < 15.5,780,923,0.083371
+Total Spend,Payment Delay < 15.5,780,924,0.083370
+Total Spend,Payment Delay < 15.5,780,925,0.083330
+Total Spend,Payment Delay < 15.5,780,926,0.083330
+Total Spend,Payment Delay < 15.5,780,927,0.083330
+Total Spend,Payment Delay < 15.5,780,928,0.083330
+Total Spend,Payment Delay < 15.5,780,929,0.083330
+Total Spend,Payment Delay < 15.5,780,930,0.083333
+Total Spend,Payment Delay < 15.5,780,931,0.083333
+Total Spend,Payment Delay < 15.5,780,932,0.083343
+Total Spend,Payment Delay < 15.5,780,933,0.083343
+Total Spend,Payment Delay < 15.5,780,934,0.083343
+Total Spend,Payment Delay < 15.5,780,935,0.083343
+Total Spend,Payment Delay < 15.5,780,936,0.083366
+Total Spend,Payment Delay < 15.5,780,937,0.083318
+Total Spend,Payment Delay < 15.5,780,938,0.083327
+Total Spend,Payment Delay < 15.5,780,939,0.083327
+Total Spend,Payment Delay < 15.5,780,940,0.083327
+Total Spend,Payment Delay < 15.5,780,941,0.083327
+Total Spend,Payment Delay < 15.5,780,942,0.083332
+Total Spend,Payment Delay < 15.5,780,943,0.083329
+Total Spend,Payment Delay < 15.5,780,944,0.083329
+Total Spend,Payment Delay < 15.5,780,945,0.083366
+Total Spend,Payment Delay < 15.5,780,946,0.083366
+Total Spend,Payment Delay < 15.5,780,947,0.083364
+Total Spend,Payment Delay < 15.5,780,948,0.083364
+Total Spend,Payment Delay < 15.5,780,949,0.083364
+Total Spend,Payment Delay < 15.5,780,950,0.083370
+Total Spend,Payment Delay < 15.5,780,951,0.083376
+Total Spend,Payment Delay < 15.5,780,952,0.083393
+Total Spend,Payment Delay < 15.5,780,953,0.083438
+Total Spend,Payment Delay < 15.5,780,954,0.083451
+Total Spend,Payment Delay < 15.5,780,955,0.083453
+Total Spend,Payment Delay < 15.5,780,956,0.083453
+Total Spend,Payment Delay < 15.5,780,957,0.083453
+Total Spend,Payment Delay < 15.5,780,958,0.083453
+Total Spend,Payment Delay < 15.5,780,959,0.083453
+Total Spend,Payment Delay < 15.5,780,960,0.083397
+Total Spend,Payment Delay < 15.5,780,961,0.083397
+Total Spend,Payment Delay < 15.5,780,962,0.083410
+Total Spend,Payment Delay < 15.5,780,963,0.083410
+Total Spend,Payment Delay < 15.5,780,964,0.083397
+Total Spend,Payment Delay < 15.5,780,965,0.083397
+Total Spend,Payment Delay < 15.5,780,966,0.083397
+Total Spend,Payment Delay < 15.5,780,967,0.083397
+Total Spend,Payment Delay < 15.5,780,968,0.083404
+Total Spend,Payment Delay < 15.5,780,969,0.083469
+Total Spend,Payment Delay < 15.5,780,970,0.083442
+Total Spend,Payment Delay < 15.5,780,971,0.083423
+Total Spend,Payment Delay < 15.5,780,972,0.083412
+Total Spend,Payment Delay < 15.5,780,973,0.083380
+Total Spend,Payment Delay < 15.5,780,974,0.083315
+Total Spend,Payment Delay < 15.5,780,975,0.083448
+Total Spend,Payment Delay < 15.5,780,976,0.083377
+Total Spend,Payment Delay < 15.5,780,977,0.083336
+Total Spend,Payment Delay < 15.5,780,978,0.083339
+Total Spend,Payment Delay < 15.5,780,979,0.083345
+Total Spend,Payment Delay < 15.5,780,980,0.083334
+Total Spend,Payment Delay < 15.5,780,981,0.083302
+Total Spend,Payment Delay < 15.5,780,982,0.083302
+Total Spend,Payment Delay < 15.5,780,983,0.083398
+Total Spend,Payment Delay < 15.5,780,984,0.083272
+Total Spend,Payment Delay < 15.5,780,985,0.083272
+Total Spend,Payment Delay < 15.5,780,986,0.083240
+Total Spend,Payment Delay < 15.5,780,987,0.083231
+Total Spend,Payment Delay < 15.5,780,988,0.083242
+Total Spend,Payment Delay < 15.5,780,989,0.083414
+Total Spend,Payment Delay < 15.5,780,990,0.083569
+Total Spend,Payment Delay < 15.5,780,991,0.083511
+Total Spend,Payment Delay < 15.5,780,992,0.083603
+Total Spend,Payment Delay < 15.5,780,993,0.083573
+Total Spend,Payment Delay < 15.5,780,994,0.084043
+Total Spend,Payment Delay < 15.5,780,995,0.083732
+Total Spend,Payment Delay < 15.5,780,996,0.084327
+Total Spend,Payment Delay < 15.5,780,997,0.083994
+Total Spend,Payment Delay < 15.5,780,998,0.083808
+Total Spend,Payment Delay < 15.5,780,999,0.084020
+Total Spend,Payment Delay < 15.5,780,1000,0.083526
+Total Spend,Payment Delay >= 15.5,1220,100,0.760999
+Total Spend,Payment Delay >= 15.5,1220,101,0.760999
+Total Spend,Payment Delay >= 15.5,1220,102,0.760735
+Total Spend,Payment Delay >= 15.5,1220,103,0.760288
+Total Spend,Payment Delay >= 15.5,1220,104,0.761227
+Total Spend,Payment Delay >= 15.5,1220,105,0.761308
+Total Spend,Payment Delay >= 15.5,1220,106,0.761832
+Total Spend,Payment Delay >= 15.5,1220,107,0.762055
+Total Spend,Payment Delay >= 15.5,1220,108,0.762206
+Total Spend,Payment Delay >= 15.5,1220,109,0.762276
+Total Spend,Payment Delay >= 15.5,1220,110,0.762234
+Total Spend,Payment Delay >= 15.5,1220,111,0.762277
+Total Spend,Payment Delay >= 15.5,1220,112,0.762277
+Total Spend,Payment Delay >= 15.5,1220,113,0.762319
+Total Spend,Payment Delay >= 15.5,1220,114,0.762200
+Total Spend,Payment Delay >= 15.5,1220,115,0.762252
+Total Spend,Payment Delay >= 15.5,1220,116,0.762275
+Total Spend,Payment Delay >= 15.5,1220,117,0.762512
+Total Spend,Payment Delay >= 15.5,1220,118,0.762501
+Total Spend,Payment Delay >= 15.5,1220,119,0.762502
+Total Spend,Payment Delay >= 15.5,1220,120,0.762433
+Total Spend,Payment Delay >= 15.5,1220,121,0.762465
+Total Spend,Payment Delay >= 15.5,1220,122,0.762437
+Total Spend,Payment Delay >= 15.5,1220,123,0.762411
+Total Spend,Payment Delay >= 15.5,1220,124,0.762413
+Total Spend,Payment Delay >= 15.5,1220,125,0.762444
+Total Spend,Payment Delay >= 15.5,1220,126,0.762455
+Total Spend,Payment Delay >= 15.5,1220,127,0.762467
+Total Spend,Payment Delay >= 15.5,1220,128,0.762479
+Total Spend,Payment Delay >= 15.5,1220,129,0.762487
+Total Spend,Payment Delay >= 15.5,1220,130,0.762515
+Total Spend,Payment Delay >= 15.5,1220,131,0.762548
+Total Spend,Payment Delay >= 15.5,1220,132,0.762544
+Total Spend,Payment Delay >= 15.5,1220,133,0.762537
+Total Spend,Payment Delay >= 15.5,1220,134,0.762546
+Total Spend,Payment Delay >= 15.5,1220,135,0.762563
+Total Spend,Payment Delay >= 15.5,1220,136,0.762566
+Total Spend,Payment Delay >= 15.5,1220,137,0.762566
+Total Spend,Payment Delay >= 15.5,1220,138,0.762543
+Total Spend,Payment Delay >= 15.5,1220,139,0.762503
+Total Spend,Payment Delay >= 15.5,1220,140,0.762475
+Total Spend,Payment Delay >= 15.5,1220,141,0.762454
+Total Spend,Payment Delay >= 15.5,1220,142,0.762467
+Total Spend,Payment Delay >= 15.5,1220,143,0.762493
+Total Spend,Payment Delay >= 15.5,1220,144,0.762514
+Total Spend,Payment Delay >= 15.5,1220,145,0.762261
+Total Spend,Payment Delay >= 15.5,1220,146,0.762259
+Total Spend,Payment Delay >= 15.5,1220,147,0.762387
+Total Spend,Payment Delay >= 15.5,1220,148,0.762535
+Total Spend,Payment Delay >= 15.5,1220,149,0.762539
+Total Spend,Payment Delay >= 15.5,1220,150,0.762488
+Total Spend,Payment Delay >= 15.5,1220,151,0.762494
+Total Spend,Payment Delay >= 15.5,1220,152,0.762494
+Total Spend,Payment Delay >= 15.5,1220,153,0.762476
+Total Spend,Payment Delay >= 15.5,1220,154,0.762477
+Total Spend,Payment Delay >= 15.5,1220,155,0.762485
+Total Spend,Payment Delay >= 15.5,1220,156,0.762467
+Total Spend,Payment Delay >= 15.5,1220,157,0.762462
+Total Spend,Payment Delay >= 15.5,1220,158,0.762453
+Total Spend,Payment Delay >= 15.5,1220,159,0.762453
+Total Spend,Payment Delay >= 15.5,1220,160,0.762443
+Total Spend,Payment Delay >= 15.5,1220,161,0.762447
+Total Spend,Payment Delay >= 15.5,1220,162,0.762442
+Total Spend,Payment Delay >= 15.5,1220,163,0.762374
+Total Spend,Payment Delay >= 15.5,1220,164,0.762381
+Total Spend,Payment Delay >= 15.5,1220,165,0.762381
+Total Spend,Payment Delay >= 15.5,1220,166,0.762346
+Total Spend,Payment Delay >= 15.5,1220,167,0.762330
+Total Spend,Payment Delay >= 15.5,1220,168,0.762324
+Total Spend,Payment Delay >= 15.5,1220,169,0.762315
+Total Spend,Payment Delay >= 15.5,1220,170,0.762300
+Total Spend,Payment Delay >= 15.5,1220,171,0.762271
+Total Spend,Payment Delay >= 15.5,1220,172,0.762260
+Total Spend,Payment Delay >= 15.5,1220,173,0.762275
+Total Spend,Payment Delay >= 15.5,1220,174,0.762278
+Total Spend,Payment Delay >= 15.5,1220,175,0.762309
+Total Spend,Payment Delay >= 15.5,1220,176,0.762299
+Total Spend,Payment Delay >= 15.5,1220,177,0.762291
+Total Spend,Payment Delay >= 15.5,1220,178,0.762291
+Total Spend,Payment Delay >= 15.5,1220,179,0.762289
+Total Spend,Payment Delay >= 15.5,1220,180,0.762306
+Total Spend,Payment Delay >= 15.5,1220,181,0.762300
+Total Spend,Payment Delay >= 15.5,1220,182,0.762300
+Total Spend,Payment Delay >= 15.5,1220,183,0.762320
+Total Spend,Payment Delay >= 15.5,1220,184,0.762320
+Total Spend,Payment Delay >= 15.5,1220,185,0.762320
+Total Spend,Payment Delay >= 15.5,1220,186,0.762306
+Total Spend,Payment Delay >= 15.5,1220,187,0.762308
+Total Spend,Payment Delay >= 15.5,1220,188,0.762291
+Total Spend,Payment Delay >= 15.5,1220,189,0.762306
+Total Spend,Payment Delay >= 15.5,1220,190,0.762311
+Total Spend,Payment Delay >= 15.5,1220,191,0.762311
+Total Spend,Payment Delay >= 15.5,1220,192,0.762302
+Total Spend,Payment Delay >= 15.5,1220,193,0.762336
+Total Spend,Payment Delay >= 15.5,1220,194,0.762340
+Total Spend,Payment Delay >= 15.5,1220,195,0.762309
+Total Spend,Payment Delay >= 15.5,1220,196,0.762314
+Total Spend,Payment Delay >= 15.5,1220,197,0.762361
+Total Spend,Payment Delay >= 15.5,1220,198,0.762342
+Total Spend,Payment Delay >= 15.5,1220,199,0.762307
+Total Spend,Payment Delay >= 15.5,1220,200,0.762308
+Total Spend,Payment Delay >= 15.5,1220,201,0.762286
+Total Spend,Payment Delay >= 15.5,1220,202,0.762320
+Total Spend,Payment Delay >= 15.5,1220,203,0.762367
+Total Spend,Payment Delay >= 15.5,1220,204,0.762358
+Total Spend,Payment Delay >= 15.5,1220,205,0.762359
+Total Spend,Payment Delay >= 15.5,1220,206,0.762354
+Total Spend,Payment Delay >= 15.5,1220,207,0.762322
+Total Spend,Payment Delay >= 15.5,1220,208,0.762319
+Total Spend,Payment Delay >= 15.5,1220,209,0.762310
+Total Spend,Payment Delay >= 15.5,1220,210,0.762288
+Total Spend,Payment Delay >= 15.5,1220,211,0.762284
+Total Spend,Payment Delay >= 15.5,1220,212,0.762318
+Total Spend,Payment Delay >= 15.5,1220,213,0.762307
+Total Spend,Payment Delay >= 15.5,1220,214,0.762308
+Total Spend,Payment Delay >= 15.5,1220,215,0.762306
+Total Spend,Payment Delay >= 15.5,1220,216,0.762323
+Total Spend,Payment Delay >= 15.5,1220,217,0.762317
+Total Spend,Payment Delay >= 15.5,1220,218,0.762309
+Total Spend,Payment Delay >= 15.5,1220,219,0.762295
+Total Spend,Payment Delay >= 15.5,1220,220,0.762295
+Total Spend,Payment Delay >= 15.5,1220,221,0.762295
+Total Spend,Payment Delay >= 15.5,1220,222,0.762234
+Total Spend,Payment Delay >= 15.5,1220,223,0.762212
+Total Spend,Payment Delay >= 15.5,1220,224,0.762166
+Total Spend,Payment Delay >= 15.5,1220,225,0.762075
+Total Spend,Payment Delay >= 15.5,1220,226,0.761984
+Total Spend,Payment Delay >= 15.5,1220,227,0.762010
+Total Spend,Payment Delay >= 15.5,1220,228,0.761988
+Total Spend,Payment Delay >= 15.5,1220,229,0.761988
+Total Spend,Payment Delay >= 15.5,1220,230,0.761974
+Total Spend,Payment Delay >= 15.5,1220,231,0.761948
+Total Spend,Payment Delay >= 15.5,1220,232,0.761952
+Total Spend,Payment Delay >= 15.5,1220,233,0.761952
+Total Spend,Payment Delay >= 15.5,1220,234,0.761864
+Total Spend,Payment Delay >= 15.5,1220,235,0.761854
+Total Spend,Payment Delay >= 15.5,1220,236,0.761825
+Total Spend,Payment Delay >= 15.5,1220,237,0.761816
+Total Spend,Payment Delay >= 15.5,1220,238,0.761807
+Total Spend,Payment Delay >= 15.5,1220,239,0.761794
+Total Spend,Payment Delay >= 15.5,1220,240,0.761796
+Total Spend,Payment Delay >= 15.5,1220,241,0.761795
+Total Spend,Payment Delay >= 15.5,1220,242,0.761799
+Total Spend,Payment Delay >= 15.5,1220,243,0.761781
+Total Spend,Payment Delay >= 15.5,1220,244,0.761768
+Total Spend,Payment Delay >= 15.5,1220,245,0.761777
+Total Spend,Payment Delay >= 15.5,1220,246,0.761784
+Total Spend,Payment Delay >= 15.5,1220,247,0.761756
+Total Spend,Payment Delay >= 15.5,1220,248,0.761746
+Total Spend,Payment Delay >= 15.5,1220,249,0.761743
+Total Spend,Payment Delay >= 15.5,1220,250,0.761713
+Total Spend,Payment Delay >= 15.5,1220,251,0.761713
+Total Spend,Payment Delay >= 15.5,1220,252,0.761685
+Total Spend,Payment Delay >= 15.5,1220,253,0.761672
+Total Spend,Payment Delay >= 15.5,1220,254,0.761661
+Total Spend,Payment Delay >= 15.5,1220,255,0.761702
+Total Spend,Payment Delay >= 15.5,1220,256,0.761698
+Total Spend,Payment Delay >= 15.5,1220,257,0.761702
+Total Spend,Payment Delay >= 15.5,1220,258,0.761691
+Total Spend,Payment Delay >= 15.5,1220,259,0.761654
+Total Spend,Payment Delay >= 15.5,1220,260,0.761656
+Total Spend,Payment Delay >= 15.5,1220,261,0.761654
+Total Spend,Payment Delay >= 15.5,1220,262,0.761559
+Total Spend,Payment Delay >= 15.5,1220,263,0.761532
+Total Spend,Payment Delay >= 15.5,1220,264,0.761483
+Total Spend,Payment Delay >= 15.5,1220,265,0.761486
+Total Spend,Payment Delay >= 15.5,1220,266,0.761465
+Total Spend,Payment Delay >= 15.5,1220,267,0.761436
+Total Spend,Payment Delay >= 15.5,1220,268,0.761429
+Total Spend,Payment Delay >= 15.5,1220,269,0.761417
+Total Spend,Payment Delay >= 15.5,1220,270,0.761416
+Total Spend,Payment Delay >= 15.5,1220,271,0.761351
+Total Spend,Payment Delay >= 15.5,1220,272,0.761521
+Total Spend,Payment Delay >= 15.5,1220,273,0.761323
+Total Spend,Payment Delay >= 15.5,1220,274,0.761533
+Total Spend,Payment Delay >= 15.5,1220,275,0.761219
+Total Spend,Payment Delay >= 15.5,1220,276,0.761215
+Total Spend,Payment Delay >= 15.5,1220,277,0.761146
+Total Spend,Payment Delay >= 15.5,1220,278,0.761165
+Total Spend,Payment Delay >= 15.5,1220,279,0.761180
+Total Spend,Payment Delay >= 15.5,1220,280,0.761151
+Total Spend,Payment Delay >= 15.5,1220,281,0.761137
+Total Spend,Payment Delay >= 15.5,1220,282,0.761100
+Total Spend,Payment Delay >= 15.5,1220,283,0.761086
+Total Spend,Payment Delay >= 15.5,1220,284,0.761088
+Total Spend,Payment Delay >= 15.5,1220,285,0.761004
+Total Spend,Payment Delay >= 15.5,1220,286,0.761005
+Total Spend,Payment Delay >= 15.5,1220,287,0.760991
+Total Spend,Payment Delay >= 15.5,1220,288,0.760896
+Total Spend,Payment Delay >= 15.5,1220,289,0.760804
+Total Spend,Payment Delay >= 15.5,1220,290,0.760746
+Total Spend,Payment Delay >= 15.5,1220,291,0.760638
+Total Spend,Payment Delay >= 15.5,1220,292,0.760587
+Total Spend,Payment Delay >= 15.5,1220,293,0.760573
+Total Spend,Payment Delay >= 15.5,1220,294,0.760419
+Total Spend,Payment Delay >= 15.5,1220,295,0.760363
+Total Spend,Payment Delay >= 15.5,1220,296,0.760262
+Total Spend,Payment Delay >= 15.5,1220,297,0.760244
+Total Spend,Payment Delay >= 15.5,1220,298,0.760178
+Total Spend,Payment Delay >= 15.5,1220,299,0.760241
+Total Spend,Payment Delay >= 15.5,1220,300,0.760181
+Total Spend,Payment Delay >= 15.5,1220,301,0.759731
+Total Spend,Payment Delay >= 15.5,1220,302,0.759365
+Total Spend,Payment Delay >= 15.5,1220,303,0.759249
+Total Spend,Payment Delay >= 15.5,1220,304,0.759288
+Total Spend,Payment Delay >= 15.5,1220,305,0.759201
+Total Spend,Payment Delay >= 15.5,1220,306,0.759093
+Total Spend,Payment Delay >= 15.5,1220,307,0.759003
+Total Spend,Payment Delay >= 15.5,1220,308,0.758960
+Total Spend,Payment Delay >= 15.5,1220,309,0.758931
+Total Spend,Payment Delay >= 15.5,1220,310,0.758904
+Total Spend,Payment Delay >= 15.5,1220,311,0.758778
+Total Spend,Payment Delay >= 15.5,1220,312,0.758719
+Total Spend,Payment Delay >= 15.5,1220,313,0.758639
+Total Spend,Payment Delay >= 15.5,1220,314,0.758605
+Total Spend,Payment Delay >= 15.5,1220,315,0.758563
+Total Spend,Payment Delay >= 15.5,1220,316,0.758432
+Total Spend,Payment Delay >= 15.5,1220,317,0.758424
+Total Spend,Payment Delay >= 15.5,1220,318,0.758383
+Total Spend,Payment Delay >= 15.5,1220,319,0.758284
+Total Spend,Payment Delay >= 15.5,1220,320,0.758262
+Total Spend,Payment Delay >= 15.5,1220,321,0.758213
+Total Spend,Payment Delay >= 15.5,1220,322,0.758217
+Total Spend,Payment Delay >= 15.5,1220,323,0.758277
+Total Spend,Payment Delay >= 15.5,1220,324,0.758109
+Total Spend,Payment Delay >= 15.5,1220,325,0.758090
+Total Spend,Payment Delay >= 15.5,1220,326,0.758044
+Total Spend,Payment Delay >= 15.5,1220,327,0.758042
+Total Spend,Payment Delay >= 15.5,1220,328,0.757961
+Total Spend,Payment Delay >= 15.5,1220,329,0.757924
+Total Spend,Payment Delay >= 15.5,1220,330,0.757911
+Total Spend,Payment Delay >= 15.5,1220,331,0.757977
+Total Spend,Payment Delay >= 15.5,1220,332,0.757979
+Total Spend,Payment Delay >= 15.5,1220,333,0.757975
+Total Spend,Payment Delay >= 15.5,1220,334,0.757916
+Total Spend,Payment Delay >= 15.5,1220,335,0.757913
+Total Spend,Payment Delay >= 15.5,1220,336,0.757898
+Total Spend,Payment Delay >= 15.5,1220,337,0.757875
+Total Spend,Payment Delay >= 15.5,1220,338,0.757867
+Total Spend,Payment Delay >= 15.5,1220,339,0.757841
+Total Spend,Payment Delay >= 15.5,1220,340,0.757842
+Total Spend,Payment Delay >= 15.5,1220,341,0.757852
+Total Spend,Payment Delay >= 15.5,1220,342,0.757854
+Total Spend,Payment Delay >= 15.5,1220,343,0.757860
+Total Spend,Payment Delay >= 15.5,1220,344,0.757809
+Total Spend,Payment Delay >= 15.5,1220,345,0.757809
+Total Spend,Payment Delay >= 15.5,1220,346,0.757815
+Total Spend,Payment Delay >= 15.5,1220,347,0.757798
+Total Spend,Payment Delay >= 15.5,1220,348,0.757784
+Total Spend,Payment Delay >= 15.5,1220,349,0.757776
+Total Spend,Payment Delay >= 15.5,1220,350,0.757756
+Total Spend,Payment Delay >= 15.5,1220,351,0.757706
+Total Spend,Payment Delay >= 15.5,1220,352,0.757699
+Total Spend,Payment Delay >= 15.5,1220,353,0.757699
+Total Spend,Payment Delay >= 15.5,1220,354,0.757686
+Total Spend,Payment Delay >= 15.5,1220,355,0.757665
+Total Spend,Payment Delay >= 15.5,1220,356,0.757647
+Total Spend,Payment Delay >= 15.5,1220,357,0.757591
+Total Spend,Payment Delay >= 15.5,1220,358,0.757591
+Total Spend,Payment Delay >= 15.5,1220,359,0.757563
+Total Spend,Payment Delay >= 15.5,1220,360,0.757546
+Total Spend,Payment Delay >= 15.5,1220,361,0.757537
+Total Spend,Payment Delay >= 15.5,1220,362,0.757575
+Total Spend,Payment Delay >= 15.5,1220,363,0.757561
+Total Spend,Payment Delay >= 15.5,1220,364,0.757555
+Total Spend,Payment Delay >= 15.5,1220,365,0.757547
+Total Spend,Payment Delay >= 15.5,1220,366,0.757543
+Total Spend,Payment Delay >= 15.5,1220,367,0.757532
+Total Spend,Payment Delay >= 15.5,1220,368,0.757532
+Total Spend,Payment Delay >= 15.5,1220,369,0.757531
+Total Spend,Payment Delay >= 15.5,1220,370,0.757523
+Total Spend,Payment Delay >= 15.5,1220,371,0.757526
+Total Spend,Payment Delay >= 15.5,1220,372,0.757517
+Total Spend,Payment Delay >= 15.5,1220,373,0.757541
+Total Spend,Payment Delay >= 15.5,1220,374,0.757543
+Total Spend,Payment Delay >= 15.5,1220,375,0.757526
+Total Spend,Payment Delay >= 15.5,1220,376,0.757526
+Total Spend,Payment Delay >= 15.5,1220,377,0.757521
+Total Spend,Payment Delay >= 15.5,1220,378,0.757532
+Total Spend,Payment Delay >= 15.5,1220,379,0.757528
+Total Spend,Payment Delay >= 15.5,1220,380,0.757673
+Total Spend,Payment Delay >= 15.5,1220,381,0.757644
+Total Spend,Payment Delay >= 15.5,1220,382,0.757656
+Total Spend,Payment Delay >= 15.5,1220,383,0.757668
+Total Spend,Payment Delay >= 15.5,1220,384,0.757729
+Total Spend,Payment Delay >= 15.5,1220,385,0.757740
+Total Spend,Payment Delay >= 15.5,1220,386,0.757717
+Total Spend,Payment Delay >= 15.5,1220,387,0.757707
+Total Spend,Payment Delay >= 15.5,1220,388,0.757576
+Total Spend,Payment Delay >= 15.5,1220,389,0.757576
+Total Spend,Payment Delay >= 15.5,1220,390,0.757561
+Total Spend,Payment Delay >= 15.5,1220,391,0.757481
+Total Spend,Payment Delay >= 15.5,1220,392,0.757448
+Total Spend,Payment Delay >= 15.5,1220,393,0.757440
+Total Spend,Payment Delay >= 15.5,1220,394,0.757433
+Total Spend,Payment Delay >= 15.5,1220,395,0.757408
+Total Spend,Payment Delay >= 15.5,1220,396,0.757405
+Total Spend,Payment Delay >= 15.5,1220,397,0.757408
+Total Spend,Payment Delay >= 15.5,1220,398,0.757408
+Total Spend,Payment Delay >= 15.5,1220,399,0.757414
+Total Spend,Payment Delay >= 15.5,1220,400,0.757424
+Total Spend,Payment Delay >= 15.5,1220,401,0.757424
+Total Spend,Payment Delay >= 15.5,1220,402,0.757414
+Total Spend,Payment Delay >= 15.5,1220,403,0.757428
+Total Spend,Payment Delay >= 15.5,1220,404,0.757421
+Total Spend,Payment Delay >= 15.5,1220,405,0.757431
+Total Spend,Payment Delay >= 15.5,1220,406,0.757392
+Total Spend,Payment Delay >= 15.5,1220,407,0.757400
+Total Spend,Payment Delay >= 15.5,1220,408,0.757400
+Total Spend,Payment Delay >= 15.5,1220,409,0.757380
+Total Spend,Payment Delay >= 15.5,1220,410,0.757370
+Total Spend,Payment Delay >= 15.5,1220,411,0.757252
+Total Spend,Payment Delay >= 15.5,1220,412,0.757268
+Total Spend,Payment Delay >= 15.5,1220,413,0.757268
+Total Spend,Payment Delay >= 15.5,1220,414,0.757373
+Total Spend,Payment Delay >= 15.5,1220,415,0.757364
+Total Spend,Payment Delay >= 15.5,1220,416,0.757356
+Total Spend,Payment Delay >= 15.5,1220,417,0.757342
+Total Spend,Payment Delay >= 15.5,1220,418,0.757341
+Total Spend,Payment Delay >= 15.5,1220,419,0.757338
+Total Spend,Payment Delay >= 15.5,1220,420,0.757342
+Total Spend,Payment Delay >= 15.5,1220,421,0.757338
+Total Spend,Payment Delay >= 15.5,1220,422,0.757335
+Total Spend,Payment Delay >= 15.5,1220,423,0.757334
+Total Spend,Payment Delay >= 15.5,1220,424,0.757326
+Total Spend,Payment Delay >= 15.5,1220,425,0.757320
+Total Spend,Payment Delay >= 15.5,1220,426,0.757313
+Total Spend,Payment Delay >= 15.5,1220,427,0.757303
+Total Spend,Payment Delay >= 15.5,1220,428,0.757303
+Total Spend,Payment Delay >= 15.5,1220,429,0.757308
+Total Spend,Payment Delay >= 15.5,1220,430,0.757311
+Total Spend,Payment Delay >= 15.5,1220,431,0.757322
+Total Spend,Payment Delay >= 15.5,1220,432,0.757320
+Total Spend,Payment Delay >= 15.5,1220,433,0.757353
+Total Spend,Payment Delay >= 15.5,1220,434,0.757349
+Total Spend,Payment Delay >= 15.5,1220,435,0.757325
+Total Spend,Payment Delay >= 15.5,1220,436,0.757322
+Total Spend,Payment Delay >= 15.5,1220,437,0.757298
+Total Spend,Payment Delay >= 15.5,1220,438,0.757280
+Total Spend,Payment Delay >= 15.5,1220,439,0.757249
+Total Spend,Payment Delay >= 15.5,1220,440,0.757245
+Total Spend,Payment Delay >= 15.5,1220,441,0.757245
+Total Spend,Payment Delay >= 15.5,1220,442,0.757238
+Total Spend,Payment Delay >= 15.5,1220,443,0.757242
+Total Spend,Payment Delay >= 15.5,1220,444,0.757213
+Total Spend,Payment Delay >= 15.5,1220,445,0.757203
+Total Spend,Payment Delay >= 15.5,1220,446,0.757203
+Total Spend,Payment Delay >= 15.5,1220,447,0.757176
+Total Spend,Payment Delay >= 15.5,1220,448,0.757100
+Total Spend,Payment Delay >= 15.5,1220,449,0.757017
+Total Spend,Payment Delay >= 15.5,1220,450,0.757016
+Total Spend,Payment Delay >= 15.5,1220,451,0.757032
+Total Spend,Payment Delay >= 15.5,1220,452,0.757025
+Total Spend,Payment Delay >= 15.5,1220,453,0.757115
+Total Spend,Payment Delay >= 15.5,1220,454,0.757145
+Total Spend,Payment Delay >= 15.5,1220,455,0.757117
+Total Spend,Payment Delay >= 15.5,1220,456,0.757109
+Total Spend,Payment Delay >= 15.5,1220,457,0.757101
+Total Spend,Payment Delay >= 15.5,1220,458,0.757120
+Total Spend,Payment Delay >= 15.5,1220,459,0.757116
+Total Spend,Payment Delay >= 15.5,1220,460,0.757110
+Total Spend,Payment Delay >= 15.5,1220,461,0.757089
+Total Spend,Payment Delay >= 15.5,1220,462,0.757089
+Total Spend,Payment Delay >= 15.5,1220,463,0.757074
+Total Spend,Payment Delay >= 15.5,1220,464,0.757078
+Total Spend,Payment Delay >= 15.5,1220,465,0.757078
+Total Spend,Payment Delay >= 15.5,1220,466,0.757057
+Total Spend,Payment Delay >= 15.5,1220,467,0.757047
+Total Spend,Payment Delay >= 15.5,1220,468,0.757046
+Total Spend,Payment Delay >= 15.5,1220,469,0.757038
+Total Spend,Payment Delay >= 15.5,1220,470,0.757026
+Total Spend,Payment Delay >= 15.5,1220,471,0.757059
+Total Spend,Payment Delay >= 15.5,1220,472,0.757036
+Total Spend,Payment Delay >= 15.5,1220,473,0.757017
+Total Spend,Payment Delay >= 15.5,1220,474,0.757038
+Total Spend,Payment Delay >= 15.5,1220,475,0.757028
+Total Spend,Payment Delay >= 15.5,1220,476,0.756945
+Total Spend,Payment Delay >= 15.5,1220,477,0.756925
+Total Spend,Payment Delay >= 15.5,1220,478,0.756918
+Total Spend,Payment Delay >= 15.5,1220,479,0.756924
+Total Spend,Payment Delay >= 15.5,1220,480,0.756876
+Total Spend,Payment Delay >= 15.5,1220,481,0.756889
+Total Spend,Payment Delay >= 15.5,1220,482,0.756752
+Total Spend,Payment Delay >= 15.5,1220,483,0.756707
+Total Spend,Payment Delay >= 15.5,1220,484,0.756674
+Total Spend,Payment Delay >= 15.5,1220,485,0.756898
+Total Spend,Payment Delay >= 15.5,1220,486,0.756823
+Total Spend,Payment Delay >= 15.5,1220,487,0.756784
+Total Spend,Payment Delay >= 15.5,1220,488,0.756741
+Total Spend,Payment Delay >= 15.5,1220,489,0.756644
+Total Spend,Payment Delay >= 15.5,1220,490,0.756404
+Total Spend,Payment Delay >= 15.5,1220,491,0.756384
+Total Spend,Payment Delay >= 15.5,1220,492,0.756546
+Total Spend,Payment Delay >= 15.5,1220,493,0.756509
+Total Spend,Payment Delay >= 15.5,1220,494,0.756445
+Total Spend,Payment Delay >= 15.5,1220,495,0.755785
+Total Spend,Payment Delay >= 15.5,1220,496,0.755459
+Total Spend,Payment Delay >= 15.5,1220,497,0.755570
+Total Spend,Payment Delay >= 15.5,1220,498,0.754500
+Total Spend,Payment Delay >= 15.5,1220,499,0.751661
+Total Spend,Payment Delay >= 15.5,1220,500,0.728149
+Total Spend,Payment Delay >= 15.5,1220,501,0.688091
+Total Spend,Payment Delay >= 15.5,1220,502,0.647164
+Total Spend,Payment Delay >= 15.5,1220,503,0.632424
+Total Spend,Payment Delay >= 15.5,1220,504,0.628779
+Total Spend,Payment Delay >= 15.5,1220,505,0.627230
+Total Spend,Payment Delay >= 15.5,1220,506,0.624946
+Total Spend,Payment Delay >= 15.5,1220,507,0.624456
+Total Spend,Payment Delay >= 15.5,1220,508,0.623461
+Total Spend,Payment Delay >= 15.5,1220,509,0.622550
+Total Spend,Payment Delay >= 15.5,1220,510,0.622184
+Total Spend,Payment Delay >= 15.5,1220,511,0.622003
+Total Spend,Payment Delay >= 15.5,1220,512,0.621723
+Total Spend,Payment Delay >= 15.5,1220,513,0.621659
+Total Spend,Payment Delay >= 15.5,1220,514,0.620726
+Total Spend,Payment Delay >= 15.5,1220,515,0.620478
+Total Spend,Payment Delay >= 15.5,1220,516,0.620303
+Total Spend,Payment Delay >= 15.5,1220,517,0.620209
+Total Spend,Payment Delay >= 15.5,1220,518,0.619995
+Total Spend,Payment Delay >= 15.5,1220,519,0.619936
+Total Spend,Payment Delay >= 15.5,1220,520,0.620031
+Total Spend,Payment Delay >= 15.5,1220,521,0.619827
+Total Spend,Payment Delay >= 15.5,1220,522,0.619688
+Total Spend,Payment Delay >= 15.5,1220,523,0.619753
+Total Spend,Payment Delay >= 15.5,1220,524,0.619400
+Total Spend,Payment Delay >= 15.5,1220,525,0.619156
+Total Spend,Payment Delay >= 15.5,1220,526,0.619229
+Total Spend,Payment Delay >= 15.5,1220,527,0.619236
+Total Spend,Payment Delay >= 15.5,1220,528,0.619143
+Total Spend,Payment Delay >= 15.5,1220,529,0.619139
+Total Spend,Payment Delay >= 15.5,1220,530,0.619144
+Total Spend,Payment Delay >= 15.5,1220,531,0.619014
+Total Spend,Payment Delay >= 15.5,1220,532,0.618946
+Total Spend,Payment Delay >= 15.5,1220,533,0.618677
+Total Spend,Payment Delay >= 15.5,1220,534,0.618651
+Total Spend,Payment Delay >= 15.5,1220,535,0.618184
+Total Spend,Payment Delay >= 15.5,1220,536,0.618092
+Total Spend,Payment Delay >= 15.5,1220,537,0.618027
+Total Spend,Payment Delay >= 15.5,1220,538,0.617930
+Total Spend,Payment Delay >= 15.5,1220,539,0.617910
+Total Spend,Payment Delay >= 15.5,1220,540,0.617580
+Total Spend,Payment Delay >= 15.5,1220,541,0.617565
+Total Spend,Payment Delay >= 15.5,1220,542,0.617270
+Total Spend,Payment Delay >= 15.5,1220,543,0.617219
+Total Spend,Payment Delay >= 15.5,1220,544,0.616932
+Total Spend,Payment Delay >= 15.5,1220,545,0.616862
+Total Spend,Payment Delay >= 15.5,1220,546,0.616847
+Total Spend,Payment Delay >= 15.5,1220,547,0.616829
+Total Spend,Payment Delay >= 15.5,1220,548,0.616834
+Total Spend,Payment Delay >= 15.5,1220,549,0.616782
+Total Spend,Payment Delay >= 15.5,1220,550,0.616751
+Total Spend,Payment Delay >= 15.5,1220,551,0.616736
+Total Spend,Payment Delay >= 15.5,1220,552,0.616706
+Total Spend,Payment Delay >= 15.5,1220,553,0.616607
+Total Spend,Payment Delay >= 15.5,1220,554,0.616620
+Total Spend,Payment Delay >= 15.5,1220,555,0.616541
+Total Spend,Payment Delay >= 15.5,1220,556,0.616510
+Total Spend,Payment Delay >= 15.5,1220,557,0.616451
+Total Spend,Payment Delay >= 15.5,1220,558,0.616424
+Total Spend,Payment Delay >= 15.5,1220,559,0.616432
+Total Spend,Payment Delay >= 15.5,1220,560,0.616465
+Total Spend,Payment Delay >= 15.5,1220,561,0.616518
+Total Spend,Payment Delay >= 15.5,1220,562,0.616560
+Total Spend,Payment Delay >= 15.5,1220,563,0.616555
+Total Spend,Payment Delay >= 15.5,1220,564,0.616547
+Total Spend,Payment Delay >= 15.5,1220,565,0.616506
+Total Spend,Payment Delay >= 15.5,1220,566,0.616494
+Total Spend,Payment Delay >= 15.5,1220,567,0.616491
+Total Spend,Payment Delay >= 15.5,1220,568,0.616489
+Total Spend,Payment Delay >= 15.5,1220,569,0.616489
+Total Spend,Payment Delay >= 15.5,1220,570,0.616351
+Total Spend,Payment Delay >= 15.5,1220,571,0.616269
+Total Spend,Payment Delay >= 15.5,1220,572,0.616251
+Total Spend,Payment Delay >= 15.5,1220,573,0.616246
+Total Spend,Payment Delay >= 15.5,1220,574,0.616238
+Total Spend,Payment Delay >= 15.5,1220,575,0.616220
+Total Spend,Payment Delay >= 15.5,1220,576,0.616203
+Total Spend,Payment Delay >= 15.5,1220,577,0.616178
+Total Spend,Payment Delay >= 15.5,1220,578,0.616163
+Total Spend,Payment Delay >= 15.5,1220,579,0.616163
+Total Spend,Payment Delay >= 15.5,1220,580,0.616111
+Total Spend,Payment Delay >= 15.5,1220,581,0.616111
+Total Spend,Payment Delay >= 15.5,1220,582,0.616114
+Total Spend,Payment Delay >= 15.5,1220,583,0.616112
+Total Spend,Payment Delay >= 15.5,1220,584,0.616094
+Total Spend,Payment Delay >= 15.5,1220,585,0.616046
+Total Spend,Payment Delay >= 15.5,1220,586,0.616080
+Total Spend,Payment Delay >= 15.5,1220,587,0.616071
+Total Spend,Payment Delay >= 15.5,1220,588,0.616016
+Total Spend,Payment Delay >= 15.5,1220,589,0.615996
+Total Spend,Payment Delay >= 15.5,1220,590,0.615985
+Total Spend,Payment Delay >= 15.5,1220,591,0.615965
+Total Spend,Payment Delay >= 15.5,1220,592,0.615993
+Total Spend,Payment Delay >= 15.5,1220,593,0.616105
+Total Spend,Payment Delay >= 15.5,1220,594,0.616108
+Total Spend,Payment Delay >= 15.5,1220,595,0.616074
+Total Spend,Payment Delay >= 15.5,1220,596,0.616099
+Total Spend,Payment Delay >= 15.5,1220,597,0.616090
+Total Spend,Payment Delay >= 15.5,1220,598,0.616010
+Total Spend,Payment Delay >= 15.5,1220,599,0.616010
+Total Spend,Payment Delay >= 15.5,1220,600,0.615972
+Total Spend,Payment Delay >= 15.5,1220,601,0.615941
+Total Spend,Payment Delay >= 15.5,1220,602,0.615941
+Total Spend,Payment Delay >= 15.5,1220,603,0.615933
+Total Spend,Payment Delay >= 15.5,1220,604,0.615768
+Total Spend,Payment Delay >= 15.5,1220,605,0.615761
+Total Spend,Payment Delay >= 15.5,1220,606,0.615739
+Total Spend,Payment Delay >= 15.5,1220,607,0.615731
+Total Spend,Payment Delay >= 15.5,1220,608,0.615731
+Total Spend,Payment Delay >= 15.5,1220,609,0.615729
+Total Spend,Payment Delay >= 15.5,1220,610,0.615726
+Total Spend,Payment Delay >= 15.5,1220,611,0.615700
+Total Spend,Payment Delay >= 15.5,1220,612,0.615700
+Total Spend,Payment Delay >= 15.5,1220,613,0.615697
+Total Spend,Payment Delay >= 15.5,1220,614,0.615727
+Total Spend,Payment Delay >= 15.5,1220,615,0.615785
+Total Spend,Payment Delay >= 15.5,1220,616,0.615784
+Total Spend,Payment Delay >= 15.5,1220,617,0.615788
+Total Spend,Payment Delay >= 15.5,1220,618,0.615784
+Total Spend,Payment Delay >= 15.5,1220,619,0.615786
+Total Spend,Payment Delay >= 15.5,1220,620,0.615743
+Total Spend,Payment Delay >= 15.5,1220,621,0.615743
+Total Spend,Payment Delay >= 15.5,1220,622,0.615743
+Total Spend,Payment Delay >= 15.5,1220,623,0.615734
+Total Spend,Payment Delay >= 15.5,1220,624,0.615734
+Total Spend,Payment Delay >= 15.5,1220,625,0.615673
+Total Spend,Payment Delay >= 15.5,1220,626,0.615673
+Total Spend,Payment Delay >= 15.5,1220,627,0.615673
+Total Spend,Payment Delay >= 15.5,1220,628,0.615761
+Total Spend,Payment Delay >= 15.5,1220,629,0.615773
+Total Spend,Payment Delay >= 15.5,1220,630,0.615756
+Total Spend,Payment Delay >= 15.5,1220,631,0.615719
+Total Spend,Payment Delay >= 15.5,1220,632,0.615718
+Total Spend,Payment Delay >= 15.5,1220,633,0.615720
+Total Spend,Payment Delay >= 15.5,1220,634,0.615718
+Total Spend,Payment Delay >= 15.5,1220,635,0.615743
+Total Spend,Payment Delay >= 15.5,1220,636,0.615743
+Total Spend,Payment Delay >= 15.5,1220,637,0.615749
+Total Spend,Payment Delay >= 15.5,1220,638,0.615758
+Total Spend,Payment Delay >= 15.5,1220,639,0.615758
+Total Spend,Payment Delay >= 15.5,1220,640,0.615758
+Total Spend,Payment Delay >= 15.5,1220,641,0.615762
+Total Spend,Payment Delay >= 15.5,1220,642,0.615762
+Total Spend,Payment Delay >= 15.5,1220,643,0.615762
+Total Spend,Payment Delay >= 15.5,1220,644,0.615764
+Total Spend,Payment Delay >= 15.5,1220,645,0.615764
+Total Spend,Payment Delay >= 15.5,1220,646,0.615756
+Total Spend,Payment Delay >= 15.5,1220,647,0.615756
+Total Spend,Payment Delay >= 15.5,1220,648,0.615760
+Total Spend,Payment Delay >= 15.5,1220,649,0.615764
+Total Spend,Payment Delay >= 15.5,1220,650,0.615759
+Total Spend,Payment Delay >= 15.5,1220,651,0.615745
+Total Spend,Payment Delay >= 15.5,1220,652,0.615753
+Total Spend,Payment Delay >= 15.5,1220,653,0.615747
+Total Spend,Payment Delay >= 15.5,1220,654,0.615775
+Total Spend,Payment Delay >= 15.5,1220,655,0.615719
+Total Spend,Payment Delay >= 15.5,1220,656,0.615706
+Total Spend,Payment Delay >= 15.5,1220,657,0.615717
+Total Spend,Payment Delay >= 15.5,1220,658,0.615721
+Total Spend,Payment Delay >= 15.5,1220,659,0.615723
+Total Spend,Payment Delay >= 15.5,1220,660,0.615725
+Total Spend,Payment Delay >= 15.5,1220,661,0.615654
+Total Spend,Payment Delay >= 15.5,1220,662,0.615664
+Total Spend,Payment Delay >= 15.5,1220,663,0.615664
+Total Spend,Payment Delay >= 15.5,1220,664,0.615662
+Total Spend,Payment Delay >= 15.5,1220,665,0.615655
+Total Spend,Payment Delay >= 15.5,1220,666,0.615666
+Total Spend,Payment Delay >= 15.5,1220,667,0.615666
+Total Spend,Payment Delay >= 15.5,1220,668,0.615675
+Total Spend,Payment Delay >= 15.5,1220,669,0.615706
+Total Spend,Payment Delay >= 15.5,1220,670,0.615742
+Total Spend,Payment Delay >= 15.5,1220,671,0.615680
+Total Spend,Payment Delay >= 15.5,1220,672,0.615658
+Total Spend,Payment Delay >= 15.5,1220,673,0.615660
+Total Spend,Payment Delay >= 15.5,1220,674,0.615673
+Total Spend,Payment Delay >= 15.5,1220,675,0.615659
+Total Spend,Payment Delay >= 15.5,1220,676,0.615659
+Total Spend,Payment Delay >= 15.5,1220,677,0.615650
+Total Spend,Payment Delay >= 15.5,1220,678,0.615627
+Total Spend,Payment Delay >= 15.5,1220,679,0.615627
+Total Spend,Payment Delay >= 15.5,1220,680,0.615631
+Total Spend,Payment Delay >= 15.5,1220,681,0.615627
+Total Spend,Payment Delay >= 15.5,1220,682,0.615620
+Total Spend,Payment Delay >= 15.5,1220,683,0.615625
+Total Spend,Payment Delay >= 15.5,1220,684,0.615611
+Total Spend,Payment Delay >= 15.5,1220,685,0.615603
+Total Spend,Payment Delay >= 15.5,1220,686,0.615605
+Total Spend,Payment Delay >= 15.5,1220,687,0.615544
+Total Spend,Payment Delay >= 15.5,1220,688,0.615543
+Total Spend,Payment Delay >= 15.5,1220,689,0.615543
+Total Spend,Payment Delay >= 15.5,1220,690,0.615543
+Total Spend,Payment Delay >= 15.5,1220,691,0.615563
+Total Spend,Payment Delay >= 15.5,1220,692,0.615560
+Total Spend,Payment Delay >= 15.5,1220,693,0.615556
+Total Spend,Payment Delay >= 15.5,1220,694,0.615563
+Total Spend,Payment Delay >= 15.5,1220,695,0.615559
+Total Spend,Payment Delay >= 15.5,1220,696,0.615556
+Total Spend,Payment Delay >= 15.5,1220,697,0.615538
+Total Spend,Payment Delay >= 15.5,1220,698,0.615600
+Total Spend,Payment Delay >= 15.5,1220,699,0.615582
+Total Spend,Payment Delay >= 15.5,1220,700,0.615606
+Total Spend,Payment Delay >= 15.5,1220,701,0.615614
+Total Spend,Payment Delay >= 15.5,1220,702,0.615619
+Total Spend,Payment Delay >= 15.5,1220,703,0.615619
+Total Spend,Payment Delay >= 15.5,1220,704,0.615613
+Total Spend,Payment Delay >= 15.5,1220,705,0.615601
+Total Spend,Payment Delay >= 15.5,1220,706,0.615596
+Total Spend,Payment Delay >= 15.5,1220,707,0.615580
+Total Spend,Payment Delay >= 15.5,1220,708,0.615579
+Total Spend,Payment Delay >= 15.5,1220,709,0.615579
+Total Spend,Payment Delay >= 15.5,1220,710,0.615530
+Total Spend,Payment Delay >= 15.5,1220,711,0.615550
+Total Spend,Payment Delay >= 15.5,1220,712,0.615619
+Total Spend,Payment Delay >= 15.5,1220,713,0.615619
+Total Spend,Payment Delay >= 15.5,1220,714,0.615610
+Total Spend,Payment Delay >= 15.5,1220,715,0.615606
+Total Spend,Payment Delay >= 15.5,1220,716,0.615604
+Total Spend,Payment Delay >= 15.5,1220,717,0.615616
+Total Spend,Payment Delay >= 15.5,1220,718,0.615596
+Total Spend,Payment Delay >= 15.5,1220,719,0.615591
+Total Spend,Payment Delay >= 15.5,1220,720,0.615596
+Total Spend,Payment Delay >= 15.5,1220,721,0.615588
+Total Spend,Payment Delay >= 15.5,1220,722,0.615604
+Total Spend,Payment Delay >= 15.5,1220,723,0.615603
+Total Spend,Payment Delay >= 15.5,1220,724,0.615608
+Total Spend,Payment Delay >= 15.5,1220,725,0.615673
+Total Spend,Payment Delay >= 15.5,1220,726,0.615682
+Total Spend,Payment Delay >= 15.5,1220,727,0.615684
+Total Spend,Payment Delay >= 15.5,1220,728,0.615690
+Total Spend,Payment Delay >= 15.5,1220,729,0.615715
+Total Spend,Payment Delay >= 15.5,1220,730,0.615712
+Total Spend,Payment Delay >= 15.5,1220,731,0.615716
+Total Spend,Payment Delay >= 15.5,1220,732,0.615715
+Total Spend,Payment Delay >= 15.5,1220,733,0.615598
+Total Spend,Payment Delay >= 15.5,1220,734,0.615598
+Total Spend,Payment Delay >= 15.5,1220,735,0.615598
+Total Spend,Payment Delay >= 15.5,1220,736,0.615598
+Total Spend,Payment Delay >= 15.5,1220,737,0.615594
+Total Spend,Payment Delay >= 15.5,1220,738,0.615628
+Total Spend,Payment Delay >= 15.5,1220,739,0.615626
+Total Spend,Payment Delay >= 15.5,1220,740,0.615630
+Total Spend,Payment Delay >= 15.5,1220,741,0.615638
+Total Spend,Payment Delay >= 15.5,1220,742,0.615634
+Total Spend,Payment Delay >= 15.5,1220,743,0.615634
+Total Spend,Payment Delay >= 15.5,1220,744,0.615621
+Total Spend,Payment Delay >= 15.5,1220,745,0.615626
+Total Spend,Payment Delay >= 15.5,1220,746,0.615621
+Total Spend,Payment Delay >= 15.5,1220,747,0.615617
+Total Spend,Payment Delay >= 15.5,1220,748,0.615626
+Total Spend,Payment Delay >= 15.5,1220,749,0.615658
+Total Spend,Payment Delay >= 15.5,1220,750,0.615663
+Total Spend,Payment Delay >= 15.5,1220,751,0.615689
+Total Spend,Payment Delay >= 15.5,1220,752,0.615689
+Total Spend,Payment Delay >= 15.5,1220,753,0.615710
+Total Spend,Payment Delay >= 15.5,1220,754,0.615710
+Total Spend,Payment Delay >= 15.5,1220,755,0.615702
+Total Spend,Payment Delay >= 15.5,1220,756,0.615702
+Total Spend,Payment Delay >= 15.5,1220,757,0.615702
+Total Spend,Payment Delay >= 15.5,1220,758,0.615742
+Total Spend,Payment Delay >= 15.5,1220,759,0.615773
+Total Spend,Payment Delay >= 15.5,1220,760,0.615806
+Total Spend,Payment Delay >= 15.5,1220,761,0.615853
+Total Spend,Payment Delay >= 15.5,1220,762,0.615845
+Total Spend,Payment Delay >= 15.5,1220,763,0.615857
+Total Spend,Payment Delay >= 15.5,1220,764,0.615886
+Total Spend,Payment Delay >= 15.5,1220,765,0.615886
+Total Spend,Payment Delay >= 15.5,1220,766,0.615878
+Total Spend,Payment Delay >= 15.5,1220,767,0.615892
+Total Spend,Payment Delay >= 15.5,1220,768,0.615857
+Total Spend,Payment Delay >= 15.5,1220,769,0.615827
+Total Spend,Payment Delay >= 15.5,1220,770,0.615811
+Total Spend,Payment Delay >= 15.5,1220,771,0.615811
+Total Spend,Payment Delay >= 15.5,1220,772,0.615811
+Total Spend,Payment Delay >= 15.5,1220,773,0.615794
+Total Spend,Payment Delay >= 15.5,1220,774,0.615771
+Total Spend,Payment Delay >= 15.5,1220,775,0.615764
+Total Spend,Payment Delay >= 15.5,1220,776,0.615766
+Total Spend,Payment Delay >= 15.5,1220,777,0.615772
+Total Spend,Payment Delay >= 15.5,1220,778,0.615761
+Total Spend,Payment Delay >= 15.5,1220,779,0.615723
+Total Spend,Payment Delay >= 15.5,1220,780,0.615718
+Total Spend,Payment Delay >= 15.5,1220,781,0.615718
+Total Spend,Payment Delay >= 15.5,1220,782,0.615722
+Total Spend,Payment Delay >= 15.5,1220,783,0.615718
+Total Spend,Payment Delay >= 15.5,1220,784,0.615725
+Total Spend,Payment Delay >= 15.5,1220,785,0.615718
+Total Spend,Payment Delay >= 15.5,1220,786,0.615718
+Total Spend,Payment Delay >= 15.5,1220,787,0.615717
+Total Spend,Payment Delay >= 15.5,1220,788,0.615717
+Total Spend,Payment Delay >= 15.5,1220,789,0.615714
+Total Spend,Payment Delay >= 15.5,1220,790,0.615727
+Total Spend,Payment Delay >= 15.5,1220,791,0.615723
+Total Spend,Payment Delay >= 15.5,1220,792,0.615720
+Total Spend,Payment Delay >= 15.5,1220,793,0.615720
+Total Spend,Payment Delay >= 15.5,1220,794,0.615741
+Total Spend,Payment Delay >= 15.5,1220,795,0.615764
+Total Spend,Payment Delay >= 15.5,1220,796,0.615818
+Total Spend,Payment Delay >= 15.5,1220,797,0.615812
+Total Spend,Payment Delay >= 15.5,1220,798,0.615774
+Total Spend,Payment Delay >= 15.5,1220,799,0.615758
+Total Spend,Payment Delay >= 15.5,1220,800,0.615754
+Total Spend,Payment Delay >= 15.5,1220,801,0.615739
+Total Spend,Payment Delay >= 15.5,1220,802,0.615731
+Total Spend,Payment Delay >= 15.5,1220,803,0.615727
+Total Spend,Payment Delay >= 15.5,1220,804,0.615725
+Total Spend,Payment Delay >= 15.5,1220,805,0.615720
+Total Spend,Payment Delay >= 15.5,1220,806,0.615718
+Total Spend,Payment Delay >= 15.5,1220,807,0.615630
+Total Spend,Payment Delay >= 15.5,1220,808,0.615627
+Total Spend,Payment Delay >= 15.5,1220,809,0.615760
+Total Spend,Payment Delay >= 15.5,1220,810,0.615757
+Total Spend,Payment Delay >= 15.5,1220,811,0.615708
+Total Spend,Payment Delay >= 15.5,1220,812,0.615722
+Total Spend,Payment Delay >= 15.5,1220,813,0.615690
+Total Spend,Payment Delay >= 15.5,1220,814,0.615673
+Total Spend,Payment Delay >= 15.5,1220,815,0.615660
+Total Spend,Payment Delay >= 15.5,1220,816,0.615650
+Total Spend,Payment Delay >= 15.5,1220,817,0.615652
+Total Spend,Payment Delay >= 15.5,1220,818,0.615654
+Total Spend,Payment Delay >= 15.5,1220,819,0.615654
+Total Spend,Payment Delay >= 15.5,1220,820,0.615654
+Total Spend,Payment Delay >= 15.5,1220,821,0.615644
+Total Spend,Payment Delay >= 15.5,1220,822,0.615590
+Total Spend,Payment Delay >= 15.5,1220,823,0.615587
+Total Spend,Payment Delay >= 15.5,1220,824,0.615585
+Total Spend,Payment Delay >= 15.5,1220,825,0.615582
+Total Spend,Payment Delay >= 15.5,1220,826,0.615586
+Total Spend,Payment Delay >= 15.5,1220,827,0.615592
+Total Spend,Payment Delay >= 15.5,1220,828,0.615585
+Total Spend,Payment Delay >= 15.5,1220,829,0.615585
+Total Spend,Payment Delay >= 15.5,1220,830,0.615594
+Total Spend,Payment Delay >= 15.5,1220,831,0.615608
+Total Spend,Payment Delay >= 15.5,1220,832,0.615608
+Total Spend,Payment Delay >= 15.5,1220,833,0.615596
+Total Spend,Payment Delay >= 15.5,1220,834,0.615606
+Total Spend,Payment Delay >= 15.5,1220,835,0.615617
+Total Spend,Payment Delay >= 15.5,1220,836,0.615622
+Total Spend,Payment Delay >= 15.5,1220,837,0.615620
+Total Spend,Payment Delay >= 15.5,1220,838,0.615618
+Total Spend,Payment Delay >= 15.5,1220,839,0.615591
+Total Spend,Payment Delay >= 15.5,1220,840,0.615573
+Total Spend,Payment Delay >= 15.5,1220,841,0.615560
+Total Spend,Payment Delay >= 15.5,1220,842,0.615542
+Total Spend,Payment Delay >= 15.5,1220,843,0.615522
+Total Spend,Payment Delay >= 15.5,1220,844,0.615495
+Total Spend,Payment Delay >= 15.5,1220,845,0.615493
+Total Spend,Payment Delay >= 15.5,1220,846,0.615506
+Total Spend,Payment Delay >= 15.5,1220,847,0.615511
+Total Spend,Payment Delay >= 15.5,1220,848,0.615515
+Total Spend,Payment Delay >= 15.5,1220,849,0.615511
+Total Spend,Payment Delay >= 15.5,1220,850,0.615500
+Total Spend,Payment Delay >= 15.5,1220,851,0.615443
+Total Spend,Payment Delay >= 15.5,1220,852,0.615443
+Total Spend,Payment Delay >= 15.5,1220,853,0.615425
+Total Spend,Payment Delay >= 15.5,1220,854,0.615432
+Total Spend,Payment Delay >= 15.5,1220,855,0.615431
+Total Spend,Payment Delay >= 15.5,1220,856,0.615467
+Total Spend,Payment Delay >= 15.5,1220,857,0.615467
+Total Spend,Payment Delay >= 15.5,1220,858,0.615467
+Total Spend,Payment Delay >= 15.5,1220,859,0.615467
+Total Spend,Payment Delay >= 15.5,1220,860,0.615463
+Total Spend,Payment Delay >= 15.5,1220,861,0.615493
+Total Spend,Payment Delay >= 15.5,1220,862,0.615487
+Total Spend,Payment Delay >= 15.5,1220,863,0.615505
+Total Spend,Payment Delay >= 15.5,1220,864,0.615510
+Total Spend,Payment Delay >= 15.5,1220,865,0.615501
+Total Spend,Payment Delay >= 15.5,1220,866,0.615504
+Total Spend,Payment Delay >= 15.5,1220,867,0.615496
+Total Spend,Payment Delay >= 15.5,1220,868,0.615496
+Total Spend,Payment Delay >= 15.5,1220,869,0.615485
+Total Spend,Payment Delay >= 15.5,1220,870,0.615508
+Total Spend,Payment Delay >= 15.5,1220,871,0.615512
+Total Spend,Payment Delay >= 15.5,1220,872,0.615533
+Total Spend,Payment Delay >= 15.5,1220,873,0.615523
+Total Spend,Payment Delay >= 15.5,1220,874,0.615515
+Total Spend,Payment Delay >= 15.5,1220,875,0.615536
+Total Spend,Payment Delay >= 15.5,1220,876,0.615549
+Total Spend,Payment Delay >= 15.5,1220,877,0.615549
+Total Spend,Payment Delay >= 15.5,1220,878,0.615541
+Total Spend,Payment Delay >= 15.5,1220,879,0.615550
+Total Spend,Payment Delay >= 15.5,1220,880,0.615541
+Total Spend,Payment Delay >= 15.5,1220,881,0.615523
+Total Spend,Payment Delay >= 15.5,1220,882,0.615508
+Total Spend,Payment Delay >= 15.5,1220,883,0.615517
+Total Spend,Payment Delay >= 15.5,1220,884,0.615519
+Total Spend,Payment Delay >= 15.5,1220,885,0.615506
+Total Spend,Payment Delay >= 15.5,1220,886,0.615525
+Total Spend,Payment Delay >= 15.5,1220,887,0.615512
+Total Spend,Payment Delay >= 15.5,1220,888,0.615567
+Total Spend,Payment Delay >= 15.5,1220,889,0.615583
+Total Spend,Payment Delay >= 15.5,1220,890,0.615591
+Total Spend,Payment Delay >= 15.5,1220,891,0.615613
+Total Spend,Payment Delay >= 15.5,1220,892,0.615592
+Total Spend,Payment Delay >= 15.5,1220,893,0.615597
+Total Spend,Payment Delay >= 15.5,1220,894,0.615601
+Total Spend,Payment Delay >= 15.5,1220,895,0.615591
+Total Spend,Payment Delay >= 15.5,1220,896,0.615593
+Total Spend,Payment Delay >= 15.5,1220,897,0.615594
+Total Spend,Payment Delay >= 15.5,1220,898,0.615594
+Total Spend,Payment Delay >= 15.5,1220,899,0.615573
+Total Spend,Payment Delay >= 15.5,1220,900,0.615527
+Total Spend,Payment Delay >= 15.5,1220,901,0.615555
+Total Spend,Payment Delay >= 15.5,1220,902,0.615517
+Total Spend,Payment Delay >= 15.5,1220,903,0.615540
+Total Spend,Payment Delay >= 15.5,1220,904,0.615547
+Total Spend,Payment Delay >= 15.5,1220,905,0.615504
+Total Spend,Payment Delay >= 15.5,1220,906,0.615322
+Total Spend,Payment Delay >= 15.5,1220,907,0.615313
+Total Spend,Payment Delay >= 15.5,1220,908,0.615320
+Total Spend,Payment Delay >= 15.5,1220,909,0.615326
+Total Spend,Payment Delay >= 15.5,1220,910,0.615505
+Total Spend,Payment Delay >= 15.5,1220,911,0.615515
+Total Spend,Payment Delay >= 15.5,1220,912,0.615537
+Total Spend,Payment Delay >= 15.5,1220,913,0.615521
+Total Spend,Payment Delay >= 15.5,1220,914,0.615632
+Total Spend,Payment Delay >= 15.5,1220,915,0.615567
+Total Spend,Payment Delay >= 15.5,1220,916,0.615535
+Total Spend,Payment Delay >= 15.5,1220,917,0.615544
+Total Spend,Payment Delay >= 15.5,1220,918,0.615554
+Total Spend,Payment Delay >= 15.5,1220,919,0.615550
+Total Spend,Payment Delay >= 15.5,1220,920,0.615549
+Total Spend,Payment Delay >= 15.5,1220,921,0.615548
+Total Spend,Payment Delay >= 15.5,1220,922,0.615554
+Total Spend,Payment Delay >= 15.5,1220,923,0.615567
+Total Spend,Payment Delay >= 15.5,1220,924,0.615582
+Total Spend,Payment Delay >= 15.5,1220,925,0.615605
+Total Spend,Payment Delay >= 15.5,1220,926,0.615605
+Total Spend,Payment Delay >= 15.5,1220,927,0.615607
+Total Spend,Payment Delay >= 15.5,1220,928,0.615614
+Total Spend,Payment Delay >= 15.5,1220,929,0.615604
+Total Spend,Payment Delay >= 15.5,1220,930,0.615612
+Total Spend,Payment Delay >= 15.5,1220,931,0.615645
+Total Spend,Payment Delay >= 15.5,1220,932,0.615761
+Total Spend,Payment Delay >= 15.5,1220,933,0.615883
+Total Spend,Payment Delay >= 15.5,1220,934,0.615893
+Total Spend,Payment Delay >= 15.5,1220,935,0.615770
+Total Spend,Payment Delay >= 15.5,1220,936,0.615815
+Total Spend,Payment Delay >= 15.5,1220,937,0.615750
+Total Spend,Payment Delay >= 15.5,1220,938,0.615750
+Total Spend,Payment Delay >= 15.5,1220,939,0.615744
+Total Spend,Payment Delay >= 15.5,1220,940,0.615744
+Total Spend,Payment Delay >= 15.5,1220,941,0.615695
+Total Spend,Payment Delay >= 15.5,1220,942,0.615688
+Total Spend,Payment Delay >= 15.5,1220,943,0.615694
+Total Spend,Payment Delay >= 15.5,1220,944,0.615683
+Total Spend,Payment Delay >= 15.5,1220,945,0.615713
+Total Spend,Payment Delay >= 15.5,1220,946,0.615733
+Total Spend,Payment Delay >= 15.5,1220,947,0.615805
+Total Spend,Payment Delay >= 15.5,1220,948,0.615812
+Total Spend,Payment Delay >= 15.5,1220,949,0.615842
+Total Spend,Payment Delay >= 15.5,1220,950,0.615890
+Total Spend,Payment Delay >= 15.5,1220,951,0.615869
+Total Spend,Payment Delay >= 15.5,1220,952,0.615854
+Total Spend,Payment Delay >= 15.5,1220,953,0.616027
+Total Spend,Payment Delay >= 15.5,1220,954,0.616023
+Total Spend,Payment Delay >= 15.5,1220,955,0.616027
+Total Spend,Payment Delay >= 15.5,1220,956,0.616051
+Total Spend,Payment Delay >= 15.5,1220,957,0.616048
+Total Spend,Payment Delay >= 15.5,1220,958,0.615990
+Total Spend,Payment Delay >= 15.5,1220,959,0.616050
+Total Spend,Payment Delay >= 15.5,1220,960,0.615980
+Total Spend,Payment Delay >= 15.5,1220,961,0.615993
+Total Spend,Payment Delay >= 15.5,1220,962,0.616021
+Total Spend,Payment Delay >= 15.5,1220,963,0.616012
+Total Spend,Payment Delay >= 15.5,1220,964,0.616014
+Total Spend,Payment Delay >= 15.5,1220,965,0.616150
+Total Spend,Payment Delay >= 15.5,1220,966,0.616333
+Total Spend,Payment Delay >= 15.5,1220,967,0.615971
+Total Spend,Payment Delay >= 15.5,1220,968,0.616014
+Total Spend,Payment Delay >= 15.5,1220,969,0.615915
+Total Spend,Payment Delay >= 15.5,1220,970,0.615922
+Total Spend,Payment Delay >= 15.5,1220,971,0.615924
+Total Spend,Payment Delay >= 15.5,1220,972,0.615918
+Total Spend,Payment Delay >= 15.5,1220,973,0.616267
+Total Spend,Payment Delay >= 15.5,1220,974,0.616256
+Total Spend,Payment Delay >= 15.5,1220,975,0.616011
+Total Spend,Payment Delay >= 15.5,1220,976,0.615998
+Total Spend,Payment Delay >= 15.5,1220,977,0.615994
+Total Spend,Payment Delay >= 15.5,1220,978,0.615994
+Total Spend,Payment Delay >= 15.5,1220,979,0.616076
+Total Spend,Payment Delay >= 15.5,1220,980,0.616143
+Total Spend,Payment Delay >= 15.5,1220,981,0.616410
+Total Spend,Payment Delay >= 15.5,1220,982,0.616523
+Total Spend,Payment Delay >= 15.5,1220,983,0.616461
+Total Spend,Payment Delay >= 15.5,1220,984,0.616471
+Total Spend,Payment Delay >= 15.5,1220,985,0.616251
+Total Spend,Payment Delay >= 15.5,1220,986,0.616353
+Total Spend,Payment Delay >= 15.5,1220,987,0.616240
+Total Spend,Payment Delay >= 15.5,1220,988,0.616368
+Total Spend,Payment Delay >= 15.5,1220,989,0.616285
+Total Spend,Payment Delay >= 15.5,1220,990,0.616905
+Total Spend,Payment Delay >= 15.5,1220,991,0.616832
+Total Spend,Payment Delay >= 15.5,1220,992,0.615989
+Total Spend,Payment Delay >= 15.5,1220,993,0.616041
+Total Spend,Payment Delay >= 15.5,1220,994,0.616069
+Total Spend,Payment Delay >= 15.5,1220,995,0.616227
+Total Spend,Payment Delay >= 15.5,1220,996,0.616774
+Total Spend,Payment Delay >= 15.5,1220,997,0.616628
+Total Spend,Payment Delay >= 15.5,1220,998,0.616382
+Total Spend,Payment Delay >= 15.5,1220,999,0.616796
+Total Spend,Payment Delay >= 15.5,1220,1000,0.615752
+Gender,all rows,2000,Female,0.521051
+Gender,all rows,2000,Male,0.356207
+Gender,Payment Delay < 15.5,780,Female,0.092808
+Gender,Payment Delay < 15.5,780,Male,0.092173
+Gender,Payment Delay >= 15.5,1220,Female,0.794846
+Gender,Payment Delay >= 15.5,1220,Male,0.525016
+Contract Length,all rows,2000,Monthly,0.491218
+Contract Length,all rows,2000,Quarterly,0.430433
+Contract Length,all rows,2000,Annual,0.447386
+Contract Length,Total Spend < 501.525,950,Monthly,0.501553
+Contract Length,Total Spend < 501.525,950,Quarterly,0.500573
+Contract Length,Total Spend < 501.525,950,Annual,0.526377
+Contract Length,Total Spend >= 501.525,1050,Monthly,0.481868
+Contract Length,Total Spend >= 501.525,1050,Quarterly,0.366973
+Contract Length,Total Spend >= 501.525,1050,Annual,0.375918

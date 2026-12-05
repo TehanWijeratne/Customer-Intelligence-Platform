@@ -1,0 +1,7 @@
+pair,both_push_up_rows,both_push_up_mean_interaction,both_push_down_rows,both_push_down_mean_interaction,push_opposite_ways_rows,push_opposite_ways_mean_interaction,pattern
+Support Calls x Payment Delay,812,0.059380,365,0.156443,823,-0.083135,mixed
+Payment Delay x Gender,675,0.048668,406,0.108429,919,-0.055053,mixed
+Tenure x Payment Delay,849,0.046681,338,0.161295,813,-0.077566,mixed
+Tenure x Support Calls,863,0.040113,315,0.171509,822,-0.075081,mixed
+Age x Usage Frequency,151,0.015915,1146,0.033643,703,-0.033018,mixed
+Support Calls x Gender,642,-0.029366,336,-0.076404,1022,0.054796,mixed

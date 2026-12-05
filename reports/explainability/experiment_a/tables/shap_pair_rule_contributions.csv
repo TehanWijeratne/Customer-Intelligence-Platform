@@ -1,0 +1,25 @@
+rule,feature,partner,own_condition,partner_condition,rows,mean_shap
+Gender = Female & Last Interaction > 15,Gender,Last Interaction,True,True,293,0.070360
+Gender = Female & Last Interaction > 15,Gender,Last Interaction,True,False,560,0.031152
+Gender = Female & Last Interaction > 15,Gender,Last Interaction,False,True,568,-0.073399
+Gender = Female & Last Interaction > 15,Gender,Last Interaction,False,False,579,-0.008067
+Gender = Female & Last Interaction > 15,Last Interaction,Gender,True,True,293,0.090474
+Gender = Female & Last Interaction > 15,Last Interaction,Gender,True,False,568,0.053723
+Gender = Female & Last Interaction > 15,Last Interaction,Gender,False,True,560,-0.045475
+Gender = Female & Last Interaction > 15,Last Interaction,Gender,False,False,579,-0.007343
+Usage Frequency < 10 & Tenure 12-24,Usage Frequency,Tenure,True,True,83,0.054694
+Usage Frequency < 10 & Tenure 12-24,Usage Frequency,Tenure,True,False,482,0.007247
+Usage Frequency < 10 & Tenure 12-24,Usage Frequency,Tenure,False,True,330,-0.035039
+Usage Frequency < 10 & Tenure 12-24,Usage Frequency,Tenure,False,False,1105,-0.001120
+Usage Frequency < 10 & Tenure 12-24,Tenure,Usage Frequency,True,True,83,0.079646
+Usage Frequency < 10 & Tenure 12-24,Tenure,Usage Frequency,True,False,330,0.030093
+Usage Frequency < 10 & Tenure 12-24,Tenure,Usage Frequency,False,True,482,-0.006410
+Usage Frequency < 10 & Tenure 12-24,Tenure,Usage Frequency,False,False,1105,0.000730
+Subscription Type = Basic & Tenure <= 5,Subscription Type,Tenure,True,True,27,0.051858
+Subscription Type = Basic & Tenure <= 5,Subscription Type,Tenure,True,False,599,0.004428
+Subscription Type = Basic & Tenure <= 5,Subscription Type,Tenure,False,True,114,-0.031902
+Subscription Type = Basic & Tenure <= 5,Subscription Type,Tenure,False,False,1260,-0.000221
+Subscription Type = Basic & Tenure <= 5,Tenure,Subscription Type,True,True,27,0.070960
+Subscription Type = Basic & Tenure <= 5,Tenure,Subscription Type,True,False,114,0.027876
+Subscription Type = Basic & Tenure <= 5,Tenure,Subscription Type,False,True,599,0.000607
+Subscription Type = Basic & Tenure <= 5,Tenure,Subscription Type,False,False,1260,0.006985

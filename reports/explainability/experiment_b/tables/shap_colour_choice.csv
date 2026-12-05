@@ -1,0 +1,31 @@
+feature,colour_feature,within_value_spread_explained,choice
+Age,Last Interaction,0.007738,1
+Age,Total Spend,0.006781,2
+Age,Support Calls,0.006632,3
+Tenure,Last Interaction,0.005441,1
+Tenure,Total Spend,0.003308,2
+Tenure,Support Calls,0.003279,3
+Usage Frequency,Total Spend,0.008115,1
+Usage Frequency,Payment Delay,0.005753,2
+Usage Frequency,Last Interaction,0.005451,3
+Support Calls,Last Interaction,0.009591,1
+Support Calls,Total Spend,0.005730,2
+Support Calls,Usage Frequency,0.005566,3
+Payment Delay,Age,0.008544,1
+Payment Delay,Tenure,0.006691,2
+Payment Delay,Support Calls,0.006645,3
+Total Spend,Payment Delay,0.013228,1
+Total Spend,Support Calls,0.010835,2
+Total Spend,Age,0.007584,3
+Last Interaction,Tenure,0.005802,1
+Last Interaction,Payment Delay,0.004620,2
+Last Interaction,Age,0.003839,3
+Gender,Payment Delay,0.010276,1
+Gender,Age,0.007928,2
+Gender,Usage Frequency,0.007311,3
+Subscription Type,Total Spend,0.006574,1
+Subscription Type,Support Calls,0.006285,2
+Subscription Type,Usage Frequency,0.003368,3
+Contract Length,Support Calls,0.011780,1
+Contract Length,Age,0.005891,2
+Contract Length,Total Spend,0.005519,3
