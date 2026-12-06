@@ -6,7 +6,9 @@ This document plans the Streamlit application. When it was written it was a plan
 no application code had been written, no model had been retrained or changed, and no
 Phase 1–4 output had been modified. Decisions D1–D8 were approved on 5 December 2026
 (section 13). Steps 6.1 to 6.8 have since been built (section 11); the changes made
-during steps 6.2 to 6.8 are listed in sections 13.1 to 13.7.
+during steps 6.2 to 6.8 are listed in sections 13.1 to 13.7. Section 13.8 records how
+the two final models were added to the repository (Option E, decision D3) on
+6 December 2026.
 
 Everything in section 1 was checked against the repository on 5 December 2026. Where
 something mentioned in earlier work doesn't exist, I say so.
@@ -74,6 +76,9 @@ Facts that matter for the app:
   and `metrics.json`. They are summarised in `reports/models/comparison/comparison_summary.json`.
 - **`models/` is git-ignored** (`.gitignore`: `models/*`, `*.joblib`). The models exist
   only on this computer. Rebuilding them takes about an hour for A (README).
+  *Update, 6 December 2026:* a `.gitignore` exception now lets the two
+  `random_forest_tuned.joblib` files into the repository (section 13.8). The baselines
+  stay ignored.
 - They were saved with scikit-learn 1.9.1. A pickle generally needs the same
   scikit-learn version to load safely.
 
@@ -593,6 +598,13 @@ holdout from the raw data, so it can't run online. Matching 25 saved cases, with
 probabilities and SHAP values, would fail on any changed model, preprocessing or library
 behaviour that affects these rows. I measured exact matches for all 25 today.
 
+*Update, 6 December 2026 (section 13.8).* The manifest is `app/model_manifest.json`
+(version 2), written by `app/tools/write_model_manifest.py`. The checks that decide
+whether a model can be used no longer need the 25 internal cases. They re-score 32
+hypothetical reference inputs per model, recorded in the manifest at full precision.
+The internal cases became an optional eleventh check that runs only where that file
+exists.
+
 ### 6.4 Inputs
 
 `core/inputs.py` builds a schema per experiment from the saved summaries:
@@ -788,7 +800,7 @@ All existing 156 tests stay as they are and keep passing. App tests go in `tests
 | Item | Today | Needed for deployment |
 |---|---|---|
 | Phase 4 code, tests and `reports/explainability/` | Uncommitted | Committed (your call, after approval) |
-| Final models (17.5 MB in total) | Git-ignored | Committed via a `.gitignore` exception for the two `random_forest_tuned.joblib` files and `manifest.json` (decision D3). Both files are well under GitHub's 100 MB per-file limit |
+| Final models (17.5 MB in total) | Prepared on 6 December 2026, not yet committed: a `.gitignore` exception for the two `random_forest_tuned.joblib` files, `*.joblib binary` in `.gitattributes`, and `app/model_manifest.json` (decision D3, section 13.8) | Committed. Both files are well under GitHub's 100 MB per-file limit |
 | Raw Kaggle CSVs | Not committed | **Not needed**; the app never reads them |
 | Row-level sample tables | Untracked | **Not published** (decision D4). The app uses aggregate tables, saved figures and the 25 saved demonstration cases only, and refuses `*_sample.csv` files |
 | `requirements.txt` | No Streamlit/Plotly | Add pinned `streamlit` and `plotly` |
@@ -802,8 +814,9 @@ All existing 156 tests stay as they are and keep passing. App tests go in `tests
    - entry point `app/streamlit_app.py`;
    - Python 3.12;
    - requirements from the repository.
-4. Open the deployed app and run the manual checklist. Confirm the saved-case check
-   passes on the host, which proves the pickle loads with the same library versions.
+4. Open the deployed app and run the manual checklist. Confirm that checks 1 to 10
+   pass on the host, which shows the pickle loads and behaves as it does here. The
+   internal-case check will show as not run there, because that file isn't published.
 5. Add the app link and a screenshot to the README.
 
 **Rollback.** Community Cloud redeploys from the branch. Reverting the commit restores
@@ -839,7 +852,7 @@ Steps 6.4 and 6.5 can be done in either order once 6.1 and 6.2 are done.
 | Risk | Effect | Mitigation |
 |---|---|---|
 | scikit-learn on the host differs from 1.9.1 | Pickles may not load, or may give different outputs | Pin exact versions. The manifest records them. Version check and saved-case check before use; prediction is turned off on any mismatch |
-| Model files aren't in the repository | Laboratory can't work online | Decision D3. Without it, the app still works for every other page, because the Laboratory degrades on its own |
+| Model files aren't in the repository | Laboratory can't work online | Decision D3, carried out on 6 December 2026 (section 13.8): the two final models are in the repository and checked before loading. If a file is missing or fails a check, the Laboratory says so at the top and every other page still works |
 | Unpickling an untrusted file | Code execution | Only files in the repository, with SHA-256 checked before loading. No user uploads |
 | `src/` not importable on the host | Pickle load fails (`churn.preprocessing.SpendPrecision`) | Entry file adds `src/` to `sys.path`; a test imports the app entry from a clean working directory |
 | Importing `churn.explainability` pulls in seaborn and statsmodels | Slower first load, bigger install | All are already in `requirements.txt`. Measured about 1 s import after scikit-learn. If it becomes a problem, use a thin wrapper that calls `shap.TreeExplainer` with the same settings, tested to give identical values |
@@ -1008,6 +1021,60 @@ address, which succeeds. This comes from Streamlit, not the app.
 New code: `app/views/prediction_lab.py` (replaces the placeholder); chart builder
 `lab_probability` in `app/ui/charts.py`. No change to `core/models.py`, `core/predict.py`
 or `core/inputs.py`. Tests: `tests/app/test_app_lab.py`.
+
+### 13.8 Option E: the two final models in the repository (6 December 2026)
+
+A fresh-clone audit found that the Laboratory couldn't work outside this computer, for
+two reasons. The models were git-ignored, and one model check re-scored the 25 internal
+Stage 3 cases, which are deliberately kept out of the repository. These changes fix
+both. The model files and their fingerprints are unchanged
+(A `3fa4e324…`, B `c71b34e1…`).
+
+| Before | Now | Why |
+|---|---|---|
+| `models/` fully git-ignored | A `.gitignore` exception for `models/experiment_a/random_forest_tuned.joblib` and `models/experiment_b/random_forest_tuned.joblib` (9.7 MB and 7.7 MB). The baseline models stay ignored. `*.joblib binary` in `.gitattributes` | Decision D3. Git must store the files byte for byte, because their SHA-256 is checked before loading |
+| Ten checks; the last two re-scored the 25 internal cases | Eleven checks. Checks 1–8 are unchanged. 9: the manifest holds this model's hypothetical reference inputs, each passing the app's own input rules. 10: each is re-scored and must match its recorded full-precision probability within 1e-6, with the same class at 0.5 and at the threshold. 11 (optional): where the internal cases file exists, its SHA-256 and every re-score must match, and a failure turns the model off; where it doesn't exist, the check is shown as "not run", never as passed | A fresh clone can verify the models without any private file |
+| — | 32 hypothetical reference inputs per model, made by `app/tools/reference_inputs.py` (see below) | Made-up values, not customer records. They are an integrity and reproducibility fixture: they show a copy of the model behaves exactly like the original. They are not evidence of accuracy, generalisation or real-world reliability, and the app doesn't describe them that way |
+| Manifest version 1, with the 25 case labels | Manifest version 2. The internal cases are recorded by file, SHA-256 and count only. The replacement went through the writer's `--replace --reason` path, and `history` records that the fingerprints are unchanged | No case labels in the public repository |
+| Missing model: "created by `scripts/run_experiment_*.py`" | "Part of the repository… a retrained model would have a different SHA-256 and would not be accepted" | Retraining can't restore a fingerprinted file |
+| Model failures shown only in a collapsed expander | A banner at the top of the Laboratory names each model that is off and why. If both are off, the submit button is disabled and the checks panel opens. "Why the two results can differ" appears only when both models gave a result | The page no longer looks usable when it isn't |
+| Tests needing private files failed in a clone | Markers `needs_internal_cases` and `needs_raw_data`. Without the files, these tests are skipped with the reason; with `CIP_REQUIRE_INTERNAL=1` they fail instead, so nothing is skipped on this computer. Privacy tests were split so only the part that reads the private file is marked. New tests cover the reference inputs, the publishable file list and a copy of only the publishable files | Clean results from a clone, with nothing skipped silently |
+
+**How the reference inputs are chosen** (seed 2026, deterministic):
+1. Draw 100,000 made-up inputs for one experiment, uniformly inside that experiment's
+   input rules, and score them with its model. For choosing only, probabilities are
+   rounded to 9 decimals. Inputs within 1e-6 of 0.5 or of the threshold are never
+   chosen, so no recorded class depends on rounding.
+2. Near the threshold: the 2 inputs with the highest probability below it and the 2 with
+   the lowest probability above it.
+3. Bands (p = rounded probability, t = threshold, mutually exclusive): exactly 0;
+   0 < p < 0.05; 0.05 ≤ p < t; t ≤ p < 0.95; 0.95 ≤ p < 1; exactly 1. The first 4
+   remaining inputs from each band, in pool order.
+4. Fixed rows: every input at its minimum, and every input at its maximum.
+5. A Total Spend pair: the first pool input whose probability changes by more than 0.001
+   between Total Spend 500.00 and 500.01, recorded as two rows.
+
+Every chosen input passes `inputs.validate` for its experiment. None equals a row of
+either raw Kaggle file on all ten features; the writer refuses otherwise, and a separate
+test checks this against the raw files. A and B each get their own inputs, inside their
+own file's rules.
+
+| | A (threshold 0.18) | B (threshold 0.47) |
+|---|---|---|
+| Near the threshold | 4 (0.095, 0.119 below; 0.208, 0.251 above) | 4 (0.463, 0.467 below; 0.471, 0.480 above) |
+| From the bands | 24 | 24 |
+| Fixed rows (minimum, maximum, Total Spend pair) | 4 | 4 |
+| **Total** | **32** | **32** |
+| By band: exactly 0 / below 0.05 / 0.05 to t / t to 0.95 / 0.95 to 1 / exactly 1 | 4 / 4 / 6 / 6 / 5 / 7 | 4 / 6 / 6 / 7 / 5 / 4 |
+| Total Spend 500.00 → 500.01 | 0.993 → 1.000 | 0.026 → 0.021 |
+
+The per-band counts include the near-threshold and fixed rows, which fall into a band too.
+
+Changed: `.gitignore`, `.gitattributes`, `app/core/models.py`, `app/core/facts.py`,
+`app/model_manifest.json`, `app/tools/write_model_manifest.py`,
+`app/tools/reference_inputs.py` (new), `app/views/prediction_lab.py`,
+`app/views/methodology.py`, tests in `tests/app/`, `README.md`, `docs/ROADMAP.md`.
+Added: the two model files.
 
 The options as I first set them out:
 

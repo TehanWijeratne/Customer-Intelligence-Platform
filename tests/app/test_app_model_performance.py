@@ -684,6 +684,15 @@ def test_no_identifiers_or_row_level_tables(views, view):
             for key in ("max_customer_id",):      # the minimum IDs are 2 and 3
                 assert not re.search(rf"(?<![\d.,]){row[key]}(?![\d]|[.,]\d)",
                                      _all_text(at)), row[key]
+    # The internal-case part is in the next test (marked needs_internal_cases).
+    assert text
+
+
+@pytest.mark.needs_internal_cases
+@pytest.mark.parametrize("view", ["a", "b", "compare"])
+def test_no_internal_case_is_shown(views, view):
+    text = _text(views[view])
+    for exp in DIR:
         for row in _csv(f"explainability/{DIR[exp]}/tables/local_cases.csv"):
             assert not re.search(rf"\b{re.escape(row['case'])}\b", text), row["case"]
 

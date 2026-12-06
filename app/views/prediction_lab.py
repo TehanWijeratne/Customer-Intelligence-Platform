@@ -1,10 +1,12 @@
 """Prediction Laboratory (step 6.8).
 
 A visitor enters ten hypothetical values and gets one output from each of the two
-verified final models (tuned random forests, Phase 3). Each model is checked first by
-`core/models.py` (manifest, scikit-learn version, size, SHA-256 before unpickling, the
-custom `SpendPrecision` step, pipeline, threshold and a re-score of its saved reference
-cases). A model that fails any check is turned off and nothing takes its place.
+verified final models (tuned random forests, Phase 3, included in the repository). Each
+model is checked first by `core/models.py` (manifest, scikit-learn version, size, SHA-256
+before unpickling, the custom `SpendPrecision` step, pipeline, threshold, and a re-score of
+its hypothetical reference inputs; the internal cases are re-scored too where that file
+exists). A model that fails any check is turned off, the page says so at the top, and
+nothing takes its place.
 
 The same values go to both models, but each prediction is made on its own by
 `core/predict.py`: each model validates the values against its own file's input rules
@@ -55,12 +57,38 @@ def _status(exp: str) -> models.ModelStatus:
     return models.verify(exp)
 
 
+def _model_banner() -> int:
+    """Say at the top of the page when a model is turned off. Returns how many models
+    passed their checks."""
+    off = {exp: _status(exp) for exp in paths.EXPERIMENTS if not _status(exp).ok}
+    for exp, status in off.items():
+        bad = status.failure
+        key = paths.EXPERIMENTS[exp]["key"]
+        reason = (f"the {bad.name} check failed. {bad.detail}" if bad
+                  else "it did not pass its checks.")
+        text = f"**Model {key} is turned off:** {reason}"
+        if len(off) == len(paths.EXPERIMENTS):
+            st.error(text, icon=":material/block:")
+        else:
+            st.warning(text + " Only the other model can be used.", icon=":material/block:")
+    if len(off) == len(paths.EXPERIMENTS):
+        st.markdown("No prediction can be made until a model passes its checks. Details "
+                    "are under **Model checks run before any prediction** below.")
+    return len(paths.EXPERIMENTS) - len(off)
+
+
 def _checks_panel() -> None:
-    with st.expander("Model checks run before any prediction"):
+    any_off = not all(_status(exp).ok for exp in paths.EXPERIMENTS)
+    with st.expander("Model checks run before any prediction", expanded=any_off):
         st.caption("Each model is checked before use: manifest, scikit-learn version, file "
-                   "size, SHA-256 fingerprint, custom preprocessing step, loading, pipeline "
-                   "settings, threshold, and a re-score of its saved reference cases. The "
-                   "cases themselves are internal and not shown.")
+                   "size, SHA-256 fingerprint (before the file is loaded), custom "
+                   "preprocessing step, loading, pipeline settings, threshold, and a "
+                   "re-score of its hypothetical reference inputs. The reference inputs are "
+                   "made-up values, not customer records; matching them shows the model "
+                   "behaves exactly like the original, not that it is accurate. The last "
+                   "check re-scores internal reference cases where that file exists. It is "
+                   "kept out of the public repository, so elsewhere it shows as not run, "
+                   "and the cases are never shown.")
         tabs = st.tabs([f"Model {paths.EXPERIMENTS[x]['key']} "
                         f"({paths.EXPERIMENTS[x]['source']})" for x in paths.EXPERIMENTS])
         for tab, exp in zip(tabs, paths.EXPERIMENTS):
@@ -68,8 +96,15 @@ def _checks_panel() -> None:
                 status = _status(exp)
                 key = paths.EXPERIMENTS[exp]["key"]
                 if status.ok:
-                    st.success(f"Model {key} passed all {len(status.checks)} checks and "
-                               "can be used for predictions.", icon=":material/verified:")
+                    n, done = len(status.checks), sum(c.ok is True for c in status.checks)
+                    if done == n:
+                        st.success(f"Model {key} passed all {n} checks and can be used "
+                                   "for predictions.", icon=":material/verified:")
+                    else:
+                        st.success(f"Model {key} passed {done} of {n} checks and can be "
+                                   "used for predictions. The optional internal-case check "
+                                   "was not run: that file is not in this copy.",
+                                   icon=":material/verified:")
                 else:
                     bad = status.failure
                     st.error(f"Model {key} is turned off: the {bad.name} check failed. "
@@ -201,7 +236,7 @@ NUMERIC_ORDER = ("Age", "Tenure", "Usage Frequency", "Support Calls", "Payment D
 CATEGORY_ORDER = ("Gender", "Subscription Type", "Contract Length")
 
 
-def _form(specs: dict[str, inputs.FeatureSpec]) -> bool:
+def _form(specs: dict[str, inputs.FeatureSpec], disabled: bool = False) -> bool:
     with st.form("lab_form", border=True):
         st.markdown("**Hypothetical customer**")
         st.caption("The starting values are examples (the middle of each allowed range), "
@@ -218,7 +253,7 @@ def _form(specs: dict[str, inputs.FeatureSpec]) -> bool:
             with col:
                 _widget(specs[f])
         return st.form_submit_button("Generate predictions", type="primary",
-                                     icon=":material/play_arrow:")
+                                     icon=":material/play_arrow:", disabled=disabled)
 
 
 # =========================================================================== predicting
@@ -380,8 +415,11 @@ def _results(specs: dict) -> None:
             "Value": [f"{v:.2f}" if isinstance(v, float) else str(v)
                       for v in saved["values"].values()],
         }), hide_index=True, width="stretch")
-    _why_different(results)
-    _no_feature_explanation()
+    n_ok = sum(r[0] == "ok" for r in results.values())
+    if n_ok == len(paths.EXPERIMENTS):
+        _why_different(results)
+    if n_ok:
+        _no_feature_explanation()
 
 
 # =========================================================================== page
@@ -412,6 +450,7 @@ def render() -> None:
     ui.page_header(TITLE, "")
     st.markdown(f'<p class="cip-lead">{PURPOSE}</p>', unsafe_allow_html=True)
     ui.notice(NOTICE)
+    usable = _model_banner()
     try:
         schemas = {exp: inputs.schema(exp) for exp in paths.EXPERIMENTS}
         specs = form_specs(schemas)
@@ -423,7 +462,7 @@ def render() -> None:
     for f, v in defaults.items():
         st.session_state.setdefault(_key(f), widget_value(specs[f], v))
 
-    submitted = _form(specs)
+    submitted = _form(specs, disabled=usable == 0)
     st.button("Reset to example values", on_click=_reset, args=(defaults, specs),
               icon=":material/restart_alt:")
     if submitted:

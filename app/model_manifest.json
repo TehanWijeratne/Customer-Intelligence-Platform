@@ -1,6 +1,6 @@
 {
-  "manifest_version": 1,
-  "written": "2026-12-05",
+  "manifest_version": 2,
+  "written": "2026-12-06",
   "purpose": "Expected state of the two final models. Read by app/core/models.py; never updated by the app.",
   "environment": {
     "python": "3.12.0",
@@ -112,27 +112,697 @@
       "custom_transformers": [
         "churn.preprocessing.SpendPrecision"
       ],
-      "reference_cases": {
+      "reference_inputs": {
+        "hypothetical": true,
+        "description": "Hypothetical inputs made up for this check from a fixed random seed, inside the app's input rules for this experiment. They are not customer records: none equals a row of either raw file on all ten features (checked when the manifest was written).",
+        "purpose": "Integrity and reproducibility fixture. Re-scoring these inputs shows that this copy of the model gives the same outputs as the original saved model. It is not a test of accuracy, generalisation or real-world reliability.",
+        "method": {
+          "generator": "app/tools/reference_inputs.py",
+          "seed": 2026,
+          "pool_size": 100000,
+          "per_band": 4,
+          "near_threshold_each_side": 2,
+          "choice_rounding_decimals": 9,
+          "excluded_within_tolerance_of": [
+            0.5,
+            0.18
+          ],
+          "bands": [
+            "exactly 0",
+            "above 0, below 0.05",
+            "0.05 to below 0.18",
+            "0.18 to below 0.95",
+            "0.95 to below 1",
+            "exactly 1"
+          ],
+          "total_spend_pair": [
+            500.0,
+            500.01
+          ],
+          "raw_row_check": "no input equals a row of either raw file on all ten features"
+        },
+        "count": 32,
+        "count_by_band": {
+          "exactly 0": 4,
+          "above 0, below 0.05": 4,
+          "0.05 to below 0.18": 6,
+          "0.18 to below 0.95": 6,
+          "0.95 to below 1": 5,
+          "exactly 1": 7
+        },
+        "count_by_selection": {
+          "near threshold": 4,
+          "band": 24,
+          "fixed": 4
+        },
+        "rows": [
+          {
+            "id": "H-A-01",
+            "selected_as": "near threshold, below",
+            "band": "0.05 to below 0.18",
+            "values": {
+              "Age": 47,
+              "Tenure": 9,
+              "Usage Frequency": 4,
+              "Support Calls": 4,
+              "Payment Delay": 19,
+              "Total Spend": 690.3,
+              "Last Interaction": 2,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.11875,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-02",
+            "selected_as": "near threshold, below",
+            "band": "0.05 to below 0.18",
+            "values": {
+              "Age": 46,
+              "Tenure": 11,
+              "Usage Frequency": 1,
+              "Support Calls": 4,
+              "Payment Delay": 1,
+              "Total Spend": 517.0,
+              "Last Interaction": 19,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.095125,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-03",
+            "selected_as": "near threshold, at or above",
+            "band": "0.18 to below 0.95",
+            "values": {
+              "Age": 50,
+              "Tenure": 24,
+              "Usage Frequency": 4,
+              "Support Calls": 5,
+              "Payment Delay": 3,
+              "Total Spend": 725.58,
+              "Last Interaction": 1,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.208476190476,
+            "class_at_0.5": 0,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-04",
+            "selected_as": "near threshold, at or above",
+            "band": "0.18 to below 0.95",
+            "values": {
+              "Age": 49,
+              "Tenure": 3,
+              "Usage Frequency": 5,
+              "Support Calls": 4,
+              "Payment Delay": 17,
+              "Total Spend": 790.77,
+              "Last Interaction": 10,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.25075,
+            "class_at_0.5": 0,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-05",
+            "selected_as": "band: exactly 0",
+            "band": "exactly 0",
+            "values": {
+              "Age": 48,
+              "Tenure": 34,
+              "Usage Frequency": 13,
+              "Support Calls": 4,
+              "Payment Delay": 14,
+              "Total Spend": 584.04,
+              "Last Interaction": 14,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.0,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-06",
+            "selected_as": "band: exactly 0",
+            "band": "exactly 0",
+            "values": {
+              "Age": 26,
+              "Tenure": 52,
+              "Usage Frequency": 3,
+              "Support Calls": 1,
+              "Payment Delay": 15,
+              "Total Spend": 976.29,
+              "Last Interaction": 18,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.0,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-07",
+            "selected_as": "band: exactly 0",
+            "band": "exactly 0",
+            "values": {
+              "Age": 38,
+              "Tenure": 15,
+              "Usage Frequency": 17,
+              "Support Calls": 2,
+              "Payment Delay": 11,
+              "Total Spend": 662.35,
+              "Last Interaction": 5,
+              "Gender": "Female",
+              "Subscription Type": "Premium",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.0,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-08",
+            "selected_as": "band: exactly 0",
+            "band": "exactly 0",
+            "values": {
+              "Age": 38,
+              "Tenure": 44,
+              "Usage Frequency": 12,
+              "Support Calls": 1,
+              "Payment Delay": 8,
+              "Total Spend": 581.47,
+              "Last Interaction": 1,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.0,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-09",
+            "selected_as": "band: above 0, below 0.05",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 47,
+              "Tenure": 8,
+              "Usage Frequency": 5,
+              "Support Calls": 2,
+              "Payment Delay": 13,
+              "Total Spend": 980.34,
+              "Last Interaction": 30,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.000489417989,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-10",
+            "selected_as": "band: above 0, below 0.05",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 44,
+              "Tenure": 9,
+              "Usage Frequency": 6,
+              "Support Calls": 1,
+              "Payment Delay": 0,
+              "Total Spend": 844.95,
+              "Last Interaction": 11,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.007456690562,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-11",
+            "selected_as": "band: above 0, below 0.05",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 40,
+              "Tenure": 18,
+              "Usage Frequency": 10,
+              "Support Calls": 1,
+              "Payment Delay": 4,
+              "Total Spend": 923.46,
+              "Last Interaction": 13,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 5.3626149e-05,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-12",
+            "selected_as": "band: above 0, below 0.05",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 35,
+              "Tenure": 10,
+              "Usage Frequency": 3,
+              "Support Calls": 1,
+              "Payment Delay": 18,
+              "Total Spend": 914.78,
+              "Last Interaction": 2,
+              "Gender": "Female",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.000685279188,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-13",
+            "selected_as": "band: 0.05 to below 0.18",
+            "band": "0.05 to below 0.18",
+            "values": {
+              "Age": 40,
+              "Tenure": 7,
+              "Usage Frequency": 8,
+              "Support Calls": 4,
+              "Payment Delay": 20,
+              "Total Spend": 528.44,
+              "Last Interaction": 4,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.068875,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-14",
+            "selected_as": "band: 0.05 to below 0.18",
+            "band": "0.05 to below 0.18",
+            "values": {
+              "Age": 46,
+              "Tenure": 7,
+              "Usage Frequency": 2,
+              "Support Calls": 4,
+              "Payment Delay": 0,
+              "Total Spend": 501.58,
+              "Last Interaction": 26,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.074041666667,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-15",
+            "selected_as": "band: 0.05 to below 0.18",
+            "band": "0.05 to below 0.18",
+            "values": {
+              "Age": 19,
+              "Tenure": 2,
+              "Usage Frequency": 1,
+              "Support Calls": 1,
+              "Payment Delay": 10,
+              "Total Spend": 838.86,
+              "Last Interaction": 12,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.061442099567,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-16",
+            "selected_as": "band: 0.05 to below 0.18",
+            "band": "0.05 to below 0.18",
+            "values": {
+              "Age": 50,
+              "Tenure": 8,
+              "Usage Frequency": 4,
+              "Support Calls": 4,
+              "Payment Delay": 3,
+              "Total Spend": 631.14,
+              "Last Interaction": 30,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.073041666667,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-A-17",
+            "selected_as": "band: 0.18 to below 0.95",
+            "band": "0.18 to below 0.95",
+            "values": {
+              "Age": 37,
+              "Tenure": 12,
+              "Usage Frequency": 8,
+              "Support Calls": 3,
+              "Payment Delay": 9,
+              "Total Spend": 835.35,
+              "Last Interaction": 13,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.878987373737,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-18",
+            "selected_as": "band: 0.18 to below 0.95",
+            "band": "0.18 to below 0.95",
+            "values": {
+              "Age": 48,
+              "Tenure": 22,
+              "Usage Frequency": 1,
+              "Support Calls": 3,
+              "Payment Delay": 5,
+              "Total Spend": 927.64,
+              "Last Interaction": 3,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.869478985482,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-19",
+            "selected_as": "band: 0.18 to below 0.95",
+            "band": "0.18 to below 0.95",
+            "values": {
+              "Age": 23,
+              "Tenure": 5,
+              "Usage Frequency": 27,
+              "Support Calls": 0,
+              "Payment Delay": 10,
+              "Total Spend": 615.89,
+              "Last Interaction": 5,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.855,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-20",
+            "selected_as": "band: 0.18 to below 0.95",
+            "band": "0.18 to below 0.95",
+            "values": {
+              "Age": 23,
+              "Tenure": 21,
+              "Usage Frequency": 1,
+              "Support Calls": 0,
+              "Payment Delay": 17,
+              "Total Spend": 943.67,
+              "Last Interaction": 11,
+              "Gender": "Female",
+              "Subscription Type": "Standard",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.920145985401,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-21",
+            "selected_as": "band: 0.95 to below 1",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 25,
+              "Tenure": 40,
+              "Usage Frequency": 9,
+              "Support Calls": 3,
+              "Payment Delay": 9,
+              "Total Spend": 501.49,
+              "Last Interaction": 24,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.985,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-22",
+            "selected_as": "band: 0.95 to below 1",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 34,
+              "Tenure": 33,
+              "Usage Frequency": 9,
+              "Support Calls": 4,
+              "Payment Delay": 20,
+              "Total Spend": 969.57,
+              "Last Interaction": 26,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.98676300813,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-23",
+            "selected_as": "band: 0.95 to below 1",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 62,
+              "Tenure": 25,
+              "Usage Frequency": 5,
+              "Support Calls": 5,
+              "Payment Delay": 7,
+              "Total Spend": 956.8,
+              "Last Interaction": 20,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.9975,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-24",
+            "selected_as": "band: 0.95 to below 1",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 62,
+              "Tenure": 57,
+              "Usage Frequency": 4,
+              "Support Calls": 5,
+              "Payment Delay": 3,
+              "Total Spend": 609.53,
+              "Last Interaction": 14,
+              "Gender": "Female",
+              "Subscription Type": "Standard",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.998333333333,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-25",
+            "selected_as": "band: exactly 1",
+            "band": "exactly 1",
+            "values": {
+              "Age": 58,
+              "Tenure": 56,
+              "Usage Frequency": 4,
+              "Support Calls": 10,
+              "Payment Delay": 26,
+              "Total Spend": 368.91,
+              "Last Interaction": 17,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-26",
+            "selected_as": "band: exactly 1",
+            "band": "exactly 1",
+            "values": {
+              "Age": 26,
+              "Tenure": 46,
+              "Usage Frequency": 8,
+              "Support Calls": 0,
+              "Payment Delay": 20,
+              "Total Spend": 689.18,
+              "Last Interaction": 26,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-27",
+            "selected_as": "band: exactly 1",
+            "band": "exactly 1",
+            "values": {
+              "Age": 19,
+              "Tenure": 13,
+              "Usage Frequency": 20,
+              "Support Calls": 8,
+              "Payment Delay": 17,
+              "Total Spend": 660.85,
+              "Last Interaction": 25,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Annual"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-28",
+            "selected_as": "band: exactly 1",
+            "band": "exactly 1",
+            "values": {
+              "Age": 48,
+              "Tenure": 40,
+              "Usage Frequency": 6,
+              "Support Calls": 4,
+              "Payment Delay": 8,
+              "Total Spend": 140.88,
+              "Last Interaction": 13,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Monthly"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-29",
+            "selected_as": "fixed: every input at its minimum",
+            "band": "exactly 1",
+            "values": {
+              "Age": 18,
+              "Tenure": 1,
+              "Usage Frequency": 1,
+              "Support Calls": 0,
+              "Payment Delay": 0,
+              "Total Spend": 100.0,
+              "Last Interaction": 1,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-30",
+            "selected_as": "fixed: every input at its maximum",
+            "band": "exactly 1",
+            "values": {
+              "Age": 65,
+              "Tenure": 60,
+              "Usage Frequency": 30,
+              "Support Calls": 10,
+              "Payment Delay": 30,
+              "Total Spend": 1000.0,
+              "Last Interaction": 30,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-31",
+            "selected_as": "fixed: Total Spend pair, 500.00",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 58,
+              "Tenure": 56,
+              "Usage Frequency": 4,
+              "Support Calls": 10,
+              "Payment Delay": 26,
+              "Total Spend": 500.0,
+              "Last Interaction": 17,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.992916666667,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-A-32",
+            "selected_as": "fixed: Total Spend pair, 500.01",
+            "band": "exactly 1",
+            "values": {
+              "Age": 58,
+              "Tenure": 56,
+              "Usage Frequency": 4,
+              "Support Calls": 10,
+              "Payment Delay": 26,
+              "Total Spend": 500.01,
+              "Last Interaction": 17,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          }
+        ]
+      },
+      "internal_cases": {
         "file": "reports/explainability/experiment_a/tables/local_cases.csv",
         "sha256": "f9628d3124814a722ba217cce2a6760a5d4e502c7c31e6782f6965a05315fb8e",
-        "case_ids": [
-          "FN-1",
-          "FN-2",
-          "FN-3",
-          "FN-4",
-          "FN-5",
-          "FP-1",
-          "FP-2",
-          "FP-3",
-          "CC-1",
-          "CC-2",
-          "CN-1",
-          "CN-2",
-          "NT-1",
-          "NT-2"
-        ],
         "count": 14,
-        "note": "Internal reference values; never displayed."
+        "note": "Internal reference values. Kept out of the public repository and never displayed; checked only where the file exists."
       }
     },
     "b": {
@@ -219,26 +889,719 @@
       "custom_transformers": [
         "churn.preprocessing.SpendPrecision"
       ],
-      "reference_cases": {
+      "reference_inputs": {
+        "hypothetical": true,
+        "description": "Hypothetical inputs made up for this check from a fixed random seed, inside the app's input rules for this experiment. They are not customer records: none equals a row of either raw file on all ten features (checked when the manifest was written).",
+        "purpose": "Integrity and reproducibility fixture. Re-scoring these inputs shows that this copy of the model gives the same outputs as the original saved model. It is not a test of accuracy, generalisation or real-world reliability.",
+        "method": {
+          "generator": "app/tools/reference_inputs.py",
+          "seed": 2026,
+          "pool_size": 100000,
+          "per_band": 4,
+          "near_threshold_each_side": 2,
+          "choice_rounding_decimals": 9,
+          "excluded_within_tolerance_of": [
+            0.5,
+            0.47
+          ],
+          "bands": [
+            "exactly 0",
+            "above 0, below 0.05",
+            "0.05 to below 0.47",
+            "0.47 to below 0.95",
+            "0.95 to below 1",
+            "exactly 1"
+          ],
+          "total_spend_pair": [
+            500.0,
+            500.01
+          ],
+          "raw_row_check": "no input equals a row of either raw file on all ten features"
+        },
+        "count": 32,
+        "count_by_band": {
+          "exactly 0": 4,
+          "above 0, below 0.05": 6,
+          "0.05 to below 0.47": 6,
+          "0.47 to below 0.95": 7,
+          "0.95 to below 1": 5,
+          "exactly 1": 4
+        },
+        "count_by_selection": {
+          "near threshold": 4,
+          "band": 24,
+          "fixed": 4
+        },
+        "rows": [
+          {
+            "id": "H-B-01",
+            "selected_as": "near threshold, below",
+            "band": "0.05 to below 0.47",
+            "values": {
+              "Age": 36,
+              "Tenure": 11,
+              "Usage Frequency": 3,
+              "Support Calls": 9,
+              "Payment Delay": 28,
+              "Total Spend": 995.92,
+              "Last Interaction": 29,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.467166666667,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-02",
+            "selected_as": "near threshold, below",
+            "band": "0.05 to below 0.47",
+            "values": {
+              "Age": 22,
+              "Tenure": 2,
+              "Usage Frequency": 1,
+              "Support Calls": 8,
+              "Payment Delay": 23,
+              "Total Spend": 936.68,
+              "Last Interaction": 23,
+              "Gender": "Female",
+              "Subscription Type": "Standard",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.463126984127,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-03",
+            "selected_as": "near threshold, at or above",
+            "band": "0.47 to below 0.95",
+            "values": {
+              "Age": 23,
+              "Tenure": 5,
+              "Usage Frequency": 3,
+              "Support Calls": 10,
+              "Payment Delay": 27,
+              "Total Spend": 825.61,
+              "Last Interaction": 13,
+              "Gender": "Female",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.471277777778,
+            "class_at_0.5": 0,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-04",
+            "selected_as": "near threshold, at or above",
+            "band": "0.47 to below 0.95",
+            "values": {
+              "Age": 49,
+              "Tenure": 11,
+              "Usage Frequency": 3,
+              "Support Calls": 6,
+              "Payment Delay": 24,
+              "Total Spend": 584.05,
+              "Last Interaction": 8,
+              "Gender": "Female",
+              "Subscription Type": "Standard",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.47975,
+            "class_at_0.5": 0,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-05",
+            "selected_as": "band: exactly 0",
+            "band": "exactly 0",
+            "values": {
+              "Age": 26,
+              "Tenure": 46,
+              "Usage Frequency": 8,
+              "Support Calls": 0,
+              "Payment Delay": 20,
+              "Total Spend": 689.18,
+              "Last Interaction": 26,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.0,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-06",
+            "selected_as": "band: exactly 0",
+            "band": "exactly 0",
+            "values": {
+              "Age": 19,
+              "Tenure": 13,
+              "Usage Frequency": 20,
+              "Support Calls": 8,
+              "Payment Delay": 17,
+              "Total Spend": 660.85,
+              "Last Interaction": 25,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.0,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-07",
+            "selected_as": "band: exactly 0",
+            "band": "exactly 0",
+            "values": {
+              "Age": 48,
+              "Tenure": 40,
+              "Usage Frequency": 6,
+              "Support Calls": 4,
+              "Payment Delay": 8,
+              "Total Spend": 140.88,
+              "Last Interaction": 13,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.0,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-08",
+            "selected_as": "band: exactly 0",
+            "band": "exactly 0",
+            "values": {
+              "Age": 35,
+              "Tenure": 3,
+              "Usage Frequency": 9,
+              "Support Calls": 4,
+              "Payment Delay": 2,
+              "Total Spend": 348.38,
+              "Last Interaction": 20,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.0,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-09",
+            "selected_as": "band: above 0, below 0.05",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 40,
+              "Tenure": 45,
+              "Usage Frequency": 1,
+              "Support Calls": 0,
+              "Payment Delay": 6,
+              "Total Spend": 220.69,
+              "Last Interaction": 23,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.01,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-10",
+            "selected_as": "band: above 0, below 0.05",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 21,
+              "Tenure": 9,
+              "Usage Frequency": 15,
+              "Support Calls": 8,
+              "Payment Delay": 26,
+              "Total Spend": 187.52,
+              "Last Interaction": 1,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.005,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-11",
+            "selected_as": "band: above 0, below 0.05",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 57,
+              "Tenure": 25,
+              "Usage Frequency": 2,
+              "Support Calls": 3,
+              "Payment Delay": 14,
+              "Total Spend": 265.29,
+              "Last Interaction": 18,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.046333333333,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-12",
+            "selected_as": "band: above 0, below 0.05",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 51,
+              "Tenure": 45,
+              "Usage Frequency": 4,
+              "Support Calls": 2,
+              "Payment Delay": 14,
+              "Total Spend": 897.67,
+              "Last Interaction": 14,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.003333333333,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-13",
+            "selected_as": "band: 0.05 to below 0.47",
+            "band": "0.05 to below 0.47",
+            "values": {
+              "Age": 49,
+              "Tenure": 22,
+              "Usage Frequency": 4,
+              "Support Calls": 10,
+              "Payment Delay": 16,
+              "Total Spend": 912.92,
+              "Last Interaction": 18,
+              "Gender": "Male",
+              "Subscription Type": "Standard",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.0525,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-14",
+            "selected_as": "band: 0.05 to below 0.47",
+            "band": "0.05 to below 0.47",
+            "values": {
+              "Age": 64,
+              "Tenure": 15,
+              "Usage Frequency": 2,
+              "Support Calls": 3,
+              "Payment Delay": 24,
+              "Total Spend": 410.15,
+              "Last Interaction": 21,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.100416666667,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-15",
+            "selected_as": "band: 0.05 to below 0.47",
+            "band": "0.05 to below 0.47",
+            "values": {
+              "Age": 62,
+              "Tenure": 5,
+              "Usage Frequency": 4,
+              "Support Calls": 2,
+              "Payment Delay": 17,
+              "Total Spend": 453.87,
+              "Last Interaction": 13,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.05,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-16",
+            "selected_as": "band: 0.05 to below 0.47",
+            "band": "0.05 to below 0.47",
+            "values": {
+              "Age": 59,
+              "Tenure": 26,
+              "Usage Frequency": 3,
+              "Support Calls": 1,
+              "Payment Delay": 1,
+              "Total Spend": 107.18,
+              "Last Interaction": 2,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.050416666667,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-17",
+            "selected_as": "band: 0.47 to below 0.95",
+            "band": "0.47 to below 0.95",
+            "values": {
+              "Age": 41,
+              "Tenure": 13,
+              "Usage Frequency": 1,
+              "Support Calls": 9,
+              "Payment Delay": 25,
+              "Total Spend": 159.44,
+              "Last Interaction": 29,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.829595238095,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-18",
+            "selected_as": "band: 0.47 to below 0.95",
+            "band": "0.47 to below 0.95",
+            "values": {
+              "Age": 23,
+              "Tenure": 22,
+              "Usage Frequency": 1,
+              "Support Calls": 7,
+              "Payment Delay": 19,
+              "Total Spend": 263.85,
+              "Last Interaction": 23,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.729357142857,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-19",
+            "selected_as": "band: 0.47 to below 0.95",
+            "band": "0.47 to below 0.95",
+            "values": {
+              "Age": 40,
+              "Tenure": 9,
+              "Usage Frequency": 1,
+              "Support Calls": 10,
+              "Payment Delay": 29,
+              "Total Spend": 668.14,
+              "Last Interaction": 27,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.836083333333,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-20",
+            "selected_as": "band: 0.47 to below 0.95",
+            "band": "0.47 to below 0.95",
+            "values": {
+              "Age": 54,
+              "Tenure": 43,
+              "Usage Frequency": 5,
+              "Support Calls": 4,
+              "Payment Delay": 25,
+              "Total Spend": 855.02,
+              "Last Interaction": 10,
+              "Gender": "Female",
+              "Subscription Type": "Premium",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.832833333333,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-21",
+            "selected_as": "band: 0.95 to below 1",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 62,
+              "Tenure": 35,
+              "Usage Frequency": 3,
+              "Support Calls": 7,
+              "Payment Delay": 10,
+              "Total Spend": 255.45,
+              "Last Interaction": 13,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.9975,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-22",
+            "selected_as": "band: 0.95 to below 1",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 27,
+              "Tenure": 23,
+              "Usage Frequency": 27,
+              "Support Calls": 3,
+              "Payment Delay": 21,
+              "Total Spend": 553.42,
+              "Last Interaction": 28,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.995,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-23",
+            "selected_as": "band: 0.95 to below 1",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 64,
+              "Tenure": 52,
+              "Usage Frequency": 9,
+              "Support Calls": 10,
+              "Payment Delay": 25,
+              "Total Spend": 471.79,
+              "Last Interaction": 16,
+              "Gender": "Female",
+              "Subscription Type": "Premium",
+              "Contract Length": "Quarterly"
+            },
+            "probability": 0.995,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-24",
+            "selected_as": "band: 0.95 to below 1",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 56,
+              "Tenure": 4,
+              "Usage Frequency": 1,
+              "Support Calls": 4,
+              "Payment Delay": 26,
+              "Total Spend": 151.64,
+              "Last Interaction": 3,
+              "Gender": "Female",
+              "Subscription Type": "Standard",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.9975,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-25",
+            "selected_as": "band: exactly 1",
+            "band": "exactly 1",
+            "values": {
+              "Age": 58,
+              "Tenure": 56,
+              "Usage Frequency": 4,
+              "Support Calls": 10,
+              "Payment Delay": 26,
+              "Total Spend": 368.91,
+              "Last Interaction": 17,
+              "Gender": "Male",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-26",
+            "selected_as": "band: exactly 1",
+            "band": "exactly 1",
+            "values": {
+              "Age": 52,
+              "Tenure": 37,
+              "Usage Frequency": 24,
+              "Support Calls": 6,
+              "Payment Delay": 27,
+              "Total Spend": 634.35,
+              "Last Interaction": 29,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Monthly"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-27",
+            "selected_as": "band: exactly 1",
+            "band": "exactly 1",
+            "values": {
+              "Age": 23,
+              "Tenure": 20,
+              "Usage Frequency": 13,
+              "Support Calls": 6,
+              "Payment Delay": 27,
+              "Total Spend": 359.97,
+              "Last Interaction": 17,
+              "Gender": "Female",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-28",
+            "selected_as": "band: exactly 1",
+            "band": "exactly 1",
+            "values": {
+              "Age": 58,
+              "Tenure": 36,
+              "Usage Frequency": 17,
+              "Support Calls": 1,
+              "Payment Delay": 26,
+              "Total Spend": 643.55,
+              "Last Interaction": 23,
+              "Gender": "Female",
+              "Subscription Type": "Premium",
+              "Contract Length": "Monthly"
+            },
+            "probability": 1.0,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-29",
+            "selected_as": "fixed: every input at its minimum",
+            "band": "0.47 to below 0.95",
+            "values": {
+              "Age": 18,
+              "Tenure": 1,
+              "Usage Frequency": 1,
+              "Support Calls": 0,
+              "Payment Delay": 0,
+              "Total Spend": 100.0,
+              "Last Interaction": 1,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Monthly"
+            },
+            "probability": 0.850958333333,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-30",
+            "selected_as": "fixed: every input at its maximum",
+            "band": "0.95 to below 1",
+            "values": {
+              "Age": 65,
+              "Tenure": 60,
+              "Usage Frequency": 30,
+              "Support Calls": 10,
+              "Payment Delay": 30,
+              "Total Spend": 1000.0,
+              "Last Interaction": 30,
+              "Gender": "Male",
+              "Subscription Type": "Premium",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.990166666667,
+            "class_at_0.5": 1,
+            "class_at_threshold": 1
+          },
+          {
+            "id": "H-B-31",
+            "selected_as": "fixed: Total Spend pair, 500.00",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 26,
+              "Tenure": 46,
+              "Usage Frequency": 8,
+              "Support Calls": 0,
+              "Payment Delay": 20,
+              "Total Spend": 500.0,
+              "Last Interaction": 26,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.025833333333,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          },
+          {
+            "id": "H-B-32",
+            "selected_as": "fixed: Total Spend pair, 500.01",
+            "band": "above 0, below 0.05",
+            "values": {
+              "Age": 26,
+              "Tenure": 46,
+              "Usage Frequency": 8,
+              "Support Calls": 0,
+              "Payment Delay": 20,
+              "Total Spend": 500.01,
+              "Last Interaction": 26,
+              "Gender": "Female",
+              "Subscription Type": "Basic",
+              "Contract Length": "Annual"
+            },
+            "probability": 0.020833333333,
+            "class_at_0.5": 0,
+            "class_at_threshold": 0
+          }
+        ]
+      },
+      "internal_cases": {
         "file": "reports/explainability/experiment_b/tables/local_cases.csv",
         "sha256": "8fc0d52aa605701ca217faa88de606ce851d5c3fe662ea8cd23141eacdc75112",
-        "case_ids": [
-          "FN-1",
-          "FN-2",
-          "FP-1",
-          "FP-2",
-          "ET-1",
-          "CC-1",
-          "CC-2",
-          "CN-1",
-          "CN-2",
-          "NT-1",
-          "NT-2"
-        ],
         "count": 11,
-        "note": "Internal reference values; never displayed."
+        "note": "Internal reference values. Kept out of the public repository and never displayed; checked only where the file exists."
       }
     }
   },
-  "history": []
+  "history": [
+    {
+      "replaced": "2026-12-06",
+      "reason": "Option E (decision D3): the two final models are committed. Added hypothetical reference inputs so the model checks run without the internal cases; the internal cases became an optional check recorded by SHA-256 and count only (case IDs removed). Model files and fingerprints unchanged.",
+      "previous_manifest_version": 1,
+      "previous_sha256": {
+        "a": "3fa4e324cb8e5d04bf06b4e65e0ed21c069c330e1a56c33825c66e78a9d077f5",
+        "b": "c71b34e10509803cc28be04782ceb00ee63abc4d7351cd316019d096e3cd2833"
+      },
+      "sha256_unchanged": true,
+      "differences": [
+        "manifest_version differs: 1 -> 2",
+        "Model A: reference_inputs differs",
+        "Model A: internal_cases differs",
+        "Model A: reference_cases differs",
+        "Model B: reference_inputs differs",
+        "Model B: internal_cases differs",
+        "Model B: reference_cases differs"
+      ]
+    }
+  ]
 }

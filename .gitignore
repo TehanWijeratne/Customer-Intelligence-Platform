@@ -28,6 +28,15 @@ models/*
 *.joblib
 *.parquet
 
+# Exception (decision D3): the two final Phase 3 models are committed so a fresh clone
+# can run the Prediction Laboratory. Their SHA-256 is checked before loading
+# (app/model_manifest.json). The baseline models stay out.
+!models/experiment_a/
+!models/experiment_b/
+models/experiment_*/*
+!models/experiment_a/random_forest_tuned.joblib
+!models/experiment_b/random_forest_tuned.joblib
+
 # Phase 4 outputs kept out of the public repo (they stay on disk):
 # row-level holdout samples (decision D4) and the 25 internal Stage 3 cases.
 reports/explainability/**/*_sample.csv

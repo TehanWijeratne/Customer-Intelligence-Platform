@@ -136,13 +136,14 @@ def test_running_every_page_changes_no_protected_file():
 
 # ---------------------------------------------------------------- step 6.2 additions
 
+@pytest.mark.needs_internal_cases
 @needs_outputs
 def test_laboratory_shows_both_model_checks_and_no_reference_cases():
     import csv
     at = _run_page("prediction_lab")
     success = " ".join(s.value for s in at.success)
-    assert "Model A passed all 10 checks" in success
-    assert "Model B passed all 10 checks" in success
+    assert "Model A passed all 11 checks" in success      # internal cases present here
+    assert "Model B passed all 11 checks" in success
     assert not at.error
     shown = _texts(at) + " ".join(df.value.to_string() for df in at.dataframe)
     for exp in ("experiment_a", "experiment_b"):

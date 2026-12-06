@@ -481,7 +481,13 @@ def test_no_identifiers_or_row_level_tables(views, view):
         cols = [str(c).lower() for c in df.value.columns]
         assert not any("customer" in c or c in ("id", "index") for c in cols)
         assert len(df.value) <= 20                        # summaries, never rows
-    text = _text(at)
+    # The internal-case part is in the next test (marked needs_internal_cases).
+
+
+@pytest.mark.needs_internal_cases
+@pytest.mark.parametrize("view", ["a", "b", "compare"])
+def test_no_internal_case_is_shown(views, view):
+    text = _text(views[view])
     for exp in DIR:
         for row in _csv(f"explainability/{DIR[exp]}/tables/local_cases.csv"):
             assert not re.search(rf"\b{re.escape(row['case'])}\b", text), row["case"]

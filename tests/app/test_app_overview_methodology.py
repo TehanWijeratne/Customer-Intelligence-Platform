@@ -80,12 +80,18 @@ def test_no_banned_wording(page, request):
 @pytest.mark.parametrize("page", ["ov", "me"])
 def test_internal_cases_and_rows_are_never_shown(page, request):
     at = request.getfixturevalue(page)
-    text = _all_text(at)
+    assert not at.dataframe            # no tables of rows on either page
+    assert "CustomerID" not in " ".join(str(df.value.columns) for df in at.dataframe)
+    # The internal-case part is in the next test (marked needs_internal_cases).
+
+
+@pytest.mark.needs_internal_cases
+@pytest.mark.parametrize("page", ["ov", "me"])
+def test_no_internal_case_is_shown(page, request):
+    text = _all_text(request.getfixturevalue(page))
     for exp in DIR:
         for row in _csv(f"explainability/{DIR[exp]}/tables/local_cases.csv"):
             assert not re.search(rf"\b{re.escape(row['case'])}\b", text), row["case"]
-    assert not at.dataframe            # no tables of rows on either page
-    assert "CustomerID" not in " ".join(str(df.value.columns) for df in at.dataframe)
 
 
 def test_menu_titles_match_the_pages():
@@ -235,13 +241,17 @@ def test_methodology_reports_model_checks_without_case_values(me):
     text = _all_text(me)
     man = json.loads((ROOT / "app" / "model_manifest.json").read_text(encoding="utf-8"))
     assert f"scikit-learn {man['environment']['scikit-learn']}" in text
-    assert f"{man['models']['a']['reference_cases']['count']} (A)" in text
-    assert f"{man['models']['b']['reference_cases']['count']} (B)" in text
+    for kind in ("reference_inputs", "internal_cases"):
+        assert (f"{man['models']['a'][kind]['count']} (A) and "
+                f"{man['models']['b'][kind]['count']} (B)") in text, kind
     assert f"within {man['tolerance']['probability']:g}" in text
+    assert "must pass 10 checks" in text
+    assert "two final models are included in the repository" in text
+    assert "made-up values, not customer records" in text
+    assert "they say nothing about accuracy" in text
+    assert "kept out of the public repository" in text
     assert "reference cases are not displayed" in text
-    for exp in ("a", "b"):
-        for case_id in man["models"][exp]["reference_cases"]["case_ids"]:
-            assert not re.search(rf"\b{re.escape(case_id)}\b", text)
+    assert "case_ids" not in json.dumps(man)          # no case labels in the public manifest
 
 
 def test_methodology_keeps_the_sensitive_wording(me):

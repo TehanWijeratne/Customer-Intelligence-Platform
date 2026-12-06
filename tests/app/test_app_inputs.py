@@ -67,6 +67,7 @@ def test_numpy_numbers_and_whole_floats_are_accepted():
     assert X.loc[0, "Tenure"] == 30 and X.loc[0, "Age"] == 40
 
 
+@pytest.mark.needs_internal_cases
 @pytest.mark.parametrize("exp", ["a", "b"])
 def test_every_saved_reference_case_is_a_valid_input(exp):
     cases = artefacts.load_table("explain.local_cases", exp).data

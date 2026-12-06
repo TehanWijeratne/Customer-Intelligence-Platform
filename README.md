@@ -84,7 +84,7 @@ customer-intelligence-platform/
 │   └── processed/    # model-ready data
 ├── docs/             # data quality report, EDA report, roadmap, decision log
 ├── notebooks/        # exploration notebooks
-├── models/           # fitted pipelines, *.joblib (not committed; rebuilt by the scripts)
+├── models/           # fitted pipelines; only the two final models are committed
 ├── reports/
 │   ├── audit/                 # Phase 1 tables
 │   ├── statistical_analysis/  # Phase 2 test results and summary.json
@@ -119,14 +119,31 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pytest
 ```
 
-All scripts only read `data/raw/` and write to `reports/`, plus `models/` for the fitted pipelines. Running them again gives byte-identical reports. The statistics and EDA scripts take about 75 seconds each. Experiment A takes about an hour on a 4-core laptop, mostly the random forest tuning, and Experiment B about 8 minutes.
+All scripts only read `data/raw/` and write to `reports/`, plus `models/` for the fitted pipelines. Running them again gives byte-identical reports. Rerunning the Experiment A or B script also overwrites the committed model file. The app only accepts a model whose fingerprint matches the original, so if the new file's bytes differ in any way, the Prediction Laboratory turns that model off. The statistics and EDA scripts take about 75 seconds each. Experiment A takes about an hour on a 4-core laptop, mostly the random forest tuning, and Experiment B about 8 minutes.
 
 ### Running the app
 
-The app only reads the saved outputs in `reports/`, so it doesn't need the raw data. From the project folder:
+The app reads the saved outputs in `reports/` and the two final models in `models/`, so it doesn't need the raw data. From the project folder:
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app\streamlit_app.py
 ```
 
-It's a research demo built on a synthetic-looking Kaggle dataset, not a tool for decisions about real customers.
+It's an educational demonstration built on a synthetic-looking Kaggle dataset. It isn't a production churn prediction system, and it isn't a tool for decisions about real customers.
+
+### Models
+
+The two final models (the tuned random forests from Phase 3, 9.7 MB and 7.7 MB) are included in the repository as they were saved, in `models/experiment_a/` and `models/experiment_b/`. The other fitted models aren't. Before the Prediction Laboratory uses a model, the app checks it against `app/model_manifest.json`:
+
+- scikit-learn must be version 1.9.1;
+- the file's SHA-256 fingerprint must match before the file is loaded;
+- the pipeline, including the custom `SpendPrecision` step, and the threshold (0.18 for A, 0.47 for B) must match;
+- the model must reproduce its recorded outputs for 32 hypothetical reference inputs to within 1e-6, with the same class at 0.5 and at its threshold.
+
+The reference inputs are made-up values, not customer records. None of them equals a row in either Kaggle file. Matching them only shows that the model behaves exactly like the original; it says nothing about how accurate the model is. If any check fails, the Laboratory turns that model off and says why at the top of the page.
+
+Some files are deliberately kept out of the repository: the 25 internal cases I used in Phase 4, their per-case SHAP values and figures, the threshold-crossing case tables and figures, and the row-level sample tables. Where the internal cases exist, the app runs one extra check against them; in a clone, that check shows as not run.
+
+### Tests
+
+In a fresh clone, `pytest` skips the tests that need those internal files or the raw data, and gives the reason for each one. On my own computer I set `$env:CIP_REQUIRE_INTERNAL = "1"` before running the tests, so a missing file makes a test fail instead of being skipped.

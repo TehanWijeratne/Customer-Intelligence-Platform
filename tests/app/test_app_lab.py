@@ -20,7 +20,8 @@ from streamlit.testing.v1 import AppTest
 
 from app.core import inputs, models, paths, predict
 from app.views import prediction_lab as page
-from app_helpers import ROOT, copy_into, fingerprint, needs_outputs, verify_files
+from app_helpers import (ROOT, copy_into, fingerprint, internal_cases_file, needs_outputs,
+                         verify_files)
 from churn.model_training import churn_proba
 from churn.preprocessing import FEATURES
 from test_app_overview_methodology import BANNED, _all_text
@@ -184,6 +185,7 @@ def test_example_values_are_the_middle_of_each_range_and_labelled():
     assert "not a real customer" in _all_text(at)
 
 
+@pytest.mark.needs_internal_cases
 def test_example_values_are_not_a_saved_case_or_holdout_row():
     specs = page.form_specs({e: inputs.schema(e) for e in DIR})
     ex = page.example_values(specs)
@@ -450,8 +452,31 @@ def test_no_banned_wording(submitted):
 
 def test_both_models_pass_their_checks_and_are_shown(submitted):
     success = " ".join(s.value for s in submitted.success)
-    assert "Model A passed all 10 checks" in success
-    assert "Model B passed all 10 checks" in success
+    internal = all((ROOT / internal_cases_file(e)).is_file() for e in DIR)
+    for key in "AB":
+        if internal:
+            assert f"Model {key} passed all 11 checks" in success
+        else:                                       # a public copy: internal cases absent
+            assert f"Model {key} passed 10 of 11 checks" in success
+            assert "internal-case check was not run" in success
+    assert not submitted.error and not submitted.warning     # no "turned off" banner
+
+
+def test_internal_check_not_run_is_said_not_hidden(tmp_path, monkeypatch):
+    """Without the internal cases (as in a fresh clone) both models still work, and the
+    page says the optional check was not run instead of counting it as passed."""
+    root = copy_into(tmp_path / "root", *verify_files("a", internal=False),
+                     *verify_files("b", internal=False))
+    monkeypatch.setenv("CIP_ROOT", str(root))
+    at = _app().run()
+    _submit(at)
+    assert not at.exception and not at.error and not at.warning
+    success = " ".join(s.value for s in at.success)
+    for key in "AB":
+        assert f"Model {key} passed 10 of 11 checks" in success
+    assert success.count("internal-case check was not run") == 2
+    assert "Not run" in " ".join(df.value.to_string() for df in at.dataframe)
+    assert len(_stats(at)) == 6                     # both models gave a result
 
 
 def test_page_uses_the_verified_pipeline_with_spend_precision(verified):
@@ -489,6 +514,14 @@ def test_a_broken_model_is_turned_off_and_never_replaced(tmp_path, monkeypatch, 
     key = broken.upper()
     assert f"Model {key} is turned off: the {check} check failed" in errors
     assert "No other model is used in its place" in errors
+    warnings = "\n".join(w.value for w in at.warning)          # banner at the top
+    assert f"**Model {key} is turned off:** the {check} check failed" in warnings
+    assert "Only the other model can be used" in warnings
+    if how == "missing":
+        assert "part of the repository" in warnings and "run_experiment" not in warnings
+    (button,) = [b for b in at.button if b.label == "Generate predictions"]
+    assert not button.disabled
+    assert "Why the two results can differ" not in _text(at)   # only one result
     stats = _stats(at)
     assert len(stats) == 3                         # only the working model's card
     assert len(_charts(at)) == 1
@@ -525,12 +558,18 @@ def test_changed_bytes_fail_the_fingerprint_before_loading(tmp_path, monkeypatch
 def test_wrong_scikit_learn_version_turns_both_models_off(monkeypatch):
     monkeypatch.setattr(models.sklearn, "__version__", "1.8.0")
     at = _app().run()
-    _submit(at)
     assert not at.exception
     errors = "\n".join(e.value for e in at.error)
     for key in "AB":
-        assert f"Model {key} is turned off: the versions check failed" in errors
+        assert f"**Model {key} is turned off:** the versions check failed" in errors
+        assert f"Model {key} is turned off: the versions check failed" in errors  # panel
+    assert "No prediction can be made until a model passes its checks" in _text(at)
+    (button,) = [b for b in at.button if b.label == "Generate predictions"]
+    assert button.disabled                          # nothing can be submitted
+    (panel,) = [e for e in at.expander if e.label == "Model checks run before any prediction"]
+    assert panel.proto.expanded                     # the checks panel opens by itself
     assert not _stats(at) and not _charts(at)
+    assert "Why the two results can differ" not in _text(at)
 
 
 def test_missing_input_summaries_show_a_panel_not_a_form(tmp_path, monkeypatch):

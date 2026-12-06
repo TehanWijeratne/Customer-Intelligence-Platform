@@ -10,6 +10,12 @@ from app.core import artefacts, paths
 from app_helpers import REPORTS, needs_outputs
 
 ALL = [(a.id, exp) for a in paths.REGISTRY.values() for exp in a.experiments()]
+# The internal entries (the saved Stage 3 cases) are kept out of the public repository,
+# so their file checks are marked and skipped, with the reason, where the files are absent.
+INTERNAL_MARK = pytest.mark.needs_internal_cases
+ALL_PARAMS = [pytest.param(i, e, id=f"{i}[{e}]",
+                           marks=[INTERNAL_MARK] if i in paths.INTERNAL else [])
+              for i, e in ALL]
 
 
 # ---------- the registry itself ----------
@@ -70,7 +76,7 @@ def test_unknown_artefact_id():
 # ---------- every registered output on the real files ----------
 
 @needs_outputs
-@pytest.mark.parametrize("artefact_id,exp", ALL, ids=[f"{i}[{e}]" for i, e in ALL])
+@pytest.mark.parametrize("artefact_id,exp", ALL_PARAMS)
 def test_registered_output_loads_and_passes_schema(artefact_id, exp):
     result = artefacts.check(artefact_id, exp)
     assert result.ok, result.problem
@@ -80,7 +86,17 @@ def test_registered_output_loads_and_passes_schema(artefact_id, exp):
 
 @needs_outputs
 def test_no_registered_table_has_identifier_or_row_level_columns():
-    for a in paths.REGISTRY.values():
+    _no_identifier_columns(a for a in paths.REGISTRY.values() if a.id not in paths.INTERNAL)
+
+
+@pytest.mark.needs_internal_cases
+@needs_outputs
+def test_internal_tables_have_no_identifier_or_row_level_columns():
+    _no_identifier_columns(paths.REGISTRY[i] for i in paths.INTERNAL)
+
+
+def _no_identifier_columns(entries):
+    for a in entries:
         if a.kind != "csv":
             continue
         for exp in a.experiments():
@@ -89,6 +105,7 @@ def test_no_registered_table_has_identifier_or_row_level_columns():
             assert artefacts.row_level_columns(cols) == [], a.relpath(exp)
 
 
+@pytest.mark.needs_internal_cases
 @needs_outputs
 def test_demonstration_cases_are_the_25_saved_cases():
     n = {exp: len(artefacts.load_table("explain.local_cases", exp).data) for exp in "ab"}
@@ -99,7 +116,15 @@ def test_demonstration_cases_are_the_25_saved_cases():
 def test_check_all_covers_every_entry_for_both_experiments():
     results = artefacts.check_all()
     assert len(results) == len(ALL)
-    assert all(r.ok for r in results)
+    assert all(r.ok for r in results if r.artefact_id not in paths.INTERNAL)
+
+
+@pytest.mark.needs_internal_cases
+@needs_outputs
+def test_check_all_passes_the_internal_entries_where_they_exist():
+    internal = [r for r in artefacts.check_all() if r.artefact_id in paths.INTERNAL]
+    assert len(internal) == 2 * len(paths.INTERNAL)
+    assert all(r.ok for r in internal)
 
 
 # ---------- failure handling on a temporary copy ----------

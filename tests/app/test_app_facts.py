@@ -228,8 +228,13 @@ def test_model_check_settings_equal_the_manifest():
     v = facts.model_check_settings().value
     assert v["scikit_learn"] == man["environment"]["scikit-learn"]
     assert v["tolerance"] == man["tolerance"]["probability"]
-    assert v["cases"] == {e: man["models"][e]["reference_cases"]["count"] for e in "ab"}
-    assert "case_ids" not in json.dumps(v)
+    assert v["reference_inputs"] == {e: man["models"][e]["reference_inputs"]["count"]
+                                     for e in "ab"}
+    assert v["internal_cases"] == {e: man["models"][e]["internal_cases"]["count"]
+                                   for e in "ab"}
+    assert sum(v["internal_cases"].values()) == 25
+    assert v["checks"] == 11 and v["required_checks"] == 10
+    assert "case_ids" not in json.dumps(v) and "case_ids" not in json.dumps(man)
 
 
 def test_new_facts_carry_the_register_labels():

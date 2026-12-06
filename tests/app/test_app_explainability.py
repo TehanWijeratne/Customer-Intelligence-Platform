@@ -665,6 +665,14 @@ def test_internal_cases_and_rows_are_never_shown(views, view):
         assert not any("customer" in c or c in ("id", "index", "case") for c in cols)
         assert len(df.value) <= 20
     text = _text(at)
+    assert "waterfall_" not in text and "_sample" not in text
+    # The internal-case part is in the next test (marked needs_internal_cases).
+
+
+@pytest.mark.needs_internal_cases
+@pytest.mark.parametrize("view", ["a", "b", "compare"])
+def test_no_internal_case_value_is_shown(views, view):
+    text = _text(views[view])
     for exp in DIR:
         for row in _t(exp, "local_cases"):
             assert not re.search(rf"\b{re.escape(row['case'])}\b", text), row["case"]
@@ -672,7 +680,6 @@ def test_internal_cases_and_rows_are_never_shown(views, view):
                 v = row[col]
                 if v not in ("0.000000", "1.000000"):
                     assert v not in text and v.rstrip("0") not in text, (row["case"], col)
-    assert "waterfall_" not in text and "_sample" not in text
 
 
 @pytest.mark.parametrize("view", ["a", "b"])

@@ -464,7 +464,7 @@ def shap_method_disagreement(exp: str) -> Fact:
 def model_check_settings() -> Fact:
     """What the app checks before using a model (from `app/model_manifest.json`).
 
-    Only counts and settings: the reference cases themselves stay internal.
+    Only counts and settings: the internal cases themselves stay internal.
     """
     from app.core import models     # imported here: models.py imports this module
     try:
@@ -472,13 +472,18 @@ def model_check_settings() -> Fact:
         value = {"scikit_learn": str(man["environment"]["scikit-learn"]),
                  "tolerance": float(_number(man["tolerance"]["probability"], "manifest")),
                  "checks": len(models.CHECK_NAMES),
-                 "cases": {exp: int(_number(man["models"][exp]["reference_cases"]["count"],
-                                            "manifest")) for exp in paths.EXPERIMENTS}}
+                 "required_checks": len(models.CHECK_NAMES) - len(models.OPTIONAL_CHECKS),
+                 "reference_inputs": {
+                     exp: int(_number(man["models"][exp]["reference_inputs"]["count"],
+                                      "manifest")) for exp in paths.EXPERIMENTS},
+                 "internal_cases": {
+                     exp: int(_number(man["models"][exp]["internal_cases"]["count"],
+                                      "manifest")) for exp in paths.EXPERIMENTS}}
     except (OSError, ValueError, KeyError, TypeError) as err:
         raise FactError(f"The model manifest can't be read: {err}") from err
     return Fact("model_check_settings", value, "O", "app/model_manifest.json",
                 "environment > scikit-learn; tolerance > probability; "
-                "models > * > reference_cases > count")
+                "models > * > reference_inputs > count; models > * > internal_cases > count")
 
 
 # --------------------------------------------------------------------------- overview set

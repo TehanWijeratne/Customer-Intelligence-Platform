@@ -444,12 +444,19 @@ def _reproducibility() -> None:
         "are byte-identical across two runs.\n"
         "- **Tests.** The research code has its own test suite (for example, that "
         "preprocessing is fitted inside each fold only), and the app has a separate one.\n"
-        f"- **Model checks in this app.** Before a saved model is used, it must pass "
-        f"{c['checks']} checks: its SHA-256 fingerprint, scikit-learn "
-        f"{c['scikit_learn']}, its pipeline and threshold, and "
-        f"{c['cases']['a']} (A) and {c['cases']['b']} (B) internal reference cases that "
-        f"must reproduce their saved probabilities to within {c['tolerance']:g}. The "
-        "reference cases are not displayed.", unsafe_allow_html=True)
+        f"- **Model checks in this app.** The two final models are included in the "
+        f"repository. Before one is used, it must pass {c['required_checks']} checks: its "
+        f"SHA-256 fingerprint (checked before the file is loaded), scikit-learn "
+        f"{c['scikit_learn']}, its pipeline and threshold, and a re-score of "
+        f"{c['reference_inputs']['a']} (A) and {c['reference_inputs']['b']} (B) "
+        "hypothetical reference inputs, which must reproduce their recorded outputs to "
+        f"within {c['tolerance']:g}. The reference inputs are made-up values, not customer "
+        "records. They only show that the model behaves exactly like the original; they "
+        "say nothing about accuracy. An extra check re-scores "
+        f"{c['internal_cases']['a']} (A) and {c['internal_cases']['b']} (B) internal "
+        "reference cases where that file exists; it is kept out of the public repository, "
+        "so elsewhere this check shows as not run. The reference cases are not displayed.",
+        unsafe_allow_html=True)
     ui.source_line(chk.source, sh["a"].source.replace("experiment_a", "experiment_*"))
 
 

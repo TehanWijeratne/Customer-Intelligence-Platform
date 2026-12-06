@@ -585,18 +585,24 @@ def test_no_ids_rows_cases_or_waterfalls_are_shown(at):
     blocks = _csv("statistical_analysis/train_spend_decimals_within_id_block_tests.csv")
     for r in blocks:
         assert _count(r["n"]) not in text                      # block sizes reveal an ID
-    for exp in DIR:
-        for row in _csv(f"explainability/{DIR[exp]}/tables/local_cases.csv"):
-            assert not re.search(rf"\b{re.escape(row['case'])}\b", text), row["case"]
-            v = row["predicted_probability"]
-            if v not in ("0.000000", "1.000000"):
-                assert v not in text and v.rstrip("0") not in text
+    # The internal-case part is in the next test (marked needs_internal_cases).
     assert "shared id" not in text.lower()
     assert "204107" not in text and "204,107" not in text
     assert not re.search(r"\w+_sample\.csv", text)
     for word in ("waterfall_", "stage3_cases", "cases_no_single",
                  "customerid_order_patterns", "decimals_by_id_block"):
         assert word not in text, word
+
+
+@pytest.mark.needs_internal_cases
+def test_no_internal_case_is_shown(at):
+    text = _text(at)
+    for exp in DIR:
+        for row in _csv(f"explainability/{DIR[exp]}/tables/local_cases.csv"):
+            assert not re.search(rf"\b{re.escape(row['case'])}\b", text), row["case"]
+            v = row["predicted_probability"]
+            if v not in ("0.000000", "1.000000"):
+                assert v not in text and v.rstrip("0") not in text
 
 
 def test_page_never_reads_cases_rows_or_models():

@@ -43,13 +43,22 @@ def copy_into(tmp: Path, *relpaths: str) -> Path:
     return tmp
 
 
-# Everything models.verify(exp) reads, for a temporary root.
-def verify_files(exp: str) -> tuple[str, ...]:
+def internal_cases_file(exp: str) -> str:
+    d = {"a": "experiment_a", "b": "experiment_b"}[exp]
+    return f"reports/explainability/{d}/tables/local_cases.csv"
+
+
+# Everything models.verify(exp) reads, for a temporary root. The internal cases file is
+# kept out of the public repository, so it is included only where it exists (where it
+# doesn't, the optional internal-case check reports "not run").
+def verify_files(exp: str, internal: bool = True) -> tuple[str, ...]:
     d = {"a": "experiment_a", "b": "experiment_b"}[exp]
     f = {"a": "train", "b": "test"}[exp]
-    return (f"models/{d}/random_forest_tuned.joblib",
-            f"reports/models/{d}/metrics.json",
-            "reports/models/comparison/comparison_summary.json",
-            f"reports/audit/{f}_numeric_summary.csv",
-            f"reports/audit/{f}_categorical_values.csv",
-            f"reports/explainability/{d}/tables/local_cases.csv")
+    files = (f"models/{d}/random_forest_tuned.joblib",
+             f"reports/models/{d}/metrics.json",
+             "reports/models/comparison/comparison_summary.json",
+             f"reports/audit/{f}_numeric_summary.csv",
+             f"reports/audit/{f}_categorical_values.csv")
+    if internal and (ROOT / internal_cases_file(exp)).is_file():
+        files += (internal_cases_file(exp),)
+    return files

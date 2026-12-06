@@ -23,6 +23,7 @@ def _plain(v):
     return v.item() if hasattr(v, "item") else v
 
 
+@pytest.mark.needs_internal_cases
 @pytest.mark.parametrize("exp", ["a", "b"])
 def test_saved_cases_reproduce_through_the_prediction_path(model, exp):
     """Internal check: validate -> predict gives the saved probability and classes."""
