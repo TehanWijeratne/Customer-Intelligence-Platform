@@ -324,7 +324,12 @@ def verify(exp: str, manifest_path: Path | None = None) -> ModelStatus:
         manifest = read_manifest(manifest_path)
         entry = manifest["models"][exp]
         tolerance = float(manifest["tolerance"]["probability"])
-    except (OSError, ValueError, KeyError, TypeError) as err:
+    except FileNotFoundError as err:            # read_manifest's own message, no path
+        return failed(f"The model manifest can't be used: {err}")
+    except OSError as err:          # the system's message would name the full path
+        return failed(f"The model manifest `{Path(manifest_path or MANIFEST_PATH).name}` "
+                      f"can't be read ({type(err).__name__}).")
+    except (ValueError, KeyError, TypeError) as err:
         return failed(f"The model manifest can't be used: {err}")
     passed(f"Entry for Model {paths.EXPERIMENTS[exp]['key']} found.")
 

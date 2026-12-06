@@ -120,14 +120,19 @@ def guarded(render, *args) -> None:
 
 def figure_frame(artefact_id: str, exp: str | None, title: str, how_to_read: str,
                  alt: str) -> None:
-    """A saved PNG with title, one-line reading note, alt text and source line."""
+    """A saved PNG with title, one-line reading note, alt text and source line.
+
+    The alt text says what the image is; the visible note under it says how to read it.
+    The image gets no caption of its own, so a screen reader doesn't hear the alt text
+    twice.
+    """
     st.subheader(title)
     try:
         fig = artefacts.figure(artefact_id, exp)
     except artefacts.ArtefactError as err:
         unavailable(err)
         return
-    st.image(fig.data, caption=alt, width="stretch")
+    st.image(fig.data, alt=alt, width="stretch")
     st.caption(how_to_read)
     source_line(fig.source)
 

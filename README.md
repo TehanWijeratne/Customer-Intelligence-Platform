@@ -7,9 +7,9 @@ I'm building this project to learn how a churn project works from start to finis
 ## Objectives
 
 - Understand which customer characteristics are associated with churn in this dataset.
-- Predict each customer's probability of churning.
+- Train models that output a churn probability for each customer in this dataset. These are model outputs, not checked real-world risks.
 - Compare several machine learning models fairly on the same validation setup.
-- Explain individual predictions with SHAP.
+- Explain the models with SHAP. I studied 25 individual cases during the research, but they stay private; the app shows only patterns across many rows.
 - Later, if Phase 5 goes ahead: group customers into risk bands. This isn't done, and the app doesn't do retention analysis.
 - Present the results in an interactive Streamlit dashboard.
 
@@ -103,7 +103,9 @@ customer-intelligence-platform/
 
 ## How to run
 
-First download the two CSV files into `data/raw/` (see [data/README.md](data/README.md)). Then, from the project folder in PowerShell:
+To use only the app, you don't need the data or the scripts: create the environment with the first two commands below and go to [Running the app](#running-the-app).
+
+To rerun the research, first download the two CSV files into `data/raw/` (see [data/README.md](data/README.md)). Then, from the project folder in PowerShell:
 
 ```powershell
 python -m venv .venv
@@ -131,6 +133,16 @@ The app reads the saved outputs in `reports/` and the two final models in `model
 
 It's an educational demonstration built on a synthetic-looking Kaggle dataset. It isn't a production churn prediction system, and it isn't a tool for decisions about real customers.
 
+The app has seven pages. Every claim carries a label for the kind of evidence behind it: observed, statistical, model-derived, or a hypothesis I haven't tested.
+
+- **Executive Overview**: what I set out to do, the main findings, and why the data looks generated.
+- **Data Intelligence**: data quality, each feature's link with churn and the statistical tests, for each file.
+- **Model Performance**: how the models were compared and chosen, and their holdout scores, thresholds and calibration.
+- **Model Explainability**: SHAP importance, partial dependence and interactions, as patterns across many rows.
+- **Experiment A vs B**: the two experiments side by side. Each is described by its own file; they are never pooled, and B is not a check on A.
+- **Prediction Laboratory**: enter values for a hypothetical customer and see what each saved model outputs, after the model checks below have passed.
+- **Methodology & Limitations**: how the work was done and what the results can't support.
+
 ### Models
 
 The two final models (the tuned random forests from Phase 3, 9.7 MB and 7.7 MB) are included in the repository as they were saved, in `models/experiment_a/` and `models/experiment_b/`. The other fitted models aren't. Before the Prediction Laboratory uses a model, the app checks it against `app/model_manifest.json`:
@@ -141,6 +153,18 @@ The two final models (the tuned random forests from Phase 3, 9.7 MB and 7.7 MB) 
 - the model must reproduce its recorded outputs for 32 hypothetical reference inputs to within 1e-6, with the same class at 0.5 and at its threshold.
 
 The reference inputs are made-up values, not customer records. None of them equals a row in either Kaggle file. Matching them only shows that the model behaves exactly like the original; it says nothing about how accurate the model is. If any check fails, the Laboratory turns that model off and says why at the top of the page.
+
+To check the two fingerprints yourself in PowerShell:
+
+```powershell
+Get-FileHash models\experiment_a\random_forest_tuned.joblib -Algorithm SHA256
+Get-FileHash models\experiment_b\random_forest_tuned.joblib -Algorithm SHA256
+```
+
+They should match the values recorded in `app/model_manifest.json`:
+
+- A: `3fa4e324cb8e5d04bf06b4e65e0ed21c069c330e1a56c33825c66e78a9d077f5`
+- B: `c71b34e10509803cc28be04782ceb00ee63abc4d7351cd316019d096e3cd2833`
 
 Some files are deliberately kept out of the repository: the 25 internal cases I used in Phase 4, their per-case SHAP values and figures, the threshold-crossing case tables and figures, and the row-level sample tables. Where the internal cases exist, the app runs one extra check against them; in a clone, that check shows as not run.
 

@@ -124,6 +124,25 @@ def test_page_error_is_contained():
     assert "ValueError: boom" in at.code[0].value
 
 
+def test_error_details_hide_where_the_app_is_installed():
+    """Step 6.9: an OS error names the full path of a file; the page shows it relative
+    to the project instead."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("entry", ENTRY)
+    entry = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(entry)
+    missing = ROOT / "reports" / "not_a_file.csv"
+    try:
+        open(missing, encoding="utf-8")
+    except OSError as err:
+        text = entry.error_details(err)
+    assert text.startswith("FileNotFoundError:")
+    assert "<project>" in text and "not_a_file.csv" in text
+    for form in (str(ROOT), ROOT.as_posix(), str(ROOT).replace("\\", "\\\\")):
+        assert form not in text
+    assert entry.error_details(ValueError("boom")) == "ValueError: boom"
+
+
 @needs_outputs
 def test_running_every_page_changes_no_protected_file():
     before = fingerprint()
@@ -164,3 +183,21 @@ def test_every_headline_fact_is_available():
     ok, failed = facts.overview()
     assert len(ok) == 25 and not failed
     assert all(f.source.startswith("reports/") and f.evidence in "OSMH" for f in ok)
+
+
+@needs_outputs
+@pytest.mark.parametrize("module", ["data_intelligence", "model_performance",
+                                    "explainability"])
+def test_saved_figures_have_alt_text_and_no_repeated_caption(module):
+    """Step 6.9: each saved figure has its own alt text for screen readers. The image
+    gets no caption, so the alt text isn't read twice; the visible note under it says
+    how to read the figure instead, and is different text."""
+    at = _run_page(module)
+    assert not at.exception
+    images = [img for el in at.get("image") for img in el.proto.imgs]
+    assert images
+    captions = {str(c.value) for c in at.caption}
+    for img in images:
+        assert img.alt.strip()
+        assert img.caption == ""
+        assert img.alt not in captions

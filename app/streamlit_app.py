@@ -39,8 +39,19 @@ def _safe(render, title: str):
             st.error(f"Something went wrong while showing “{title}”. The other pages "
                      "still work.", icon=":material/error:")
             with st.expander("Details"):
-                st.code(f"{type(err).__name__}: {err}", language=None)
+                st.code(error_details(err), language=None)
     return run
+
+
+def error_details(err: Exception) -> str:
+    """The error type and message, with the folder the app runs from replaced by
+    <project>: an OS error message names the full path of a file, and a public page
+    shouldn't show where the app is installed."""
+    text = f"{type(err).__name__}: {err}"
+    for root in sorted({str(_ROOT), _ROOT.as_posix(), str(_ROOT).replace("\\", "\\\\")},
+                       key=len, reverse=True):
+        text = text.replace(root, "<project>")
+    return text
 
 
 def _page(module, url_path: str, icon: str, default: bool = False) -> st.Page:

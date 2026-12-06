@@ -562,6 +562,10 @@ def test_rule_charts_equal_the_described_rules(at):
         _close([v / 100 for v in _arr(_trace(ch, exp)["x"])],
                [r["churn_rate_flagged"] for r in rows])
         _close([v / 100 for v in _arr(_trace(cov, exp)["x"])], [r["coverage"] for r in rows])
+        # Long rule names are wrapped for phones; the text itself must be unchanged.
+        for c in (ch, cov):
+            assert [y.replace("<br>", " ") for y in _trace(c, exp)["y"]] == \
+                [r["rule"] for r in rows]
 
 
 def test_concerns_table_uses_only_the_four_labels(at):

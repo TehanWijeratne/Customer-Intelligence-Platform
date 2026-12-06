@@ -292,6 +292,18 @@ def test_missing_manifest(tmp_path):
     assert "not found" in _failed(models.verify("b", tmp_path / "none.json"), "manifest")
 
 
+def test_unreadable_manifest_does_not_show_its_full_path(tmp_path, monkeypatch):
+    """Step 6.9: the system's message for an unreadable file names its full path."""
+    path = _manifest(tmp_path)
+
+    def denied(p):
+        raise PermissionError(13, "Permission denied", str(p))
+    monkeypatch.setattr(models, "_read_bytes", denied)
+    detail = _failed(models.verify("b", path), "manifest")
+    assert detail == f"The model manifest `{path.name}` can't be read (PermissionError)."
+    assert str(tmp_path) not in detail
+
+
 def test_wrong_manifest_version(tmp_path):
     path = _manifest(tmp_path, lambda m: m.update(manifest_version=0))
     _failed(models.verify("b", path), "manifest")

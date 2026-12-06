@@ -13,7 +13,7 @@ import re
 import pytest
 from streamlit.testing.v1 import AppTest
 
-from app.core import evidence, facts, paths
+from app.core import evidence, paths
 from app.ui import fmt, nav
 from app.views import methodology, overview
 from app_helpers import REPORTS, ROOT, copy_into, fingerprint, needs_outputs

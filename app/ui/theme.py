@@ -32,6 +32,10 @@ EXPERIMENT_TEXT_COLOUR = {"a": A_TEXT, "b": B_TEXT}
 # Classes (fixed by the saved figures)
 STAYED = "#4C72B0"
 CHURNED = "#DD8452"
+# The churned orange is 2.8:1 on white, below the 3:1 asked of chart marks. Orange
+# marks get a 1 px edge in this darker shade of the same hue (3.7:1), so the fill stays
+# the colour used in the saved research figures.
+CHURNED_EDGE = "#D36629"
 
 FONT_SIZES = {"title": 28, "section": 20, "body": 16, "caption": 13}
 MAX_CONTENT_WIDTH = 1200
@@ -54,7 +58,10 @@ def _template() -> go.layout.Template:
                     font=dict(size=13)),
         margin=dict(l=60, r=20, t=50, b=50),
         hoverlabel=dict(bgcolor=BACKGROUND, bordercolor=BORDER, font=dict(color=TEXT)),
-        title=dict(font=dict(size=16, color=TEXT), x=0, xanchor="left"),
+        # Pinned to the top edge: Plotly's automatic position centres the title in the
+        # top margin, where a legend placed above the plot can run into its second line.
+        title=dict(font=dict(size=16, color=TEXT), x=0, xanchor="left",
+                   y=1, yref="container", yanchor="top", pad=dict(t=20)),
     ))
 
 
@@ -82,7 +89,7 @@ h2, h3 {{ font-size: {FONT_SIZES['section']}px !important; }}
   padding: 0.75rem 1rem; margin: 0.5rem 0 1rem 0; font-size: 15px;
 }}
 .cip-source {{ color: {MUTED}; font-size: {FONT_SIZES['caption']}px; margin-top: 0.25rem; }}
-.cip-source code {{ color: {MUTED}; }}
+.cip-source code {{ color: {MUTED}; font-size: 12px; }}
 .cip-sidebar-subtitle {{ color: {MUTED}; font-size: 14px; margin: -0.5rem 0 0.75rem 0; }}
 .cip-nav-group {{
   color: {MUTED}; font-size: 13px; font-weight: 600; margin: 0.5rem 0 0 0; padding-bottom: 0.4rem;
@@ -96,6 +103,11 @@ h2, h3 {{ font-size: {FONT_SIZES['section']}px !important; }}
 .cip-stat-label {{ color: {MUTED}; font-size: 14px; }}
 .cip-stat-value {{ font-size: 22px; font-weight: 600; line-height: 1.25; color: {TEXT}; }}
 .cip-stat-sub {{ color: {MUTED}; font-size: {FONT_SIZES['caption']}px; line-height: 1.35; }}
+/* Links inside a page wrap instead of being cut off with an ellipsis on a phone. */
+[data-testid="stMain"] [data-testid="stPageLink-NavLink"] span,
+[data-testid="stMain"] [data-testid="stPageLink-NavLink"] p {{
+  white-space: normal; overflow: visible;
+}}
 @media (max-width: 640px) {{
   .block-container {{ padding-left: 1rem; padding-right: 1rem; }}
   .cip-lead {{ font-size: 16px; }}

@@ -6,6 +6,8 @@ files or computes results.
 
 from __future__ import annotations
 
+import textwrap
+
 import plotly.colors as pc
 import plotly.graph_objects as go
 
@@ -45,6 +47,34 @@ def holdout_error_rates(exp: str, bars: list[tuple[str, int, int]]) -> go.Figure
 PCT_AXIS = dict(range=[0, 100], ticksuffix="%", tick0=0, dtick=20)
 
 
+def _wrap(label: str, width: int = 26) -> str:
+    """Break a long category label over lines (Plotly does not wrap them), so a long
+    y-axis label does not squeeze the plot to a sliver on a phone. Text is unchanged.
+    A rule made of two conditions breaks after its 'and', so no condition is split."""
+    if len(label) <= width:
+        return label
+    if " and " in label:
+        cuts = [i for i in range(len(label)) if label.startswith(" and ", i)]
+        cut = min(cuts, key=lambda i: abs(i - len(label) / 2)) + len(" and")
+        return label[:cut] + "<br>" + label[cut + 1:]
+    return "<br>".join(textwrap.wrap(label, width))
+
+
+def _edge_churned(fig: go.Figure) -> go.Figure:
+    """Give orange (churned) bars a 1 px edge in a darker shade of the same orange, so
+    the bar stands out from the white background (see theme.CHURNED_EDGE). A bar of
+    another colour in the same trace gets an edge in its own fill colour, which leaves
+    it looking as before; traces without orange are not touched."""
+    for tr in fig.data:
+        fill = tr.marker.color if tr.type == "bar" else None
+        if isinstance(fill, str) and fill == theme.CHURNED:
+            tr.marker.line = dict(color=theme.CHURNED_EDGE, width=1)
+        elif isinstance(fill, (list, tuple)) and theme.CHURNED in fill:
+            tr.marker.line = dict(color=[theme.CHURNED_EDGE if c == theme.CHURNED else c
+                                         for c in fill], width=1)
+    return fig
+
+
 def _exp_title(exp: str, text: str) -> str:
     """'Experiment A' on the first line and the chart's subject on the second, so long
     titles fit on a phone instead of being cut off."""
@@ -64,7 +94,7 @@ def target_distribution(exp: str, stayed: int, churned: int) -> go.Figure:
     fig.update_layout(title=_exp_title(exp, "rows by class"), height=320, showlegend=False,
                       yaxis=dict(title="Rows", range=[0, max(stayed, churned) * 1.2]),
                       xaxis=dict(title="Class"), margin=dict(l=60, r=20, t=80, b=50))
-    return fig
+    return _edge_churned(fig)
 
 
 def distribution_and_rate(exp: str, feature: str, labels: list[str], counts: list[int],
@@ -77,11 +107,12 @@ def distribution_and_rate(exp: str, feature: str, labels: list[str], counts: lis
                          hovertemplate="%{x}: %{y:,} rows<extra></extra>"), secondary_y=False)
     fig.add_trace(go.Scatter(x=labels, y=[r * 100 for r in rates], name="Churn rate",
                              mode="lines+markers", line=dict(color=theme.CHURNED, width=2),
+                             marker=dict(line=dict(color=theme.CHURNED_EDGE, width=1)),
                              hovertemplate="%{x}: %{y:.1f}% churned<extra></extra>"),
                   secondary_y=True)
     unit = "band of values" if banded else "value"
     fig.update_layout(title=_exp_title(exp, f"{feature}, rows and churn rate per {unit}"),
-                      height=380, margin=dict(l=60, r=60, t=80, b=60),
+                      height=380, margin=dict(l=60, r=60, t=100, b=60),
                       xaxis=dict(title=feature + (" (band)" if banded else ""), type="category"))
     fig.update_yaxes(title_text="Rows", secondary_y=False, rangemode="tozero")
     fig.update_yaxes(title_text="Churn rate", secondary_y=True, showgrid=False, **PCT_AXIS)
@@ -172,8 +203,9 @@ def id_band_rates(exp: str, bands: list[int], rates: list[float], lows: list[flo
                      color=theme.TEXT),
         hovertemplate="Band %{x}: %{y:.1f}% churned<extra></extra>"))
     fig.update_layout(title=_exp_title(exp, "churn rate by position in the file"),
-                      height=340, showlegend=False, margin=dict(l=60, r=20, t=80, b=60),
-                      xaxis=dict(title="Tenth of the file, in CustomerID order (1 = lowest IDs)",
+                      height=355, showlegend=False, margin=dict(l=60, r=20, t=80, b=75),
+                      xaxis=dict(title="Tenth of the file, in CustomerID order<br>"
+                                       "(1 = lowest IDs)",
                                  type="category"),
                       yaxis=dict(title="Churn rate", **PCT_AXIS))
     return fig
@@ -218,8 +250,8 @@ def shift_sizes(features: list[str], sizes: list[float], measures: list[str]) ->
         marker_color=theme.ACCENT, text=[f"{v:.3f}" for v in sizes], textposition="outside",
         cliponaxis=False, hovertemplate="%{y}: %{x:.3f}<extra></extra>"))
     fig.update_layout(title="Difference between<br>the files' distributions", height=420,
-                      showlegend=False, margin=dict(l=170, r=40, t=80, b=50),
-                      xaxis=dict(title="KS D (numeric) or Cramér's V (categorical); 0 = same",
+                      showlegend=False, margin=dict(l=170, r=40, t=80, b=70),
+                      xaxis=dict(title="KS D (numeric) or Cramér's V<br>(categorical); 0 = same",
                                  range=[0, max(0.5, max(sizes) * 1.25)], showgrid=True,
                                  gridcolor=theme.BORDER),
                       yaxis=dict(autorange="reversed", showgrid=False))
@@ -233,7 +265,7 @@ def rules_both(rules: list[str], a: list[float], a_ci: list[tuple], b: list[floa
     for exp, vals, cis in (("a", a, a_ci), ("b", b, b_ci)):
         e = paths.EXPERIMENTS[exp]
         fig.add_trace(go.Bar(
-            y=rules, x=[v * 100 for v in vals], orientation="h",
+            y=[_wrap(r) for r in rules], x=[v * 100 for v in vals], orientation="h",
             name=f"{e['label']} ({e['source']})", marker_color=theme.EXPERIMENT_COLOUR[exp],
             error_x=dict(type="data", symmetric=False,
                          array=[(c[1] - v) * 100 for v, c in zip(vals, cis)],
@@ -241,10 +273,10 @@ def rules_both(rules: list[str], a: list[float], a_ci: list[tuple], b: list[floa
                          color=theme.TEXT),
             hovertemplate="%{y}: %{x:.1f}% churned<extra>" + e["label"] + "</extra>"))
     fig.update_layout(title="Churn rate among the rows<br>each rule flags", barmode="group",
-                      height=180 + 52 * len(rules), margin=dict(l=10, r=20, t=125, b=50),
+                      height=200 + 52 * len(rules), margin=dict(l=10, r=20, t=125, b=70),
                       legend=dict(orientation="h", x=0, y=1.0, xanchor="left",
                                   yanchor="bottom"),
-                      xaxis=dict(title="Churn rate among flagged rows", **PCT_AXIS),
+                      xaxis=dict(title="Churn rate among<br>flagged rows", **PCT_AXIS),
                       yaxis=dict(autorange="reversed", showgrid=False, automargin=True))
     return fig
 
@@ -257,7 +289,8 @@ def spend_decimals_by_block(blocks: list[str], stayed: list[float],
     for name, vals, colour in (("Stayed", stayed, theme.STAYED),
                                ("Churned", churned, theme.CHURNED)):
         fig.add_trace(go.Bar(
-            x=blocks, y=[v * 100 for v in vals], name=name, marker_color=colour,
+            x=[_wrap(b, 18) for b in blocks], y=[v * 100 for v in vals], name=name,
+            marker_color=colour,
             text=[fmt.pct(v) for v in vals], textposition="outside", cliponaxis=False,
             hovertemplate="%{x}, " + name.lower() + ": %{y:.1f}% with decimals<extra></extra>"))
     fig.update_layout(title=_exp_title("a", "Total Spend values with decimals, by block"),
@@ -267,7 +300,7 @@ def spend_decimals_by_block(blocks: list[str], stayed: list[float],
                       xaxis=dict(title="Block of rows in CustomerID order"),
                       yaxis=dict(title="Share with decimals", range=[0, 110],
                                  ticksuffix="%", tick0=0, dtick=20))
-    return fig
+    return _edge_churned(fig)
 
 
 # ------------------------------------------------------------------ step 6.5: Model Performance
@@ -369,7 +402,7 @@ def threshold_curve(exp: str, thresholds: list[float], precision: list[float],
     The full 0-1 axis is the default; `zoom` narrows it to the range the values span."""
     fig = go.Figure()
     for name, ys, colour, dash in (("Precision", precision, theme.STAYED, "solid"),
-                                   ("Recall", recall, theme.CHURNED, "solid"),
+                                   ("Recall", recall, theme.CHURNED, "dot"),   # not colour alone
                                    ("F1", f1, theme.EXPERIMENT_COLOUR[exp], "dash")):
         fig.add_trace(go.Scatter(x=thresholds, y=ys, name=name, mode="lines",
                                  line=dict(color=colour, width=2, dash=dash),
@@ -524,7 +557,7 @@ def signed_levels(exp: str, labels: list[str], values: list[float], title: str) 
                                  range=[-span, span], zeroline=True,
                                  zerolinecolor=theme.MUTED),
                       yaxis=dict(autorange="reversed", showgrid=False, automargin=True))
-    return fig
+    return _edge_churned(fig)
 
 
 def shap_by_value(exp: str, feature: str, x: list, y: list[float], rows: list[int],
@@ -641,11 +674,14 @@ def pdp_row_shares(exp: str, labels: list[str], unaffected: list[float], same: l
     """At each feature's largest PDP step: share of rows that don't move, move with the
     PDP, or move against it."""
     fig = go.Figure()
+    # The light grey fill is only 1.2:1 on white, so its bars get a MUTED outline
+    # (5.2:1). A darker fill would sit too close to B's purple in the same stack.
     for name, vals, colour in (("Moves < 0.01", unaffected, theme.BORDER),
                                ("Moves with the PDP", same, theme.EXPERIMENT_COLOUR[exp]),
                                ("Moves against it", opposite, theme.CHURNED)):
+        edge = dict(line=dict(color=theme.MUTED, width=1)) if colour == theme.BORDER else {}
         fig.add_trace(go.Bar(x=[v * 100 for v in vals], y=labels, orientation="h", name=name,
-                             marker_color=colour,
+                             marker=dict(color=colour, **edge),
                              hovertemplate="%{y}: %{x:.1f}% " + name.lower()
                                            + "<extra></extra>"))
     fig.update_layout(title=_exp_title(exp, "how rows respond at the PDP's largest step"),
@@ -654,7 +690,7 @@ def pdp_row_shares(exp: str, labels: list[str], unaffected: list[float], same: l
                       legend={**LEGEND_BELOW, "traceorder": "normal"},
                       xaxis=dict(title="Share of rows (%)", **PCT_AXIS),
                       yaxis=dict(autorange="reversed", showgrid=False, automargin=True))
-    return fig
+    return _edge_churned(fig)
 
 
 def crossing_shares(exp: str, features: list[str], groups: list[tuple[str, list[float]]]
@@ -667,13 +703,13 @@ def crossing_shares(exp: str, features: list[str], groups: list[tuple[str, list[
         fig.add_trace(go.Bar(x=[v * 100 for v in vals], y=features, orientation="h",
                              name=name, marker_color=colour,
                              hovertemplate="%{y}: %{x:.1f}%<extra>" + name + "</extra>"))
-    fig.update_layout(title=_exp_title(exp, "rows one feature alone can move across the "
-                                            "threshold"),
+    fig.update_layout(title=_exp_title(exp, "rows one feature alone can move<br>"
+                                            "across the threshold"),
                       barmode="group", height=200 + 44 * len(features),
                       margin=dict(l=10, r=20, t=165, b=50), legend=LEGEND_TOP,
                       xaxis=dict(title="Share of the group (%)", **PCT_AXIS),
                       yaxis=dict(autorange="reversed", showgrid=False, automargin=True))
-    return fig
+    return _edge_churned(fig)
 
 
 def method_agreement(exp: str, features: list[str], path: list[float],
@@ -804,7 +840,8 @@ def share_a_vs_b(title: str, xtitle: str, features: list[str], a: list[float | N
     fig = go.Figure()
     for exp, vals in (("a", a), ("b", b)):
         fig.add_trace(go.Bar(
-            x=[None if v is None else v * 100 for v in vals], y=features, orientation="h",
+            x=[None if v is None else v * 100 for v in vals], y=[_wrap(f) for f in features],
+            orientation="h",
             name=_exp_name(exp), marker_color=theme.EXPERIMENT_COLOUR[exp],
             hovertemplate="%{y}: %{x:.1f}%<extra>" + paths.EXPERIMENTS[exp]["label"]
                           + "</extra>"))
